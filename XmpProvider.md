@@ -78,7 +78,7 @@ If you need to know when upload data was done you can subscribe to the store eve
 ## AddPageLoadedEventListener 
 
 When the page is loaded and the API response is ready addPageLoadedEventListener calls callback and you can get data from the store of xmpProvider. 
-```html
+```javascript
 function onLoad() { 
   console.log("onLoad", window.xmpProvider) 
   function xmpReady() { 
@@ -93,7 +93,7 @@ window.addEventListener('load', onLoad)
 ## Subscribe 
 
 Subscribe to the event when the library store is updated. 
-```html
+```javascript
 function onLoad() { 
   function xmpReady() { 
     console.log("xmpReady") 
