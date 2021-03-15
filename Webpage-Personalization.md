@@ -1,3 +1,6 @@
+Assuming you have a project set up with a plan, that plan defines a list of ADORs. These ADORs are the variables that can be used in a webpage in order to personalize it.    
+In this section, we will review all ADOR types that can be placed on a webpage, and how to place them.
+
 # Personalized Page 
 ```html
 <div xmp-personalized-controller>
