@@ -1,0 +1,78 @@
+XMPL provides simple accesses for the XMPL methods. To get access to these methods uses the global variable xmpProvider.  
+
+XmpProvider is entry point to the library. XmpProvider includes method render which we use for update HTML elements. XmpProvider has getters as api, store, trackEvent, and bind.
+
+## Api
+Service which provides access to the api call methods. In order to use the API call use the following methods: 
+
+### addRecipient(adors) 
+
+- adors - array of requested ADORs. 
+
+### getAdorValues(accessToken, rid, isLogin, adors, resolved, async) 
+
+- accessToken - accessToken from config 
+
+- rid - The recipient ID of the recipient for whom to get the ADORs 
+
+- isLogin 
+
+- adors - array of requested ADORs. 
+
+- resolved[optional] - array of ador names. Adors in this list should go through asset resolving. Note that it may be that 'resolved' will appear but 'adors' will not 
+
+- async - [optional] - if not passed, a result is returned that when complete will have the recipient data key/value object. if true, an async request will start a query job on the server, and return with a job ID.  
+
+### updateAdors(adors) 
+
+- adors - array of requested ADORs. 
+
+### trigger(touchPointID, customizations) 
+
+- touchPointID - touchpoint friendly id 
+
+### events(accessToken, options) 
+
+* accessToken - accessToken from config file;
+* options - options object contain extra data about the event and access data.  
+
+> * sync - defaults to false. If true the method call becomes synchronous and will return only when the HTTP request is complete. This is generally a bad idea, unless you are tracking a page leave event, in which case if you don't use it the event recording may not happen. 
+* Type - can be Page Visit, Clicked, Page Leave 
+* recipientID - recipient to track this event for. At this point in time tracking is only enabled for cases where the page is personalized, and so recipientID is actually mandatory., 
+* PageName - can be any string (Link name, Button name), 
+* ActionName - can be any string (Link name, Button name), 
+* Date - current date string 
+
+Also, optional parameters that are generated on the client: 
+
+- ScreenResolution - client window resolution,
+- Browser - browser name and version,
+- Platform - os name and version,
+- HumanLanguage - browser language,
+- ReferringPageURI - page URL for the page that lead to this page, if relevan,
+- PageParamы - page query string parameters,
+- JavaEnabled  - javascript enabled on page. for this solution it'll alwasy be true, value: 'true',
+- ISLandingPage - indication for landing page, will be added by uCreate XM Server, value: 'TBD',
+- ClientIP - will be added by server, value: 'TBD',
+- UserSession - server session ID, will be added by server, value: 'TBD' 
+
+## Bind  
+
+Service which takes document.body, goes to html, reads all html elements in the body, checks what elements should be deleted and bind necessary elements. And do another render. 
+
+## Store 
+
+Service which can return recipient id and adors. To get rid use  window.xmpProvider.store.xmp.recipientID variable. To get ador (e.g., FirstName) use window.xmpProvider.store.xmp.r.FirstName. 
+
+## TrackEvent 
+
+Service which creates tracking events. Service includes methods: 
+* trackingVisit - send an event when a user visits the page
+* trackingLeave - send an event when user leave the page 
+* BrowserParams – list parameters that can send information about the current browser 
+
+### TrackingLeave 
+
+TrackEvent service provides access to the method trackingLeave. This method will be called when we have on the page attribute xmp-tracking-page-name and when will be called beforeunload event. In order to trigger an event on page leave in react or angular routing, you can use this method manually in component unmount.  
+
+window.xmpProvider.trackEvent.trackingLeave() 
