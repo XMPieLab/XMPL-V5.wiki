@@ -1,14 +1,16 @@
 Assuming you have a project set up with a plan, that plan defines a list of ADORs. These ADORs are the variables that can be used in a webpage in order to personalize it.    
 In this section, we will review all ADOR types that can be placed on a webpage, and how to place them.
 
+As an example, you can use the [**"index.html"**](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Getting%20Started%20Site/index.html) webpage of the SDK **"Sample Site"** .
+
 # Personalized Page 
+The top div element contains the attribute `xmp-personalized-controller`. It means that we create a page for personalized webpages where the personalization content is set up by the URL, which contains the recipient ID. To get access to the page the URL should be index.html?rid=XXXXX, where XXXXX stands for a recipient ID, e.g., index.html?rid=Jane.Jones.Tag can be placed at the top-level element of the HTML body, or somewhere else. It should encapsulate any XMPL tags.  
+
 ```html
 <div xmp-personalized-controller>
   Welcome <span xmp-text="xmp.r['FirstName']"></span><span xmp-text="xmp.r['LastName']"></span>! 
 <div> 
 ```
-
-The topmost div element contains the attribute `xmp-personalized-controller`. It means that we create a page for personalized webpages where the personalization content is set up by the URL, which contains the recipient ID. To get access to the page the URL should be index.html?rid=XXXXX, where XXXXX stands for a recipient ID, e.g., index.html?rid=Jane.Jones.Tag can be placed at the top-level element of the HTML body, or somewhere else. It should encapsulate any XMPL tags.  
 
 The div also defines another attribute xmp-cloak. This tag hides its content until the XMPie recipient data is ready. It is good practice to use it to hide any personalized content until it is ready.  
 
