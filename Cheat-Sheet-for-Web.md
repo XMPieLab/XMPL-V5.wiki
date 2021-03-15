@@ -3,6 +3,16 @@
 1. Download the XMPL configuration file for the project: **Build > Library > Website > Configuration file**. The downloaded file name should be `xmpcfg.js`.
 1. Copy it to the root folder of your website.
 
+# Head
+Add the following references to your HTML file, the XMPL library javascript, and the configuration file:
+````html
+<head>
+    <!-- XMPie XMPL library -->
+    <script src="./xmpcfg.js"></script>
+    <script src="./xmpl.min.js"></script>
+</head>
+````
+
 # Add scripts
 Scripts should be included in the header. The first link includes the xmpcfg.js file that we downloaded from circle. This file includes the connection data for the project. XMPL uses it to connect to the XMPL server, and fetch the particular project data. The last link includes xmpl library. For your attention, the config value should be initialized before xmpl library.  
 ```html
