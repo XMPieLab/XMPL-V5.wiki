@@ -83,7 +83,9 @@ When using the XMPL controllers, anonymous or personalized, the initial login or
 
 ### xmp-clicked-triggered-email
 Add xmp-clicked-triggered-email to an element that when clicked, an email will be sent. The attribute should be set to the email touchpoint that will be triggered. For example: 
-`<button xmp-clicked-triggered-email="E2">I Like! </button> `
+```html
+<button xmp-clicked-triggered-email="E2">I Like! </button> 
+```
 
 ## Form
 There are several built-in forms that XMPL provides. The forms can be used to register a new recipient or update the data of an existing recipient. Each form contains multiple input fields that are connected to matching ADORs (write ADORs) using the xmp-write-ador attribute. When the form is submitted by clicking a submit button in the form (there is no need to define a click event or target, this is done automatically), the relevant activity is carried out (e.g. create a new recipient). As a result of the activity, you may want to redirect the viewer to another page, or run a method. 
@@ -98,7 +100,9 @@ The form should be used in the context of an xmp-anonymous-controller.
 
 ### xmp-write-ador 
 Use xmp-write-ador in an XMPL form to associate an input field with an ADOR. The attribute should be placed on an HTML input or selected element and its value should be an ADOR reference. The ADOR must have a write expression (meaning it has to be a write ADOR). For example, the following binds the input field to xmp.r.Fname:
-`<input type="text" xmp-write-ador="xmp.r.Fname" />`
+```html
+<input type="text" xmp-write-ador="xmp.r.Fname" />
+```
 
 ### xmp-default-value 
 When using an xmp-write-ador you can, in addition, provide a xmp-default-value attribute which will be used to define an initial value to the referred write ADOR.  In case the value of retrieved ADOR is empty the default value will be assigned (update form). In case the ADOR is not exist yet, the default value will be assigned (registration form)
