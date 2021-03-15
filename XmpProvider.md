@@ -68,3 +68,38 @@ Service which creates tracking events. Service includes methods:
 
 TrackEvent service provides access to the method trackingLeave. This method will be called when we have on the page attribute xmp-tracking-page-name and when will be called beforeunload event. In order to trigger an event on page leave in react or angular routing, you can use this method manually in component unmount.  
 `window.xmpProvider.trackEvent.trackingLeave()`
+
+# XmpReady 
+
+If you need to know when upload data was done you can subscribe to the store event using store methods:
+* addPageLoadedEventListener  
+* subscribe
+
+## AddPageLoadedEventListener 
+
+When the page is loaded and the API response is ready addPageLoadedEventListener calls callback and you can get data from the store of xmpProvider. 
+```html
+function onLoad() { 
+  console.log("onLoad", window.xmpProvider) 
+  function xmpReady() { 
+    console.log("xmpReady") 
+    console.log(window.xmpProvider.store.xmp.r) 
+  }
+  window.xmpProvider.store.addPageLoadedEventListener(xmpReady) 
+} 
+window.addEventListener('load', onLoad)
+```
+
+## Subscribe 
+
+Subscribe to the event when the library store is updated. 
+```html
+function onLoad() { 
+  function xmpReady() { 
+    console.log("xmpReady") 
+    console.log(window.xmpProvider.store.xmp.r) 
+  } 
+  window.xmpProvider.store.subscribe(xmpReady) 
+} 
+window.addEventListener('load', onLoad)
+```
