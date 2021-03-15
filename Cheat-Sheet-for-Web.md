@@ -22,7 +22,7 @@ To place the text of an ADOR use the xmp-text attribute, as in the following exa
 <span xmp-text="{{xmp.r['FirstName']}} {{xmp.r['LastName']}}"></span> 
 ```
 
-#Variable Images
+# Variable Images
 Variable images can either come from the uProduce server, as assets, or reside on the website. Consider the following HTML snippet:  
 ```html
 <!-- fetching an asset from the server --> 
