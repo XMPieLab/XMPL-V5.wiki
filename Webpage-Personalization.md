@@ -1,1 +1,3 @@
-Welcome to the XMPL-NG-SDK wiki!
+# Adding ADORs
+All personalized information should be placed in tags inside the main tag containing `xmp-personalized-controller`
+
