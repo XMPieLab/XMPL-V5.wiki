@@ -11,12 +11,13 @@ Service which provides access to the api call methods. In order to use the API c
 
 ### getAdorValues(accessToken, rid, isLogin, adors, resolved, async) 
 
-- accessToken - accessToken from config;
-- rid - the recipient ID of the recipient for whom to get the ADORs;
-- isLogin
-- adors - array of requested ADORs;
-- resolved[optional] - array of ador names. Adors in this list should go through asset resolving. Note that it may be that 'resolved' will appear but 'adors' will not;
-- async[optional] - if not passed, a result is returned that when complete will have the recipient data key/value object. if true, an async request will start a query job on the server, and return with a job ID.  
+- accessToken - string - accessToken from config;
+- rid - string - the recipient ID of the recipient for whom to get the ADORs;
+- adors - array - array of requested ADORs;
+- adors - array - array of requested ADORs;
+- isLogin - boolean - set the value to "true" to eliminate the need to make two calls – one login and one ADOR fetching;
+- resolved[optional] - array of ador names. ADORs in this list should go through asset resolving. Note that it may be that 'resolved' will appear but 'adors' will not;
+- async[optional] - boolean - if not passed, a result is returned that when complete will have the recipient data key/value object. if true, an async request will start a query job on the server, and return with a job ID.  
 
 ### updateAdors(adors) 
 
