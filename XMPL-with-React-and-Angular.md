@@ -1,3 +1,5 @@
+XMPL library can be used with React and Angular. You can see the full [React example](https://github.com/XMPieLab/XMPL-NG-SDK/tree/main/Sample%20sites/react) and [Angular example](https://github.com/XMPieLab/XMPL-NG-SDK/tree/main/Sample%20sites/angular).
+
 # React 
 
 React library can be used with XMPL library. To work with react application inside public/index.html add to the head xmpcfg.js and xmpl.min.js. The first should be initialized config file, the second – XMPL library.  
@@ -6,12 +8,6 @@ You can use the same syntax as for vanilla js. Only in order to use attributes i
 ```html
 <div xmp-personalized-controller={""}></div> 
 ```
-
-### Attribute with default value  
-```html
-<form xmp-update={''}></form> 
-```
- 
 
 ### Bind xmpl element to DOM  
 ```javascript
