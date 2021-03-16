@@ -1,6 +1,8 @@
 # Registration Form 
 
-A common paradigm for using anonymous pages for which there is support in the XMPL HTML tags and attributes is a registration page. As part of your site, you can create a page that has a registration form. A page visitor can fill in this form and thus be added to your customer database. You can later complete the experience by redirecting to a personalized page, or a transition in the page itself. We will look into both methods.    
+A common paradigm for using anonymous pages for which there is support in the XMPL HTML tags and attributes is a registration page. As part of your site, you can create a page that has a registration form. A page visitor can fill in this form and thus be added to your customer database. You can later complete the experience by redirecting to a personalized page, or a transition in the page itself. We will look into both methods.  
+
+Inside Sample site you can find [full example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/registration.html)
 
 We will start with defining such a form. Assuming that we have the `xmp-anonymous-controller` value set up, it is quite simple. Consider the following example of such a form: 
 
@@ -31,6 +33,8 @@ Add the `xmp-password` attribute to the password input that is connected to the 
 Add the `xmp-confirm-password` attribute to the second input where the user will re-enter the password. 
 
 # Updating Recipient Data 
+
+Inside Sample site you can find [full example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html)
 
 You can define an HTML form, let the user type in the data you wish them to update, and use the XMPL tags to both associates write ADORs with these values and ensure they get submitted to the server. Consider the following example: 
 
@@ -121,7 +125,7 @@ Let's assume that you don't want to redirect the page to another URL. You prefer
 
 To implement the "before" and "after" cases the page uses display: none styles for the existing recipient info. And when we have rid in our store use it.  
 
-So far, we have only seen the xmp data structure used in the ADOR reference, such as xmp.r["First Name"] which is used to refer to the First Name ADOR of a recipient. However, xmp has a little more than that. For example, you can get the recipient ID, if available, by window.xmpProvider.store.xmp.recipientID. We can show or hide parts of the page based on window.xmpProvider.store.xmp.recipientID exists or not.  
+So far, we have only seen the xmp data structure used in the ADOR reference, such as xmp.r["First Name"] which is used to refer to the First Name ADOR of a recipient. However, xmp has a little more than that. For example, you can get the recipient ID, if available, by `window.xmpProvider.store.xmp.recipientID`. We can show or hide parts of the page based on `window.xmpProvider.store.xmp.recipientID` exists or not.  
 
 Take a look at the following example: 
 ```html
