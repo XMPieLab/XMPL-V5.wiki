@@ -31,11 +31,11 @@ Service which provides access to the api call methods. In order to use the API c
 * accessToken - accessToken from config file;
 * options - options object contain extra data about the event and access data.  
     * sync - defaults to false. If true the method call becomes synchronous and will return only when the HTTP request is complete. This is generally a bad idea unless you are tracking a page leave event, in which case if you don't use it the event recording may not happen. 
-    * Type - can be Page Visit, Clicked, Page Leave 
-    recipientID - recipient to track this event for. At this point in time tracking is only enabled for cases where the page is personalized, and so recipientID is actually mandatory., 
+    * type - can be Page Visit, Clicked, Page Leave 
+    * recipientID - recipient to track this event for. At this point in time tracking is only enabled for cases where the page is personalized, and so recipientID is actually mandatory., 
     * PageName - can be any string (Link name, Button name), 
     * ActionName - can be any string (Link name, Button name), 
-    * Date - current date string 
+    * date - current date string 
 
     Also, optional parameters that are generated on the client:
     * ScreenResolution - client window resolution,
@@ -62,7 +62,7 @@ Service which can return recipient id and adors. To get rid use  window.xmpProvi
 Service which creates tracking events. Service includes methods: 
 * trackingVisit - send an event when a user visits the page
 * trackingLeave - send an event when user leave the page 
-* BrowserParams – list parameters that can send information about the current browser 
+* browserParams – list parameters that can send information about the current browser 
 
 ### TrackingLeave 
 
