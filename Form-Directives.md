@@ -2,7 +2,7 @@
 
 A common paradigm for using anonymous pages for which there is support in the XMPL HTML tags and attributes is a registration page. As part of your site, you can create a page that has a registration form. A page visitor can fill in this form and thus be added to your customer database. You can later complete the experience by redirecting to a personalized page, or a transition in the page itself. We will look into both methods.  
 
-Inside Sample site you can find [full example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/registration.html)
+Inside Sample site you can find [full example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/registration.html).
 
 We will start with defining such a form. Assuming that we have the `xmp-anonymous-controller` value set up, it is quite simple. Consider the following example of such a form: 
 
@@ -34,7 +34,7 @@ Add the `xmp-confirm-password` attribute to the second input where the user will
 
 # Updating Recipient Data 
 
-Inside Sample site you can find [full example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html)
+Inside Sample site you can find [full example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
 
 You can define an HTML form, let the user type in the data you wish them to update, and use the XMPL tags to both associates write ADORs with these values and ensure they get submitted to the server. Consider the following example: 
 
@@ -109,6 +109,8 @@ It is possible to place other attributes on an update form:
 **xmp-success-trigger** can be added to trigger an email or external touchpoint to be sent when an activity completes successfully. The attribute value can be an Email Touchpoint ID to use for sending the email. 
 
 **xmp-success-js** and **xmp-failure-js** - javascript code (normally function calls) to run in case of success or failure to submit the form.  
+
+Inside Sample site you can find [example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html) how to use these attributes. 
 
 # Adding New Recipients through Registration 
 
