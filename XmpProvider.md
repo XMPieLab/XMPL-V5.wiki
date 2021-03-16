@@ -13,10 +13,9 @@ Service which provides access to the api call methods. In order to use the API c
 
 - accessToken - string - accessToken from config;
 - rid - string - the recipient ID of the recipient for whom to get the ADORs;
-- adors - array - array of requested ADORs;
-- adors - array - array of requested ADORs;
 - isLogin - boolean - set the value to "true" to eliminate the need to make two calls – one login and one ADOR fetching;
-- resolved[optional] - array of ador names. ADORs in this list should go through asset resolving. Note that it may be that 'resolved' will appear but 'adors' will not;
+- adors - array - array of requested ADORs;
+- resolved[optional] - array - array of ador names. ADORs in this list should go through asset resolving. Note that it may be that 'resolved' will appear but 'adors' will not;
 - async[optional] - boolean - if not passed, a result is returned that when complete will have the recipient data key/value object. if true, an async request will start a query job on the server, and return with a job ID.  
 
 ### updateAdors(adors) 
