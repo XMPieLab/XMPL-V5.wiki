@@ -1,6 +1,4 @@
-This page is intended for developers who are familiar with the XMPL language. This page acts as a quick reminder for the website creation workflow, and as a source for code snippets which can be easily copied and pasted.
-Note that XMPL is built on top of AngularJS 1.3, and therefore [AngularJS documentation](https://code.angularjs.org/1.3.0/docs/guide/introduction) also applies.
-
+This page is intended for developers who are familiar with the XMPL language. This page acts as a quick reminder for the website creation workflow, and as a source for code snippets that can be easily copied and pasted.
 
 # Download the Config File
 1. In Circle, open the project that you wish to connect to.
