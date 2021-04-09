@@ -15,6 +15,13 @@ Add the following references to your HTML file, the XMPL library javascript, and
 </head>
 ````
 
+# Add scripts
+Scripts should be included in the header. The first link includes the xmpcfg.js file that we downloaded from circle. This file includes the connection data for the project. XMPL uses it to connect to the XMPL server, and fetch the particular project data. The last link includes xmpl library. For your attention, the config value should be initialized before xmpl library.  
+```html
+<script src="./xmpcfg.js"></script>
+<script src="./xmpl.min.js"></script>
+```
+
 # Body or div
 Add the following attributes to the body or div tag of the section that needs to be personalized.
 Landing pages (the page you link to with the recipient ID):
