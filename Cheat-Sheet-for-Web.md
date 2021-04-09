@@ -36,19 +36,17 @@ To use a custom failure page add xmp-failure-url="error.html" to the list of att
 
 # ADORs
 #### Text 
-There are three ways of representing an ADOR.  The third notation can be used only if the ADOR name consists only of alpha numeric ascii characters.
+To add text content use attribute xmp-text where value of attribute is ADORs. Formats of ADORs could be: 
+* xmp.r.ador 
+* xmp.r['ador'] 
+* xmp['r']['ador'] 
+* xmp['r'].ador 
 
-````html
-{{xmp.r['My TextAdor']}}
-{{xmp.r["My TextAdor"]}}
-{{xmp.r.MyTextAdor}}
-````
+**#### XMPieRecipientKey ADOR**
 
-#### XMPieRecipientKey ADOR
-
-````html
-{{xmp.r.XMPieRecipientKey}}
-````
+**````html**
+**{{xmp.r.XMPieRecipientKey}}**
+**````**
 
 #### Graphic (Image)
 Using assets:
