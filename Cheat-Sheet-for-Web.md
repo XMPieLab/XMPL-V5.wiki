@@ -26,25 +26,12 @@ Scripts should be included in the header. The first link includes the xmpcfg.js 
 Add the following attributes to the body or div tag of the section that needs to be personalized.
 Landing pages (the page you link to with the recipient ID):
 ````html
-<body ng-app="xmp.app" 
-      ng-controller="XMPPersonalizedPage" 
+<body xmp-personalized-controller
       xmp-cloak
-      xmp-clear-all-cookies-onload
       xmp-tracking-page-name="Landing">
 YOUR PERSONAL CONTENT HERE
 </body>
 ````
-
-Internal pages:
-````html
-<body ng-app="xmp.app" 
-      ng-controller="XMPPersonalizedPage" 
-      xmp-cloak
-      xmp-tracking-page-name="PageName">
-YOUR PERSONAL CONTENT HERE
-</body>
-````
-
 To use a custom failure page add xmp-failure-url="error.html" to the list of attributes, where error.html is your failure page.
 
 # ADORs
