@@ -49,15 +49,20 @@ To add text content use attribute xmp-text where value of attribute is ADORs. Fo
 **````**
 
 #### Graphic (Image)
-Using assets:
-````html
-<img xmp-image-asset="xmp.r.MyAdor"/>  
-````
+### xmp-image-asset
+Use xmp-image-asset with an img element to set it with an image which is an asset from the Circle project. The value of the xmp-image-asset attribute is an ADOR reference, whose value for a recipient will be an asset name. Use this directive outside the form element.  
 
-Using website images with Text ADORs; or uImage Graphic ADORs:
-````html
-<img ng-src="images/{{xmp.r.MyAdor}}"/>
-````
+For example, the following sets the image with an asset which is the value of the xmp.r.MyAdor ADOR: 
+```html
+<img xmp-image-asset="xmp.r.MyAdor"/> 
+```
+
+### xmp-src 
+The xmp-src attribute can be used in an img element to declare a variable image URL. The attribute value may contain ADOR references to provide the image variability. For example:
+```html
+<img xmp-src="images/{{xmp.r['image_offer'}}" /> 
+```
+The HTML declaration defines an image object whose source is an image in the site images folder, the name of which is determined by the image_offer ADOR. For instance, if for the viewing recipient the value is goat.jpg, then the displayed image would be from images/goat.jpg.
 
 
 #### Style 
