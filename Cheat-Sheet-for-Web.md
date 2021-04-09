@@ -6,16 +6,15 @@ This page is intended for developers who are familiar with the XMPL language. Th
 1. Copy it to the root folder of your website.
 
 # Head
-Add the following references to the jQuery javascript file, the XMPL library javascript and CSS files, and the configuration file:
+Add the following references to your HTML file, the XMPL library javascript, and the configuration file:
 ````html
 <head>
-        <!-- XMPie XMPL library -->
-        <link href="https://ajax.xmcircle.com/ajax/libs/xmpl/3.1.4/xmp/css/xmp.css" rel="stylesheet" media="screen">
-        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-        <script src="https://ajax.xmcircle.com/ajax/libs/xmpl/3.1.4/xmp/js/xmp.min.js"></script>
-        <script src="./xmpcfg.js"></script>
+    <!-- XMPie XMPL library -->
+    <script src="./xmpcfg.js"></script>
+    <script src="./xmpl.min.js"></script>
 </head>
 ````
+
 # Body or div
 Add the following attributes to the body or div tag of the section that needs to be personalized.
 Landing pages (the page you link to with the recipient ID):
