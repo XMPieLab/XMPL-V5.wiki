@@ -6,15 +6,11 @@
 
 ## General
 
-**[Release Updates (26-May-2020)](https://github.com/XMPieLab/XMPL-SDK/wiki/Release-Updates)**
-
 **[[Home]]**
 
 **[[Cheat Sheet for Web]]**
 
 **[[Cheat Sheet for Email]]**
-
-**[[Deprecated]]**
 
 ## User Manual
 **[[Getting Started]]**   
@@ -33,9 +29,7 @@
 
 **[[Social Media Tags]]**  
 
-
-**[Corporate Website](https://github.com/XMPieLab/XMPL-SDK/wiki/Corporate-Websites)**
-
+**[[Corporate Website]]**
 
 **[[JavaScript Access]]**  
 
