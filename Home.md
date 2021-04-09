@@ -1,20 +1,18 @@
-Welcome to XMPL SDK. XMPL technology is part of the XMPie OpenXM technology stack that includes the XMPL HTML, XMPL JavaScript and XMPL Rest API.   
+Welcome to XMPL-NG SDK. XMPL technology is part of the XMPie OpenXM technology stack that includes the XMPL HTML, XMPL JavaScript and XMPL Rest API.   
 
-If you are already familiar with XMPL you may want to quickly consult our **[Cheat Sheet](https://github.com/XMPieLab/XMPL-SDK/wiki/Cheat-Sheet-for-Web)**.  Otherwise, read on.
+If you are already familiar with XMPL you may want to quickly consult our **[Cheat Sheet](https://github.com/XMPieLab/XMPL-NG-SDK/wiki/Cheat-Sheet-for-Web)**. Otherwise, read on.
 
-XMPL is a Javascript library that adds personalization to your HTML page. Use the library's custom tags and attributes to add features such as variable text and images. Show or hide various areas of the page based on the offer that you wish to make for the target recipient. You can also change the font, color or any other style aspects with style variables.
+XMPL is a Javascript library that adds personalization to your HTML page. Use the library's custom tags and attributes to add features such as variable text and images. Show or hide various areas of the page based on the offer that you wish to make for the target recipient. You can also change the font, color, or any other style aspects with style variables.
 
 Additional features that the library supports include:
 
 * Update recipient data through update forms
 * Add new recipients to your database via registration and referral forms
-* Update the data based on recipient behavior
+* Update the data based on recipient behavior (coming soon)
 * Use XMPie's tracking infrastructure through tracking tags
-* Post on Facebook or share via Twitter
+* Post on Facebook or share via Twitter (coming soon)
 
-The library uses AngularJS as an infrastructure for providing the custom tags and attributes. In addition, it defines a services layer that is implemented as an AngularJS Service. This can be used independently in your AngularJS webpage, as well as from your non-AngularJS plain javascript code, providing you various XMPie services as variable data handling and tracking.
-
-The library communicates with the XMPie campaign via an XMPL server. The server defines a collection of REST services for the library that you can use independently, if you wish to perform custom or client side activity without involving the XMPie client library. This SDK also includes information about these REST services.
+The library communicates with the XMPie campaign via an XMPL server. The server defines a collection of REST services for the library that you can use independently if you wish to perform custom or client-side activity without involving the XMPie client library. This SDK also includes information about these REST services.
 
 Use the following links to get started:
 * [[Getting Started]]. How to set up a website for using XMPL
@@ -25,7 +23,7 @@ To learn how to use the various library features, use these links:
 * [[Updating Recipient Data]]. Update recipient data.
 * [[Adding New Recipients through Registration]]. Create registration forms.
 * [[Refer a Friend]]. Create pages that enable recipients to refer others to your site.
-* [[Social Media Tags]]. Add social media sharing to your webpage.
+* [[Social Media Tags]]. Add social media sharing to your webpage (coming soon).
 * [[Web Analytics]]. Gather information about user interaction with the site.
 * [[JavaScript Access]]. Access the XMPL services and controller data from your JavaScript code.
 * [[PDF on Demand]]. Add automatically-generated personalized PDFs to your webpage.
@@ -40,5 +38,5 @@ Technical overviews of the library:
 * [[How Does it Work]]. Explanation of how an XMPL webpage works
 
 Reference:
-* [[Markup Reference]]. Reference to all attributes, elements and expressions that can be used in XMPL
+* [[Markup Reference]]. Reference to all attributes, elements, and expressions that can be used in XMPL
 * [[xmpResource Reference]]. Reference to the XMPL services layer
