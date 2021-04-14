@@ -1,20 +1,20 @@
-In this entry we will look into the options for updating recipient data with XMPL tags.
+In this entry, we will look into the options for updating recipient data with XMPL tags.
 
 Two methods are available:    
 
 1. Using forms to update data with user input
-2. Automatically updating data on page load
+2. Automatically updating data on page load(coming soon)
 
-As an example of a form using XMPL you can look into [**"update.html"**](https://github.com/XMPieLab/XMPL-SDK/blob/master/Sample%20Site/update.html). To set it up and run it use the steps described in the [[Getting Started]] page.
+As an example of a form using XMPL you can look into [**"update.html"**](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html). To set it up and run it using the steps described in the [[Getting Started]] page.
 
 # Setup
 
-Setting up a webpage that carries out updates is done in the same way as any other personalization page. Use the steps described in [Webpage Personalization](https://github.com/XMPieLab/XMPL-SDK/wiki/Webpage Personalization#setup) to set up the required javascript and css references, and to write the basic attributes.
+Setting up a webpage that carries out updates is done in the same way as any other personalization page. Use the steps described in [Webpage Personalization](https://github.com/XMPieLab/XMPL-SDK/wiki/Webpage Personalization#setup) to set up the required javascript and CSS references, and to write the basic attributes.
 
-The project plan is an exception. You should make sure to create write ADORs that can be associated with the elements that you wish to update. As an example you can review the SDK Sample Campaign plan.
+The project plan is an exception. You should make sure to create write ADORs that can be associated with the elements that you wish to update. As an example, you can review the SDK Sample Campaign plan.
 
 # Updating Data through Forms
-Inside Sample site you can find [full example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
+Inside Sample site, you can find [full example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
 
 You can define an HTML form, let the user type in the data you wish them to update, and use the XMPL tags to both associates write ADORs with these values and ensure they get submitted to the server. Consider the following example: 
 
