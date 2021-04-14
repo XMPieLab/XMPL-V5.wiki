@@ -33,7 +33,7 @@ To learn how to use the various library features, use these links:
 * [[Form validation examples]]. Samples of validating the values users enter into form fields.
 * [[User Authentication (SecURL)]]. Protect unauthorized users from accessing private recipient information.
 * [[Error Handling]]. Control the error display on the page.
-* [[Clear Browser Cookies]]. Work with multiple recipients in the same browser session.
+* [[Clear Browser Storage]]. Work with multiple recipients in the same browser.
 
 Technical overviews of the library:
 * [[XMPL Library Infrastructure]]. Discussion of the contents of the library
