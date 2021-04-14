@@ -66,12 +66,14 @@ async - if not passed, a result is returned that when complete will have the rec
 
 After you get the list of ARORs you can use it in the template. For Example:
 ````javascript
-      function setAdorsValue() {
-        $("#FirstName").text(window.xmpProvider.store.xmp.r.FirstName);
-        $("#LastName").text(window.xmpProvider.store.xmp.r.LastName);
-        $("#Email").text(window.xmpProvider.store.xmp.r.Email);
-        $("#Feedback").text(window.xmpProvider.store.xmp.r.Feedback);
-      }
+function setAdorsValue() {
+   $("#FirstName").text(window.xmpProvider.store.xmp.r.FirstName);
+   $("#LastName").text(window.xmpProvider.store.xmp.r.LastName);
+   $("#Email").text(window.xmpProvider.store.xmp.r.Email);
+   $("#Feedback").text(window.xmpProvider.store.xmp.r.Feedback);
+}
 ````
+
+`window.xmpProvider.api.updateAdors(adorsForm)` - create POST request to send list of ADORs in order to update ADORs. This request return an updated list of ADORs. After you get updated data you can update the template.
 
 Note: to get more information about xmpProvider object follow to [the link](https://github.com/XMPieLab/XMPL-NG-SDK/wiki/XmpProvider-NG)
