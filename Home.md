@@ -40,7 +40,7 @@ Technical overviews of the library:
 * [[How Does it Work]]. Explanation of how an XMPL webpage works
 
 XMPL with framework and library
-* [[XMPL with React and Angular NG]]. Examples of how to use React.js and Angular with XMPL.
+* [[XMPL with React and Angular]]. Examples of how to use React.js and Angular with XMPL.
 
 Reference:
 * [[Markup Reference]]. Reference to all attributes, elements, and expressions that can be used in XMPL
