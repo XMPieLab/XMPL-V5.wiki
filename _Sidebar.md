@@ -57,3 +57,5 @@
 **[[Markup Reference]]**
 
 **[[xmpResource Reference]]**
+
+**[[XmpProvider]]**
