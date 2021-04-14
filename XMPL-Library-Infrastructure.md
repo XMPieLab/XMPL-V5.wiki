@@ -1,32 +1,11 @@
 This entry discusses two elements of a personalized site that are required for its setup:
 * the XMPL library
 * the xmpcfg.js configuration file
-
-There's a little bit of AngularJS talk here. It is perfectly fine if you don't understand it. AngularJS details are given to those who are familiar with this system and may want to use some of its elements independently.
+* the xmpProvider
 
 # XMPL Library
 
-The XMPL library is comprised of the following files:
-
-1. **xmp.min.js / xmp.clean.min.js** - a Javascript file defining the custom HTML tags and attributes, as well as page controllers and services to be used by the library. The *.clean.* version of the file does not include AngularJS source code, in case that you are using Angular independently in your site.
-2. **xmp.css** - a stylesheet definition file setting up appearance for some of the tags defined by xmp.min.js.
-3. An images folder - used by xmp.css and xmp.min.js for implementation of several tags.
-
-The main file here is xmp.min.js. It defines three AngularJS modules that provide the XMPL solution:
-
-1. `xmp.services` - defines `xmpResource`. An AngaulrJS service that implements the connection to the XMPL server for performing all personalization-related activities - fetching data, adding and updating recipient data, tracking, and so forth. The service can be preconfigured to connect to a single campaign/project. However, any method in the service can also accept connectivity information, to allow the use of multiple campaign data in the same page (or at least, avoid the preconfiguration).
-2. `xmp.controllers` - defines two controller types: 
-    * `XMPPersonalizedPage` is a controller for a page that is loaded personalized. The personalization is either based on a landing page URL which contains the recipient ID, or the recipient ID was passed by cookies (handled by the controller) to other pages. 
-    * `XMPAnonymousPage` is a controller for a page that is not initially personalized. Personalization may take place later by way of submitting a registration form that is built on top of it, or by programmatic means.    
-Both controllers lay the infrastructure for loading and saving recipient data, and sharing this data with the HTML elements and attributes (directives) that are resident inside their controlled area. For example, `XMPPersonalizedPage` controller, when loaded, collects all ADOR names that are used in the page, and requests their values, based on the recipient ID defined via the page browser URL.
-3. `xmp.directives` - defines many multiple directives - custom elements and attributes - that you can add to your webpage for the sake of personalization. For the person not so savvy with AngularJS, these are the primary tools for personalization. The directives share with the container XMPie controllers the recipient data to minimize data access efforts and therefore go together with it (meaning they are mostly meaningless outside its scope).
-
-In addition to the three main modules, the xmp.min.js code also includes:
-
-1. `xmp.app` - the default application to be used in the ng-app tag. The application makes the XMPL three modules available to the HTML page and javascript code. In addition it preconfigures the xmpResource module with the connection data defined by the **xmpcfg.js** file.
-If you are familiar with AngularJS, you may define your own application. If doing so, then to expose all XMPL functionality include the three modules. In addition, you should configure the xmpResource service with the XMPL connection data.
-2. `xmpResourceDriver` and `xmpControllerDriver` javascript classes - these classes are intended for use if you want to access the XMPie functionality from plain javascript (non AngularJS). They define some convenient methods for accessing the services layer, and methods for accessing XMPie controller data.
-
+**xmp.min.js** - a Javascript file defining the custom HTML tags and attributes used by the library.
 
 # The xmpcfg.js File
 
@@ -47,14 +26,75 @@ The file defines an xmpcfg object with a single 'access' key. In it there are tw
 * `accessToken` - An identifier of the Circle project for the XMPL server to use in order to identify this project/campaign out of the available projects/campaigns.
 * `url` - The URL of the XMPL server to use for this webpage.
 
-For AngularJS users, especially if you define your own `ng-app` application, you should use this data (or the likes of it) to connect to the XMPL server. This data may be preconfigured on the `xmpResource` service using a `.config` statement:
+# xmpProvider
+XMPL provides simple accesses for the XMPL methods. To get access to these methods uses the global variable xmpProvider.  
 
-````javascript
-myApp.config(['xmpResourceProvider', function(inProvider) {
-    inProvider.configure({
-      access:xmpcfg.access
-    });
-}])
-````
+XmpProvider is entry point to the library. XmpProvider includes method render which we use for update HTML elements. XmpProvider has getters as api, store, trackEvent, and bind.
 
-This will set up default configuration for xmpResource service. While you can still call the various service methods with different access data, you should know that this will serve as the default in the case that you don't. The XMPie controllers defined in `xmp.controllers` assume that `xmpResoruce` is preconfigured and don't pass additional access data when using its methods.
+## Api
+Service which provides access to the api call methods. In order to use the API call use the following methods: 
+
+### addRecipient(adors) 
+
+- adors - array of requested ADORs. 
+
+### getAdorValues(accessToken, rid, isLogin, adors, resolved, async) 
+
+- accessToken - string - accessToken from config;
+- rid - string - the recipient ID of the recipient for whom to get the ADORs;
+- isLogin - boolean - set the value to "true" to eliminate the need to make two calls – one login and one ADOR fetching;
+- adors - array - array of requested ADORs;
+- resolved[optional] - array - array of ador names. ADORs in this list should go through asset resolving. Note that it may be that 'resolved' will appear but 'adors' will not;
+- async[optional] - boolean - if not passed, a result is returned that when complete will have the recipient data key/value object. if true, an async request will start a query job on the server, and return with a job ID.  
+
+### updateAdors(adors) 
+
+- adors - an array of requested ADORs. 
+
+### trigger(touchPointID, customizations) 
+
+- touchPointID - touchpoint friendly id 
+
+### events(accessToken, options) 
+
+* accessToken - accessToken from config file;
+* options - options object contain extra data about the event and access data.  
+    * sync - defaults to false. If true the method call becomes synchronous and will return only when the HTTP request is complete. This is generally a bad idea unless you are tracking a page leave event, in which case if you don't use it the event recording may not happen. 
+    * type - can be Page Visit, Clicked, Page Leave 
+    * recipientID - recipient to track this event for. At this point in time tracking is only enabled for cases where the page is personalized, and so recipientID is actually mandatory., 
+    * PageName - can be any string (Link name, Button name), 
+    * ActionName - can be any string (Link name, Button name), 
+    * date - current date string 
+
+    Also, optional parameters that are generated on the client:
+    * ScreenResolution - client window resolution,
+    * Browser - browser name and version,
+    * Platform - os name and version,
+    * HumanLanguage - browser language,
+    * ReferringPageURI - page URL for the page that lead to this page, if relevan,
+    * PageParamы - page query string parameters,
+    * JavaEnabled  - javascript enabled on page. for this solution it'll alwasy be true, value: 'true',
+    * ISLandingPage - indication for landing page, will be added by uCreate XM Server, value: 'TBD',
+    * ClientIP - will be added by server, value: 'TBD',
+    * UserSession - server session ID, will be added by server, value: 'TBD' 
+
+## Bind  
+
+Service which takes document.body, goes to html, reads all html elements in the body, checks what elements should be deleted and bind necessary elements. And do another render. 
+
+## Store 
+
+Service which can return recipient id and adors. To get rid use  window.xmpProvider.store.xmp.recipientID variable. To get ador (e.g., FirstName) use window.xmpProvider.store.xmp.r.FirstName. 
+
+## TrackEvent 
+
+Service which creates tracking events. Service includes methods: 
+* trackingVisit - send an event when a user visits the page
+* trackingLeave - send an event when user leave the page 
+* browserParams – list parameters that can send information about the current browser 
+
+### TrackingLeave 
+
+TrackEvent service provides access to the method trackingLeave. This method will be called when we have on the page attribute xmp-tracking-page-name and when will be called beforeunload event. In order to trigger an event on page leave in react or angular routing, you can use this method manually in component unmount.  
+`window.xmpProvider.trackEvent.trackingLeave()`
+
