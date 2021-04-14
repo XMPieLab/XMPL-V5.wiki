@@ -53,6 +53,8 @@
 
 **[[Browser Support]]**
 
+**[[XMPL with React and Angular]]**
+
 ## Reference
 **[[Markup Reference]]**
 
