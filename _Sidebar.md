@@ -47,7 +47,7 @@
 
 **[[Error Handling]]**
 
-**[[Clear Browser Cookies]]**
+**[[Clear Browser Storage]]**
 
 **[[Video]]**
 
