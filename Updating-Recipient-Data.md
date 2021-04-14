@@ -14,66 +14,83 @@ Setting up a webpage that carries out updates is done in the same way as any oth
 The project plan is an exception. You should make sure to create write ADORs that can be associated with the elements that you wish to update. As an example you can review the SDK Sample Campaign plan.
 
 # Updating Data through Forms
+Inside Sample site you can find [full example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
 
-One option to update user data is by providing the interactive means of a form. You can define an HTML form, let the user type in the data you wish them to update, and use the XMPL tags to both associate write ADORs with these values and ensure they get submitted to the server. Consider the following example:
+You can define an HTML form, let the user type in the data you wish them to update, and use the XMPL tags to both associates write ADORs with these values and ensure they get submitted to the server. Consider the following example: 
 
-````html
-<form xmp-update xmp-success-url="index.html">
-    <ul>
-        <li>
-            First Name : <input type="text" xmp-write-ador="xmp.r['First Name']">
-        </li>
-        <li>
-            Last Name : <input type="text" xmp-write-ador="xmp.r['Last Name']">
-        </li>
-    </ul>
-    <input class="btn-primary" type="submit" value="save">
-</form>	
-````
+```html
+<form xmp-update xmp-success-url="index.html"> 
+  <ul> 
+    <li>First Name: 
+      <input type="text" xmp-write-ador="xmp.r['First Name']"> 
+    </li> 
+    <li>Last Name: 
+      <input type="text" xmp-write-ador="xmp.r['Last Name']"> 
+    </li> 
+  </ul> 
+  <input class="btn-primary" type="submit" value="save"> 
+</form> 
+```
+The form tag has two attributes:  
 
-The form tag has two attributes:    
+**xmp-update** - marks the form for updating ADORs. When the form is submitted upon a submit button click, all ADORs that are associated with it (via the xmp-write-ador attribute in the contained elements) are collected with their respective form values and sent to the server to update the recipient data.  
 
-1. `xmp-update` - marks the form for updating ADORs. When the form is submitted upon a submit button click, all ADORs that are associated with it (via the xmp-write-ador attribute in the contained elements) are collected with their respective form values and sent to the server to update the recipient data.
-2. `xmp-success-url` - provides the URL to navigate to after the form is successfully submitted. You may omit this attribute to remain in the same page after the form is submitted.
+**xmp-success-url** - provides the URL to navigate to after the form is successfully submitted. You may omit this attribute to remain in the same page after the form is submitted.  
 
-Input tags may be used to implement user input. To create a tie between an input field and the matching ADOR, add the `xmp-write-ador` attribute to the input element, and as its value provide an ADOR reference. For example, the following is a field that sets the `First Name` ADOR:
+Input tags may be used to implement user input. To create a tie between an input field and the matching ADOR, add the xmp-write-ador attribute to the input element, and as its value provide an ADOR reference. For example, the following is a field that sets the First Name ADOR:  
 
-````html
-<input type="text" xmp-write-ador="xmp.r['First Name']">
-````
+```html
+<input type="text" xmp-write-ador="xmp.r['First Name']"> 
+```
 
-Note that when you place an ADOR reference using `xmp-write-ador`, then a two-way connection is created. This means that when the page loads, if the ADOR has also a "read" expression, the field is populated with its value.
-In case the value of retrieved ADOR is empty, you can use a xmp-default-value attribute which will be used to define an initial value to the referred write ADOR.
-If you want the field to be empty always, use an ADOR that has only a write expression.
+Note that when you place an ADOR reference using `xmp-write-ador`, then a two-way connection is created. This means that when the page loads if the ADOR has also a "read" expression, the field is populated with its value. In case the value of retrieved ADOR is empty, you can use a xmp-default-value attribute which will be used to define an initial value to the referred write ADOR. If you want the field to be empty always, use an ADOR that has only a written expression.    
 
-Finally, to submit the form use a plain submit button. There is no need to provide any special attribute to the submit button for it to submit the form when clicked. 
+Finally, submit the form using a plain submit button. There is no need to provide any special attribute to the submit button for it to submit the form when clicked. 
 
-Note for AngularJS programmers. Behind the scenes, `xmp-write-ador` is translated to a simple `ng-model`. Apart from what is written in the **"Hidden Fields and Initial Values"** section below, the behavior of `xmp-write-ador` and `ng-model` is identical. Even so, make sure to use `xmp-write-ador` so that it is collected by the form to be saved on the server (`ng-model`s are being ignored).
+### Password Field in Update Form  
 
-## Hidden Fields and Initial Values
+You can allow the user to change the password. In order to mark an input as the new password field in the Update form, use the XMPie.Web.NewPassword fixed ADOR name. In order to mark an input as the existing password field in the Update form, use the XMPie.Web.ExistingPassword fixed ADOR name. For example:    
 
-Sometimes you will want to automatically set values if a form is submitted. This behavior is common with regular forms, and for this purpose hidden input fields are normally used.
+```html
+<form xmp-update> 
+  <ul> 
+    <li>Username: 
+      <input type="text" xmp-write-ador="xmp.r['UsernameAdor']"> 
+    </li> 
+    <li>Existing Password: 
+      <input type="password" xmp-write-ador="xmp.r['XMPie.Web.ExistingPassword']"> 
+    </li> 
+    <li>New Password: 
+      <input type="password" xmp-write-ador="xmp.r['XMPie.Web.NewPassword']"> 
+    </li> 
+  </ul> 
+  <input type="submit" value="Update" /> 
+</form> 
+```
+ 
+## Hidden Fields and Initial Values  
 
-XMPL acts on this practice and allows you to use hidden input fields.
-Normally for these kinds of practices you will want to provide a set value, instead of relying on an existing ADOR value in the database. To do this, set the `value` attribute to the desired value. Consider the following example:
+Sometimes you will want to automatically set values if a form is submitted. This behavior is common with regular forms, and for this purpose, hidden input fields are normally used.    
 
-````html
-<input type="hidden" xmp-write-ador="xmp.r['Update Form Submitted']" 
-       xmp-default-value="true">
-````
+XMPL acts on this practice and allows you to use hidden input fields. Normally for these kinds of practices, you will want to provide a set value, instead of relying on an existing ADOR value in the database. To do this, set the value attribute to the desired value. Consider the following example:    
 
-In this example we have an input field that if placed inside a form will cause the ADOR `Update Form Submitted` to have the value of `true`, if the form is submitted.
+```html
+<input type="hidden" xmp-write-ador="xmp.r['Update Form Submitted']" xmp-default-value="true"> 
+```
 
-This usage goes beyond just hidden fields. You can use the `value` attribute to preset any `xmp-write-ador`, although other than just this limited case of implementing automatic fields, it is better to avoid this practice and initialize the database with the correct initial value. For example, it is recommended to set up the database with the right values if you want a simple initial value for a null field. Set an actual non-null value when a record is created.
+In this example, we have an input field that is placed inside a form that will cause the ADOR Update Form Submitted to have the value of true if the form is submitted.  
 
-## Other Attributes
+## Other Attributes  
 
-It is possible to place other attributes on an update form:
+It is possible to place other attributes on an update form:  
 
-1. `xmp-failure-url` - redirect to the URL provided as a value in case of form fails to submit
-2. `xmp-success-track-action` and `xmp-failure-track-action` - attributes providing the action name to track in case of success or failure to submit the form.
-3. `xmp-success-js` and `xmp-failure-js` - javascript code (normally function calls) to run in case of success or failure to submit the form.
-4. `xmp-success-ng` and `xmp-failure-ng` - For AngularJS programmers. javascript code, evaluated under the Angular scope, to run in case of success or failure to submit the form.
+**xmp-success-url** and **xmp-failure-url** - redirect to the URL provided as a value in case of form success or fails to submit  
+
+**xmp-success-trigger** can be added to trigger an email or external touchpoint to be sent when an activity completes successfully. The attribute value can be an Email Touchpoint ID to use for sending the email. 
+
+**xmp-success-js** and **xmp-failure-js** - javascript code (normally function calls) to run in case of success or failure to submit the form.  
+
+Inside Sample site you can find [example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html) how to use these attributes. 
 
 ## Submit Button Overrides
 
@@ -95,12 +112,11 @@ Coming soon
 
 # Recipient ID on Pages Redirect
 
-Normally you would want to update a recipient input not as a first page. You will also want to redirect to another page after submitting a form.
+Normally you would want to update a recipient input, not as a first page. You will also want to redirect to another page after submitting a form.
 
 When providing redirect instructions, you DO NOT have to place the `rid` parameter in the URL as you did in the initial landing page. XMPL passes the recipient ID through cookies, so at least for the same session redirects will have the recipient ID available for them. Therefore, there is no need for `update.html?rid=XXXX` if it comes from `index.html?rid=XXXX`.
 
-**important!** For this to work you must set up the page and run it through an http server. Use the instructions in [Getting Started](https://github.com/XMPieLab/XMPL-SDK/wiki/Getting-Started#5-install-the-http-server-for-navigation-between-pages) to achieve this.
-
+**important!** For this to work you must set up the page and run it through an http server. Use the instructions in [Getting Started](https://github.com/XMPieLab/XMPL-NG-SDK/wiki/Getting-Started#5-install-the-http-server-for-navigation-between-pages) to achieve this.
 
 # Next
 After learning how to update the data of existing recipients you may want to learn how to create registration forms to add new recipients. To learn more, go to [[Adding New Recipients Through Registration]].
