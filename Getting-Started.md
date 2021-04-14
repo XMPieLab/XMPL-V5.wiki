@@ -64,34 +64,34 @@ Create an 'index.html' file and paste into it the following code:
 
 ````html
 <!doctype html>
-<html lang="en" ng-app="xmp.app">
-<head>
-	<meta charset="utf-8">
-	<title>Sample Recipient Page</title>
-	<link href="./deps/xmp/css/xmp.css" rel="stylesheet" media="screen">
-        <script src="./deps/jquery/jquery-1.10.2.min.js"></script>
-  	<script src="./deps/xmp/js/xmp.min.js"></script>
-	<script src="./xmpcfg.js"></script>
-</head>
-<body>
-	<div ng-controller="XMPPersonalizedPage" xmp-cloak>
-		<div>hello {{xmp.r['First Name']}} {{xmp.r['Last Name']}}</div>
-		<div><img xmp-image-asset="xmp.r['MainImage']"/></div>
-	</div>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Sample Recipient Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="./xmpcfg.js"></script>
+    <script src="./xmpl.min.js"></script>
+  </head>
 
-</body>
+  <body>
+    <div xmp-personalized-controller xmp-cloak>
+      <h1>hello <span xmp-text="xmp.r['FirstName']"></span> <span xmp-text="xmp.r['LastName']"></span></h1>
+      <div><img width="500px" xmp-image-asset="xmp.r['MyImage']"/></div>
+    </div>
+  </body>
+
 </html>
 ````
 
 Save it, and double-click it to load it in your default web browser. 
 At first, you will see nothing. You will have to add a Recipient ID to the file URL in order to see some personalized data.    
 
-In the address bar of the browser change "index.html" to "index.html?rid=Jane.Jones" and press Enter. 
+In the address bar of the browser change "index.html" to "index.html?rid=08f72b0e5ac4e8354fea663a1021fcea" and press Enter. 
 The web page should now look like this:    
-![HelloWorld](https://raw.githubusercontent.com/XMPieLab/XMPL-SDK/master/Images/HelloWorld.png)
+
 
 You can see other personalized pages by providing a different recipient ID. Try for example
-"index.html?rid=Mike.McAndrews" or "index.html?rid=Gina.Green"
+"index.html?rid=Mike.McAndrews" or "index.html?rid=758f9cedb0690145ac854431ece9c7fc"
 
 **Congratulations!** 
 You've created a personalized webpage.
