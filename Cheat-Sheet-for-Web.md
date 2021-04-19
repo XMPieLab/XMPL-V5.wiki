@@ -1,4 +1,4 @@
-If you need to know more about Cheat Sheet for Web in **XMPL-legacy** please follow **[the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Cheat-Sheet-for-Web)**.
+This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Cheat-Sheet-for-Web).
 
 This page is intended for developers who are familiar with the XMPL language. This page acts as a quick reminder for the website creation workflow, and as a source for code snippets that can be easily copied and pasted.
 
