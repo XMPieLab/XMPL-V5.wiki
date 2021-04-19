@@ -1,4 +1,4 @@
-If you need to know more about Webpage Personalization in **XMPL-legacy** please follow **[the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Webpage-Personalization)**.
+This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Webpage-Personalization).
 
 Assuming you have a project set up with a plan, that plan defines a list of ADORs. These ADORs are the variables that can be used in a webpage in order to personalize it.    
 In this section, we will review all ADOR types that can be placed on a webpage, and how to place them.
