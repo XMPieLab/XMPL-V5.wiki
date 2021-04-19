@@ -1,3 +1,5 @@
+If you need to know more about Cheat Sheet for Email in **XMPL-legacy** please follow **[the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Cheat-Sheet-for-Email)**.
+
 This page acts as a quick reminder for the email creation workflow, and as a source for code snippets which can be easily copied and pasted.
 
 Note: Email clients do not support all features which are supported by web browsers. Therefore, XMPL for email only supports that subset of the XMPL language which the email clients support.
