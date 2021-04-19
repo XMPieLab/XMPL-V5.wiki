@@ -1,4 +1,4 @@
-If you need to know more about Web Analytics in **XMPL-legacy** please follow **[the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Web-Analytics)**.
+This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Web-Analytics).
 
 We have an exciting campaign, with flashing graphics and astounding interactivity, and of course, it is personalized.    
 
