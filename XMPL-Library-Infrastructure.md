@@ -1,4 +1,4 @@
-If you need to know more about XMPL Library Infrastructure in **XMPL-legacy** please follow **[the link](https://github.com/XMPieLab/XMPL-SDK/wiki/XMPL-Library-Infrastructure)**.
+This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/XMPL-Library-Infrastructure).
 
 This entry discusses two elements of a personalized site that are required for its setup:
 * the XMPL library
