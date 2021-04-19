@@ -1,4 +1,4 @@
-If you need to know more about Getting Started in **XMPL-legacy** please follow **[the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Getting-Started)**.
+This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Getting-Started).
 
 The following tutorial will take you through the basics of creating a personalized webpage with XMPL.
 The tutorial uses materials that can be downloaded from [this link](https://github.com/XMPieLab/XMPL-NG/zipball/master).
