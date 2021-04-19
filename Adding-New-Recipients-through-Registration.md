@@ -33,8 +33,6 @@ Later in this entry, we will also review how to create a transition on the same 
 
 Using the library HTML tags and attributes you can perform such a transition in the registration form scenario.
 
-# Registration Form
-
 # Registration Form 
 
 A common paradigm for using anonymous pages for which there is support in the XMPL HTML tags and attributes is a registration page. As part of your site, you can create a page that has a registration form. A page visitor can fill in this form and thus be added to your customer database. You can later complete the experience by redirecting to a personalized page, or a transition in the page itself. We will look into both methods.  
