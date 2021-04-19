@@ -1,5 +1,5 @@
 The following tutorial will take you through the basics of creating a personalized webpage with XMPL.
-The tutorial uses materials that can be downloaded from [this link](https://github.com/XMPieLab/XMPL-NG-SDK/zipball/master).
+The tutorial uses materials that can be downloaded from [this link](https://github.com/XMPieLab/XMPL-NG/zipball/master).
 
 # Prerequisite
 As a prerequisite, you should have an XMPie Circle account and an XMPL server connected to it.
@@ -9,7 +9,7 @@ The XMPie Circle account will be used to set up a campaign on your uProduce serv
 
 We'll begin with setting up a Circle project. The project will be tied to a uProduce server on which it will define a campaign to hold the project recipient list and project assets (variable images and preset texts).
 
-The [SDK Materials](https://github.com/XMPieLab/XMPL-NG-SDK/zipball/master) folder contains sample campaign data in the "Sample Campaign" folder that you can use as an example campaign.   
+The [SDK Materials](https://github.com/XMPieLab/XMPL-NG/zipball/master) folder contains sample campaign data in the "Sample Campaign" folder that you can use as an example campaign.   
 Use the following steps to create a new project with the sample campaign data.
 
 1. Log in to [Circle](https://eu2.xmcircle.com/CampaignFlow/) and create a new project (File>New).
@@ -21,13 +21,13 @@ Use the following steps to create a new project with the sample campaign data.
 
 We now have a campaign set up on uProduce, with a basic plan. Now let's add to it a recipient list to be used as a data source.
 
-1. If you just loaded the plan, the current window should be the "Library", if it s not, open it (Build>Library).
+1. If you just loaded the plan, the current window should be the "Library", if its not, open it (Build>Library).
 2. To add a recipient data source, select "Data Source" from the window menu, and then "New Data Source". Browse and select the "Sample Recipients.xlsx" file from the "Sample Campaign" folder. The data source is now loaded. 
-3. We'll now adapt it for web site usage. This will provide all recipients rows with a recipient ID, and convert the text ADORs to values that may be updated in forms. To do so, click "Adapt for Web".
+3. We'll now adapt it for website usage. This will provide all recipients rows with a recipient ID, and convert the text ADORs to values that may be updated in forms. To do so, click "Adapt for Web".
 3. In the dialog box choose "Next". The next step will ask you to specify the format of the recipient ID. We'll use `[[First Name]].[[Last Name]]` (copy this into the text box). Click "Finish" to finalize the data source adaptation. 
 4. In the Library window click "Save".
 
-Finally, we will add some images and preset texts that we can later use in the webpage. When you define assets in uProduce, you can later show a different image or text (usually, an offering) to each recipient, based on what rule you have in the plan, or what is preset in the data.
+Finally, we will add some images and preset texts that we can later use on the webpage. When you define assets in uProduce, you can later show a different image or text (usually, an offering) to each recipient, based on what rule you have in the plan, or what is present in the data.
 
 1. In the "Library" window select the "Assets" tab. The dialog box shows the asset sources list, which is now Empty. Click "New" to create a new asset source.
 2. Select an asset source of type "Local" and provide it with a name, such as "Assets". Click "Save".
@@ -55,7 +55,7 @@ The XMPL library will use the configuration information in this file to connect 
 Now we are ready to create our first website.
 Create a folder on your computer, and copy the "xmpcfg.js" file from the previous step into this folder.
 
-We will need the XMPL library code and some other relevant resources. In the [SDK Materials](https://github.com/XMPieLab/XMPL-SDK/zipball/master) you will find a "Getting Started Site" folder. In it there is a "deps" folder. Copy it to the website folder.   
+We will need the XMPL library code and some other relevant resources. In the [SDK Materials](https://github.com/XMPieLab/XMPL-NG/zipball/master) you will find a "Getting Started Site" folder. In it, there is a "deps" folder. Copy it to the website folder.   
 "deps" folder contain jQuery and the XMPL library in "jQuery" and "xmp" folders respectively. 
 
 # 4. Create your First Webpage
