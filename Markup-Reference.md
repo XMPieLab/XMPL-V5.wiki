@@ -1,3 +1,5 @@
+If you need to know more about Markup Reference in **XMPL-legacy** please follow **[the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Markup-Reference)**.
+
 The following provides a full reference for all markup that you can add to your webpage when including XMPL.
 
 # Setup
