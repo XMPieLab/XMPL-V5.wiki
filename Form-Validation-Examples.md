@@ -1,4 +1,4 @@
-If you need to know more about Form Validation Examples in **XMPL-legacy** please follow **[the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Form-validation-examples)**.
+This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Form-validation-examples).
 
 This page contains a range of code samples that demonstrate different form field validation techniques available with XMPL.
 
