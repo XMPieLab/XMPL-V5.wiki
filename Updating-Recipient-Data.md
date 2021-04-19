@@ -1,3 +1,5 @@
+If you need to know more about Updating Recipient Data in **XMPL-legacy** please follow **[the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Updating-Recipient-Data)**.
+
 In this entry, we will look into the options for updating recipient data with XMPL tags.
 
 Two methods are available:    
