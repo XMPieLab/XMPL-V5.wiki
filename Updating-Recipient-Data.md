@@ -5,16 +5,16 @@ Two methods are available:
 1. Using forms to update data with user input
 2. Automatically updating data on page load(coming soon)
 
-As an example of a form using XMPL you can look into [**"update.html"**](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html). To set it up and run it using the steps described in the [[Getting Started]] page.
+As an example of a form using XMPL you can look into [**"update.html"**](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html). To set it up and run it using the steps described in the [[Getting Started]] page.
 
 # Setup
 
-Setting up a webpage that carries out updates is done in the same way as any other personalization page. Use the steps described in [Webpage Personalization](https://github.com/XMPieLab/XMPL-SDK/wiki/Webpage Personalization#setup) to set up the required javascript and CSS references, and to write the basic attributes.
+Setting up a webpage that carries out updates is done in the same way as any other personalization page. Use the steps described in [Webpage Personalization](https://github.com/XMPieLab/XMPL-NG/wiki/Webpage Personalization#setup) to set up the required javascript and CSS references, and to write the basic attributes.
 
 The project plan is an exception. You should make sure to create write ADORs that can be associated with the elements that you wish to update. As an example, you can review the SDK Sample Campaign plan.
 
 # Updating Data through Forms
-Inside Sample site, you can find [full example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
+Inside Sample site, you can find [full example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
 
 You can define an HTML form, let the user type in the data you wish them to update, and use the XMPL tags to both associates write ADORs with these values and ensure they get submitted to the server. Consider the following example: 
 
@@ -90,7 +90,7 @@ It is possible to place other attributes on an update form:
 
 **xmp-success-js** and **xmp-failure-js** - javascript code (normally function calls) to run in case of success or failure to submit the form.  
 
-Inside Sample site you can find [example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html) how to use these attributes. 
+Inside Sample site you can find [example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html) how to use these attributes. 
 
 ## Submit Button Overrides
 
@@ -116,7 +116,7 @@ Normally you would want to update a recipient input, not as a first page. You wi
 
 When providing redirect instructions, you DO NOT have to place the `rid` parameter in the URL as you did in the initial landing page. XMPL passes the recipient ID through cookies, so at least for the same session redirects will have the recipient ID available for them. Therefore, there is no need for `update.html?rid=XXXX` if it comes from `index.html?rid=XXXX`.
 
-**important!** For this to work you must set up the page and run it through an http server. Use the instructions in [Getting Started](https://github.com/XMPieLab/XMPL-NG-SDK/wiki/Getting-Started#5-install-the-http-server-for-navigation-between-pages) to achieve this.
+**important!** For this to work you must set up the page and run it through an http server. Use the instructions in [Getting Started](https://github.com/XMPieLab/XMPL-NG/wiki/Getting-Started#5-install-the-http-server-for-navigation-between-pages) to achieve this.
 
 # Next
 After learning how to update the data of existing recipients you may want to learn how to create registration forms to add new recipients. To learn more, go to [[Adding New Recipients Through Registration]].
