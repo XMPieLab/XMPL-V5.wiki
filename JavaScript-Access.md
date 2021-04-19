@@ -10,6 +10,7 @@ You can see example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%
 
 XMPL provides simple accesses for the XMPL methods. To get access to these methods uses the global variable xmpProvider.
 
+You can see example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-js-syntax.html)
 ````javascript
 <script>
 
