@@ -91,6 +91,7 @@ To update data from xmpl library you can subscribe to the changes in UI. When so
       .subscribe(() => (window as any).xmpProvider.bind(document.body).render()); 
   } 
 ```
+Code example you can find [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/angular/src/app/app.component.ts).
 
 ### Attribute syntax 
 
@@ -98,7 +99,7 @@ Since Angular has been using special syntax for their templates, for avoiding co
 
 For attributes xmp-src, xmp-href you can use syntax  `<img xmp-src="images/xmp.r['Image2']"/>` 
 
-### Using xmpl library with angular syntax 
+### Using XMPL library with Angular syntax 
 
 In order to get data from API you can use method **getAdorValues ** from API inside xmpProvider
 Inside ngOnInit create API call to get ADORs value. When data is ready you can get ADORs value from the object `window.xmpProvider.store.xmp.r`
@@ -139,3 +140,4 @@ When you get data from API response you can save the value to properties and use
   </div> 
 </div>
 ```
+Code example you can find [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/angular/src/app/pages/update-with-angular-syntax-personalized-page/update-with-angular-syntax-personalized-page.component.ts).
