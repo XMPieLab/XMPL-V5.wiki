@@ -74,7 +74,7 @@ When you get data from API response you can save this value to the state and use
   </div> 
 </div> 
 ```
- 
+Code example you can find [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/ProfileInformation.js).
 
 # Angular 
 
