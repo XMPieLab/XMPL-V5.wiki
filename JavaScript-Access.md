@@ -4,8 +4,6 @@ When creating your webpage you may want to access the XMPL objects from your Jav
 
 If you are working with AngularJS, calling the services from your code is a simple matter of including the `xmpResource` service, which should be available once you include the basic XMPL javascript (xmp.min.js).   
 
-You can see example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-js-syntax.html)
-
 # Access the XmpProvider in a Non-XMPL Page
 
 XMPL provides simple accesses for the XMPL methods. To get access to these methods uses the global variable xmpProvider.
