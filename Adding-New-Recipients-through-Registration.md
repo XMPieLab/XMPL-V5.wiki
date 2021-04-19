@@ -11,7 +11,7 @@ So far, in [[Webpage Personalization]] and [[Updating Recipient Data]] we saw pa
 There are other scenarios where we will want to use XMPL HTML tags and attributes that do not involve the initial loading of a recipient. For example, we may want to create a registration form in which initially there is no recipient, but only after the user submits the data we direct him to a personalized page (or not). There are scenarios where we will want to use XMPL outside of a viewer = recipient paradigm.
 All these scenarios cannot use the regular personalization schema. 
 
-For these cases, we have the Anonymous page controller. To set it up on a page use the same steps used with a personalized page, described [here](https://github.com/XMPieLab/XMPL-NG-SDK/wiki/Webpage-Personalization#setup), but with two differences:
+For these cases, we have the Anonymous page controller. To set it up on a page use the same steps used with a personalized page, described [here](https://github.com/XMPieLab/XMPL-NG/wiki/Webpage-Personalization#setup), but with two differences:
 
 1. Define anonymous page controller as `xmp-anonymous-controller`.
 2. There is no need to access the page with a `rid` parameter at the URL, as there is no **r**, meaning a recipient.
@@ -23,7 +23,7 @@ The body tag for an anonymous page:
 </body> 
 ````
 
-As an example, you can review the registration sample [here](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/registration.html).
+As an example, you can review the registration sample [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/registration.html).
 
 Once you set up a page to be an anonymous page, it means that it does not initially load data. You can still use all personalization tags, wherever it makes sense. For example, you can create a registration form, as we will soon, and use the same ADOR references as you did with the update form, to indicate which fields should be used to create the initial values for a recipient.
 
@@ -37,7 +37,7 @@ Using the library HTML tags and attributes you can perform such a transition in 
 
 A common paradigm for using anonymous pages for which there is support in the XMPL HTML tags and attributes is a registration page. As part of your site, you can create a page that has a registration form. A page visitor can fill in this form and thus be added to your customer database. You can later complete the experience by redirecting to a personalized page, or a transition in the page itself. We will look into both methods.  
 
-Inside Sample site you can find [full example](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/registration.html).
+Inside Sample site you can find [full example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/registration.html).
 
 We will start with defining such a form. Assuming that we have the `xmp-anonymous-controller` value set up, it is quite simple. Consider the following example of such a form: 
 
@@ -68,7 +68,7 @@ Add the `xmp-password` attribute to the password input that is connected to the 
 Add the `xmp-confirm-password` attribute to the second input where the user will re-enter the password. 
 
 # Transitioning an Anonymous Page to a Personalized Page
-In [registration-and-update-page.html](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/registration-and-update-page.html) you will find an example of such a page. 
+In [registration-and-update-page.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/registration-and-update-page.html) you will find an example of such a page. 
 Let's assume that you don't want to redirect the page to another URL. You prefer to transition the page to become personalized once the registration form is submitted. It is possible to do so since once a form is submitted, all ADORs used in the page (even if currently hidden) are retrieved for the newly created recipient, as well as its fresh recipient ID. 
 
 To implement the "before" and "after" cases the page uses display: none styles for the existing recipient info. And when we have rid in our store use it.  
