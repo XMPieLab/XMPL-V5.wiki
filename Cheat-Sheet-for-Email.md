@@ -1,4 +1,4 @@
-If you need to know more about Cheat Sheet for Email in **XMPL-legacy** please follow **[the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Cheat-Sheet-for-Email)**.
+This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Cheat-Sheet-for-Email).
 
 This page acts as a quick reminder for the email creation workflow, and as a source for code snippets which can be easily copied and pasted.
 
