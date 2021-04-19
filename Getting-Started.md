@@ -3,6 +3,8 @@ This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the 
 The following tutorial will take you through the basics of creating a personalized webpage with XMPL.
 The tutorial uses materials that can be downloaded from [this link](https://github.com/XMPieLab/XMPL-NG/zipball/master).
 
+The main code for getting started you can find [here](https://github.com/XMPieLab/XMPL-NG/tree/main/Getting%20Started%20Site)
+
 # Prerequisite
 As a prerequisite, you should have an XMPie Circle account and an XMPL server connected to it.
 The XMPie Circle account will be used to set up a campaign on your uProduce server, and the XMPL server will be used to communicate that campaign information with the website.
