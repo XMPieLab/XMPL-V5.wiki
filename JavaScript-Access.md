@@ -2,7 +2,7 @@ When creating your webpage you may want to access the XMPL objects from your Jav
 
 If you are working with AngularJS, calling the services from your code is a simple matter of including the `xmpResource` service, which should be available once you include the basic XMPL javascript (xmp.min.js).   
 
-You can see example [here](https://github.com/XMPieLab/XMPL-NG-SDK/blob/main/Sample%20sites/jquery/pages/update-profile-js-syntax.html)
+You can see example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-js-syntax.html)
 
 # Access the XmpProvider in a Non-XMPL Page
 
@@ -76,4 +76,4 @@ function setAdorsValue() {
 
 `window.xmpProvider.api.updateAdors(adorsForm)` - create POST request to send list of ADORs in order to update ADORs. This request return an updated list of ADORs. After you get updated data you can update the template.
 
-Note: to get more information about xmpProvider object follow to [the link](https://github.com/XMPieLab/XMPL-NG-SDK/wiki/XmpProvider-NG)
+Note: to get more information about xmpProvider object follow to [the link](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider-NG)
