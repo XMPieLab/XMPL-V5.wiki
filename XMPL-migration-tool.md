@@ -34,13 +34,14 @@ not yet supported in version 4.0
 This file stores information about attributes that are not yet supported.
 7. Inside HTML files you can find comments that describe what attributes are not supported.
 ````html
-	<tbody>
-		<!--xmp-repeat not yet supported in version 4.0--><tr xmp-repeat="item in xmp.r['Kids']">
-			<td>{{item['FirstName']}}</td>
-			<td>{{item['LastName']}}</td>
-			<td>{{item['Gender']}}</td>
-		</tr>
-	</tbody>
+<tbody>
+<!--xmp-repeat not yet supported in version 4.0-->
+  <tr xmp-repeat="item in xmp.r['Table']">
+	<td>{{item['FirstName']}}</td>
+	<td>{{item['LastName']}}</td>
+	<td>{{item['Gender']}}</td>
+  </tr>
+</tbody>
 ````
 
 
