@@ -44,7 +44,8 @@ This file stores information about attributes that are not yet supported.
 </tbody>
 ````
 
+### Single file
+Insert inside command line `node migration.js [[Path\to\the\file]]`
 
-## Single file
-
-## Folder
+### Folder
+Insert inside command line `node migration.js [[Path\to\the\folder]]`
