@@ -90,12 +90,12 @@ Create an 'index.html' file and paste into it the following code:
 Save it, and double-click it to load it in your default web browser. 
 At first, you will see nothing. You will have to add a Recipient ID to the file URL in order to see some personalized data.    
 
-In the address bar of the browser change "index.html" to "index.html?rid=08f72b0e5ac4e8354fea663a1021fcea" and press Enter. 
+In the address bar of the browser change "index.html" to "index.html?rid=Allison.White" and press Enter. 
 The web page should now look like this:    
 ![Allison](https://user-images.githubusercontent.com/55182060/114714335-afead980-9d3a-11eb-87dc-2b4e9aecb282.jpg)
 
 You can see other personalized pages by providing a different recipient ID. Try for example
-"index.html?rid=Mike.McAndrews" or "index.html?rid=758f9cedb0690145ac854431ece9c7fc"
+"index.html?rid=Allison.White" or "index.html?rid=Carry.Simmons"
 
 **Congratulations!** 
 You've created a personalized webpage.
