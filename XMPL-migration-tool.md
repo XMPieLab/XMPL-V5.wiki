@@ -1,4 +1,4 @@
-To convert xmpl pages to the new version you can use [migration tool]().
+To convert xmpl pages to the new version you can use [migration tool](https://github.com/XMPieLab/XMPL-NG/tree/main/Migration%20tool).
 
 ## Prerequisite
 As a prerequisite, you should install NodeJS. If you don't have a node, go to [https://nodejs.org/](https://nodejs.org/), download the installer, and install it.
