@@ -91,7 +91,7 @@ At first, you will see nothing. You will have to add a Recipient ID to the file 
 
 In the address bar of the browser change "index.html" to "index.html?rid=Allison.White" and press Enter. 
 The web page should now look like this:    
-![Allison](https://user-images.githubusercontent.com/55182060/114714335-afead980-9d3a-11eb-87dc-2b4e9aecb282.jpg)
+![Allison1](https://user-images.githubusercontent.com/55182060/115581622-da0b4100-a2d0-11eb-9475-bf45f2b2ced6.jpg)
 
 You can see other personalized pages by providing a different recipient ID. Try for example
 "index.html?rid=Allison.White" or "index.html?rid=Carry.Simmons"
