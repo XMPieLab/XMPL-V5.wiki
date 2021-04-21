@@ -59,8 +59,7 @@ The XMPL library will use the configuration information in this file to connect 
 Now we are ready to create our first website.
 Create a folder on your computer, and copy the "xmpcfg.js" file from the previous step into this folder.
 
-We will need the XMPL library code and some other relevant resources. In the [SDK Materials](https://github.com/XMPieLab/XMPL-NG/zipball/main) you will find a "Getting Started Site" folder. In it, there is a "deps" folder. Copy it to the website folder.   
-"deps" folder contain jQuery and the XMPL library in "jQuery" and "xmp" folders respectively. 
+We will need the XMPL library code and some other relevant resources. In the [SDK Materials](https://github.com/XMPieLab/XMPL-NG/zipball/main) you will find a "Getting Started Site" folder. 
 
 # 4. Create your First Webpage
 
