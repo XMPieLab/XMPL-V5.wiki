@@ -44,12 +44,6 @@ To add text content use attribute xmp-text where value of attribute is ADORs. Fo
 * xmp['r']['ador'] 
 * xmp['r'].ador 
 
-**#### XMPieRecipientKey ADOR**
-
-**````html**
-**{{xmp.r.XMPieRecipientKey}}**
-**````**
-
 #### Graphic (Image)
 Use xmp-image-asset with an img element to set it with an image which is an asset from the Circle project. The value of the xmp-image-asset attribute is an ADOR reference, whose value for a recipient will be an asset name. Use this directive outside the form element.  
 
