@@ -13,7 +13,7 @@ The XMPie Circle account will be used to set up a campaign on your uProduce serv
 
 We'll begin with setting up a Circle project. The project will be tied to a uProduce server on which it will define a campaign to hold the project recipient list and project assets (variable images and preset texts).
 
-The [SDK Materials](https://github.com/XMPieLab/XMPL-NG/zipball/master) folder contains sample campaign data in the "Sample Campaign" folder that you can use as an example campaign.   
+The [SDK Materials](https://github.com/XMPieLab/XMPL-NG/zipball/main) folder contains sample campaign data in the "Sample Campaign" folder that you can use as an example campaign.   
 Use the following steps to create a new project with the sample campaign data.
 
 1. Log in to [Circle](https://eu2.xmcircle.com/CampaignFlow/) and create a new project (File>New).
