@@ -1,7 +1,7 @@
 This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Getting-Started).
 
 The following tutorial will take you through the basics of creating a personalized webpage with XMPL.
-The tutorial uses materials that can be downloaded from [this link](https://github.com/XMPieLab/XMPL-NG/zipball/master).
+The tutorial uses materials that can be downloaded from [this link](https://github.com/XMPieLab/XMPL-NG/zipball/main).
 
 The main code for getting started you can find [here](https://github.com/XMPieLab/XMPL-NG/tree/main/Getting%20Started%20Site)
 
@@ -59,7 +59,7 @@ The XMPL library will use the configuration information in this file to connect 
 Now we are ready to create our first website.
 Create a folder on your computer, and copy the "xmpcfg.js" file from the previous step into this folder.
 
-We will need the XMPL library code and some other relevant resources. In the [SDK Materials](https://github.com/XMPieLab/XMPL-NG/zipball/master) you will find a "Getting Started Site" folder. In it, there is a "deps" folder. Copy it to the website folder.   
+We will need the XMPL library code and some other relevant resources. In the [SDK Materials](https://github.com/XMPieLab/XMPL-NG/zipball/main) you will find a "Getting Started Site" folder. In it, there is a "deps" folder. Copy it to the website folder.   
 "deps" folder contain jQuery and the XMPL library in "jQuery" and "xmp" folders respectively. 
 
 # 4. Create your First Webpage
