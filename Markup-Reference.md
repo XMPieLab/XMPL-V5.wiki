@@ -172,7 +172,7 @@ Add xmp-failure-js to run javascript code when the activity fails. The attribute
 ### xmp-failure-ng
 Not supported
 
-#Tracking
+# Tracking
 
 ### xmp-tracking-page-name
 xmp-tracking-page-name attribute should be placed on the top-level element, containing the controller element. This would be the element for which you defined xmp-personalized-controller. Its value will be the page name for purposes of tracking.   
