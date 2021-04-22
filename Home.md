@@ -45,4 +45,4 @@ XMPL with framework and library
 Reference:
 * [[Markup Reference]]. Reference to all attributes, elements, and expressions that can be used in XMPL
 * [[xmpResource Reference]]. Reference to the XMPL services layer
-* [[XmpProvider]]. Reference to xmpProvider object.
+* [[XmpProvider]]. Reference to xmpProvider class.
