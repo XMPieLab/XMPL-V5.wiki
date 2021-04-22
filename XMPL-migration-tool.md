@@ -43,6 +43,9 @@ This file stores information about attributes that are not yet supported.
   </tr>
 </tbody>
 ````
+**Note.** You need to check what script and order script you include to head. More information you can find [here](https://github.com/XMPieLab/XMPL-NG/wiki/Cheat-Sheet-for-Web#head).
+
+**Note.** Migration tool does not delete unneeded code.
 
 ### Single file
 Insert inside command line `node migration.js [[Path\to\the\file]]`
