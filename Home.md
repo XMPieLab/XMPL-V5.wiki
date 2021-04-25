@@ -38,8 +38,8 @@ To learn how to use the various library features, use these links:
 * [[Clear Browser Storage]]. Work with multiple recipients in the same browser.
 
 Technical overviews of the library:
-* [[XMPL Library Infrastructure]]. Discussion of the contents of the library
-* [[How Does it Work]]. Explanation of how an XMPL webpage works
+* [[XMPL Library Infrastructure]]. Discusses the contents of the library
+* [[How Does it Work]]. Explains how an XMPL webpage works
 
 XMPL with framework and library
 * [[XMPL with React and Angular]]. Examples of how to use React.js and Angular with XMPL.
