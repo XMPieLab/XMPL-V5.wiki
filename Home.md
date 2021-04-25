@@ -1,8 +1,8 @@
 Welcome to XMPL-NG. 
 
-XMPL technology is part of the XMPie OpenXM technology stack that includes the XMPL HTML, XMPL JavaScript and XMPL Rest API.
+XMPL technology is part of the XMPie OpenXM technology stack that includes XMPL HTML, XMPL JavaScript and XMPL Rest API.
 
-If you need to know more about XMPL-legacy please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki).
+If you wish to know about XMPL-legacy, please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki).
 
 If you are already familiar with XMPL you may want to quickly consult our [Cheat Sheet](https://github.com/XMPieLab/XMPL-NG/wiki/Cheat-Sheet-for-Web). Otherwise, read on.
 
