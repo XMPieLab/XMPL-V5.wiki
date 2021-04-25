@@ -44,7 +44,7 @@ Technical overviews of the library:
 XMPL with framework and library:
 * [[XMPL with React and Angular]]. Examples of how to use React.js and Angular with XMPL
 
-Reference materials:
+Reference material:
 * [[Markup Reference]]. Reference to all attributes, elements, and expressions that can be used in XMPL
 * [[xmpResource Reference]]. Reference to the XMPL services layer
 * [[XmpProvider]]. Reference to xmpProvider class
