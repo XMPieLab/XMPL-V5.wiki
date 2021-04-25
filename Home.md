@@ -2,7 +2,7 @@
 
 XMPL technology is part of the XMPie OpenXM technology stack that includes XMPL HTML, XMPL JavaScript and XMPL Rest API.
 
-<mark>Note: To learn about XMPL-Legacy, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki).</mark>
+<span style="background-color: #FFFF00"Note: To learn about XMPL-Legacy, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki).</span>
 
 If you are already familiar with XMPL, you may want to quickly consult our [Cheat Sheet](https://github.com/XMPieLab/XMPL-NG/wiki/Cheat-Sheet-for-Web). Otherwise, read on.
 
