@@ -1,7 +1,10 @@
 The following tutorial will take you through the basics of creating a personalized webpage with XMPL.
-The tutorial uses materials that can be downloaded from [this link](https://github.com/XMPieLab/XMPL-NG/zipball/main).
 
-The code samples for getting started can be found [here](https://github.com/XMPieLab/XMPL-NG/tree/main/Getting%20Started%20Site).
+Before you begin,
+
+* Download the [tutorial materials](https://github.com/XMPieLab/XMPL-NG/zipball/main)
+
+* Access the [code samples](https://github.com/XMPieLab/XMPL-NG/tree/main/Getting%20Started%20Site)
 
 **Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Getting-Started).
 
