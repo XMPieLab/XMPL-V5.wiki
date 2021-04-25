@@ -45,7 +45,7 @@ To add text content use the xmp-text attribute, where the value of the attribute
 * xmp['r'].ador 
 
 #### Graphic (Image)
-Use xmp-image-asset with an image element to set it with an image that is an asset from the Circle project. The value of the xmp-image-asset attribute is an ADOR reference, whose value for a recipient will be an asset name. Use this directive outside the form element.  
+Use `xmp-image-asset` with an image element to set it with an image that is an asset from the Circle project. The value of the `xmp-image-asset` attribute is an ADOR reference, whose value for a recipient will be an asset name. Use this directive outside the form element.  
 
 For example, the following sets the image with an asset which is the value of the xmp.r.MyAdor ADOR: 
 ```html
