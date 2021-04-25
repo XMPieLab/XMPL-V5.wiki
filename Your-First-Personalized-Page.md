@@ -37,7 +37,7 @@ Let's review the basic webpage body:
 
 ## The Controller Tag
 
-To use XMPL library you must defines `xmp-personalized-controller` or `xmp-anonymous-controller`.
+To use the XMPL library you must define `xmp-personalized-controller` or `xmp-anonymous-controller`.
 - `xmp-personalized-controller` - for personalized webpages where the personalization content is set up by the URL, which contains the recipient ID.
 - `xmp-anonymous-controller` - for pages that may not contain personalization initially, but may at a later stage. An example of this is a registration page, where the webpage viewer is not initially a recipient, but only becomes one once the registration form is submitted.
 
