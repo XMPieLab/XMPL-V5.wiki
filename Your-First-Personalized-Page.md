@@ -7,7 +7,7 @@ Let's turn to the page source.
 
 # The Header
 
-The header for the page looks like this:
+The header of the page looks like this:
 
 ````html
 <head>
