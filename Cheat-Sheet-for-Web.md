@@ -34,7 +34,7 @@ Landing pages (the page you link to with the recipient ID):
 YOUR PERSONAL CONTENT HERE
 </body>
 ````
-To use a custom failure page add xmp-failure-url="error.html" to the list of attributes, where error.html is your failure page.
+To use a custom failure page, add xmp-failure-url="error.html" to the list of attributes, where error.html is your failure page.
 
 # ADORs
 #### Text 
