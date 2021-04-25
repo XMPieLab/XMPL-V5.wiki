@@ -22,7 +22,7 @@ Use the following links to get started:
 * [[Getting Started]]. Set up a website for using XMPL.
 * [[Your First Personalized Page]]. Create a simple personalized webpage.
 
-Learn how to use the various library features using the following links:    
+Learn how to use the various library features using these links:    
 * [[Webpage Personalization]]. Personalize a webpage using ADORs.
 * [[Updating Recipient Data]]. Update recipient data.
 * [[Adding New Recipients through Registration]]. Create registration forms.
