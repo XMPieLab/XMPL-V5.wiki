@@ -18,7 +18,7 @@ The header of the page looks like this:
     <script src="./xmpl.min.js"></script>
   </head>
 ````
-The link tag in the header contains a reference to the XPML library and XMPL config file. It is necessary to define the files in the <head> tag.
+The link tag in the header contains a reference to the XPML library and XMPL config file. It is necessary to define the files in the head tag.
 
 # The Body
 
