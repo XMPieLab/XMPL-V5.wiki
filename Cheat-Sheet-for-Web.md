@@ -118,7 +118,7 @@ Radio buttons get a slightly different form:
 	<input type="radio" value="Antique"  xmp-write-ador="xmp.r.MyAdor">Antique <br/>
 ````
 # Self Registration (GURL)
-The self registration requires an xmp-anonymous-controller:
+The self registration requires an `xmp-anonymous-controller`:
 ````html
 <body xmp-anonymous-controller
       xmp-cloak>
