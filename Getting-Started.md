@@ -97,7 +97,7 @@ The web page should now look like this:
 ![Allison1](https://user-images.githubusercontent.com/55182060/115581622-da0b4100-a2d0-11eb-9475-bf45f2b2ced6.jpg)
 
 You can see other personalized pages by providing a different recipient ID. Try for example
-"index.html?rid=Allison.White" or "index.html?rid=Carry.Simmons"
+"index.html?rid=Ann.Blake" or "index.html?rid=Carry.Simmons"
 
 **Congratulations!** 
 You've created a personalized webpage.
