@@ -11,8 +11,8 @@ XMPL is a JavaScript library that adds personalization to your HTML page. Use th
 Additional features that the library supports include:
 
 * Update recipient data through update forms
-* Add new recipients to your database via registration and the soon-to-be-released referral forms
-* Update the data based on recipient behavior (coming soon)
+* Add new recipients to your database via registration and referral forms (referral forms - coming soon)
+* Update data based on recipient behavior (coming soon)
 * Use XMPie's tracking infrastructure through tracking tags
 * Post on Facebook or share via Twitter (coming soon)
 
