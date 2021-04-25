@@ -1,6 +1,6 @@
 This page is intended for developers who are familiar with the XMPL language. This page acts as a quick reminder for the website creation workflow, and as a source for code snippets that can be easily copied and pasted.
 
-**Note:** To learn about XMPL-Legacy, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Cheat-Sheet-for-Web).
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Cheat-Sheet-for-Web).
 
 # Download the Config File
 1. In Circle, open the project that you wish to connect to.
