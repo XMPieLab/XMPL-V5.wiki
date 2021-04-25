@@ -75,7 +75,7 @@ The `MyImage` ADOR is used as the value of an `xmp-image-asset` attribute of an 
 
 `xmp-image-asset` is used specifically for assets that are hosted on the uProduce server.
 
-##Scripts
+## Scripts
 
 The head of the html contains references to scripts used by the webpage:
 
