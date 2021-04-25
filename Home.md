@@ -19,8 +19,8 @@ Additional features that the library supports include:
 The library communicates with the XMPie campaign via an XMPL server. The server defines a collection of REST services for the library that you can use independently if you wish to perform custom or client-side activity without involving the XMPie client library. This SDK also includes information about these REST services.
 
 Use the following links to get started:
-* [[Getting Started]]. How to set up a website for using XMPL
-* [[Your First Personalized Page]]. How to create a simple personalized webpage
+* [[Getting Started]]. Set up a website for using XMPL
+* [[Your First Personalized Page]]. Create a simple personalized webpage
 
 To learn how to use the various library features, use these links:    
 * [[Webpage Personalization]]. Personalize a webpage using ADORs.
