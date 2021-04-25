@@ -54,7 +54,7 @@ Actual personalization occurs in the contents of the topmost div:
 ````html
 <h1>hello <span xmp-text="xmp.r['FirstName']"></span> <span xmp-text="xmp.r['LastName']"></span></h1>
 ````
-To show text inside page you can use the attribute `xmp-text`.
+To show text inside the page you can use the `xmp-text` attribute.
 
 Note the `xmp-text="xmp.r['FirstName']"` ` xmp-text="xmp.r['LastName']"`. This form of writing retrieves the literal value of the respective ADOR for the recipient, in this example `FirstName` and `LastName`. As a result we will see `hello Jane Jones`, for example, if the recipient id is `Jane.Jones`.
 
