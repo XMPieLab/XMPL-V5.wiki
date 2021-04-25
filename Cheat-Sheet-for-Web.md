@@ -64,13 +64,13 @@ When the ADOR value is the class name:
 ````html
 <p xmp-class="xmp.r.FirstName" class="base">Text</p> 
 ````
-In this case, also ensure to add all possible ADOR values as class definitions in your site's CSS.
+In this case, make sure to add all possible ADOR values as class definitions in your site's CSS.
 
 Use of expression to determine the class name:
 ````html
 <p xmp-class="{'gold': xmp.r['FirstName'] === 'David', 'plain': xmp.r.LastName === 'NewLastName12221' }" class="base">Text</p> 
 ````
-In this case, also ensure to add the class options to your site CSS.
+In this case, make sure to add the class options to your site CSS.
 
 #### Visibility 
 Show a tag only if the expression is true:
