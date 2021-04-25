@@ -86,7 +86,7 @@ The head of the html contains references to scripts used by the webpage:
   </head>
 ````
 
-The first link includes the xmpcfg.js file that we downloaded from Circle. This file includes the connection data for the project. XMPL uses it to connect to the XMPL server, and fetch the particular project data.
+The first link includes the `xmpcfg.js` file that was downloaded from Circle. This file includes the connection data for the project. XMPL uses it to connect to the XMPL server and fetch the particular project data.
 The second link includes the XMPL javascript code. This script defines the directives (HTML tags and attributes).
 
 You are done!
