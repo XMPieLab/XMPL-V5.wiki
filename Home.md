@@ -1,4 +1,4 @@
-**Welcome to XMPL-NG. **
+**Welcome to XMPL-NG.**
 
 XMPL technology is part of the XMPie OpenXM technology stack that includes XMPL HTML, XMPL JavaScript and XMPL Rest API.
 
