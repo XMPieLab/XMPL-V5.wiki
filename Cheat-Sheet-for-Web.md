@@ -139,8 +139,8 @@ And the form is as follows:
 Coming soon
 
 # Form Validation
-It is common for a form to use validation. XMPL is based on vanilla javascript. 
-**There are more form validation examples here: [[Form validation examples]]**
+It is common for a form to use validation. XMPL is based on Vanilla JavaScript. 
+See [[Form validation examples]]
 
 # Triggered Touchpoint
 To trigger an email or external touchpoint on submitting a form, use ````xmp-success-trigger````
