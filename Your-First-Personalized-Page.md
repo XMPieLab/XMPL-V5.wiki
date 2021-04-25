@@ -5,6 +5,8 @@ In this entry we will look into a basic personalized page. To set it up review t
 The webpage displays a single image and text. The actual image and text displayed are determined by the rid parameter passed at the browser URL. 
 Let's turn to the page source.
 
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Your-First-Personalized-Page).
+
 # The Header
 
 The header for the page looks like this:
