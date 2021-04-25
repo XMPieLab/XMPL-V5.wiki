@@ -1,6 +1,4 @@
-This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Your-First-Personalized-Page).
-
-In this entry we will look into a basic personalized page. To set it up review the [[Getting Started]] entry. The webpage can be also found [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Getting%20Started%20Site/index.html).
+In this entry, we will look into a basic personalized page. To set it up review the [[Getting Started]] entry. The webpage can be also found [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Getting%20Started%20Site/index.html).
 
 The webpage displays a single image and text. The actual image and text displayed are determined by the rid parameter passed at the browser URL. 
 Let's turn to the page source.
