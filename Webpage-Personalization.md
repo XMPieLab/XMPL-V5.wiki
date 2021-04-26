@@ -76,11 +76,11 @@ Variable images can either come from the uProduce server as assets, or reside on
 <img xmp-src="images/xmp.r['Image2']"/> 
 ```
 
-In the first img tag the `xmp-image-asset` attribute is used. Its value is an ADOR reference. When evaluated, the asset with the value of the ADOR MainImage for the recipient will be placed as the source of the image.  
+In the first `img` tag the `xmp-image-asset` attribute is used. Its value is an ADOR reference. When evaluated, the asset with the value of the ADOR MainImage for the recipient will be placed as the source of the image.  
 
-The second example shows a variable image using local site images. The src attribute of the image is set to the image in the images folder, whose name is stored in the value of Image2 ADOR.   
+The second example shows a variable image using local site images. The `src` attribute of the image is set to the image in the images folder, whose name is stored in the value of Image2 ADOR.   
 
-Since Angular using special syntax for their templates for avoiding compiler error please use inside Angular application syntax for xmp-src as `<img xmp-src="images/xmp.r['Image2']"/>`  
+Since Angular uses special syntax for their templates to avoid compiler errors, please replace in Angular the syntax for `xmp-src` to `<img xmp-src="images/xmp.r['Image2']"/>`  
 
 ## Variable Style  
 
