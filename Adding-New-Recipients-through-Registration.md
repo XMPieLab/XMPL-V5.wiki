@@ -6,6 +6,8 @@ The XMPL library allows you to define pages that start off as anonymous pages, l
 
 In this entry we will look into anonymous pages and registration forms.
 
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-NG/wiki/Adding-New-Recipients-through-Registration).
+
 # Anonymous Pages
 
 So far, in [[Webpage Personalization]] and [[Updating Recipient Data]] we saw pages that are personalized. This means that when a page loads, recipient ID is realized from the URL or a passed cookie. Data is then retrieved from the database based on the requirements of the page, and personalized data is presented.
