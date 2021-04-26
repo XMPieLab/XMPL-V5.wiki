@@ -80,7 +80,7 @@ In the first `img` tag the `xmp-image-asset` attribute is used. Its value is an 
 
 The second example shows a variable image using local site images. The `src` attribute of the image is set to the image in the images folder, whose name is stored in the value of Image2 ADOR.   
 
-Since Angular uses special syntax for their templates to avoid compiler errors, please replace in Angular the syntax for `xmp-src` to `<img xmp-src="images/xmp.r['Image2']"/>`  
+Since Angular uses special syntax for their templates to avoid compiler errors, please replace in Angular the syntax for `xmp-src` with `<img xmp-src="images/xmp.r['Image2']"/>`  
 
 ## Variable Style  
 
