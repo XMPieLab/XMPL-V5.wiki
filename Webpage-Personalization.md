@@ -32,7 +32,7 @@ A webpage that has been set up looks like this:
 
 </html>
 ````
-The top div element contains the attribute `xmp-personalized-controller`. It means that we create a page for personalized web pages where the personalization content is set up by the URL, which contains the recipient ID. To get access to the page the URL should be index.html?rid=XXXXX, where XXXXX stands for a recipient ID, e.g., index.html?rid=Jane.Jones. The tag can be placed at the top-level element of the HTML body, or somewhere else. It should encapsulate any XMPL tags.  
+The top div element contains the `xmp-personalized-controller` attribute. This means that we create a page for personalized webpages where the personalization content is set up by the URL, which contains the recipient ID. Access to the page is via the index.html?rid=XXXXX URL, where XXXXX stands for a recipient ID, e.g., index.html?rid=Jane.Jones. The tag can be placed at the top-level element of the HTML body, or elsewhere. It should encapsulate any XMPL tags.  
 
 ```html
 <div xmp-personalized-controller>
