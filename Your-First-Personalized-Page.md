@@ -67,6 +67,7 @@ You can use these forms with any ADOR to retrieve its literal value regardless o
 * xmp['r'].ador
 
 The `xmp.r` prefix means that the ADOR value is read from the recipient data. 
+
 The next div shows an image ADOR:
 
 ````html
