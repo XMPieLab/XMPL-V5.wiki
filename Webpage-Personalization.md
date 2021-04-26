@@ -84,21 +84,21 @@ Since Angular uses special syntax for their templates to avoid compiler errors, 
 
 ## Variable Style  
 
-Using variable style, you can determine a different appearance (e.g, color, font) for content. Define a collection of classes and for each recipient have the ADOR value match one of the classes. Then, to set up particular elements to be affected by variable style, use the xmp-class attribute as follows:  
+Using variable style, you can determine the appearance of the content (e.g, color, font). Define a collection of classes, and for each recipient have the ADOR value match one of the classes. Then, to set up particular elements to be affected by variable style, use the `xmp-class` attribute as follows:  
 ```html
 <div xmp-class="xmp.r['Theme']">what's up?</div> 
 ```
 
 ## Variable Visibility  
 
-With visibility ADORs you can turn on and off content in the webpage, according to what you wish to show to the particular recipient. Use the xmp-show attribute on an element, where the value is a visibility ADOR reference, to toggle its visibility per the ADOR value. For example:   
+With visibility ADORs you can turn on and off content in the webpage, according to what you wish to show to the particular recipient. Use the `xmp-show` attribute on an element, where the value is a visibility ADOR reference, to toggle its visibility per the ADOR value. For example:   
 ```html
 <div xmp-show="xmp.r['IsStudent']">this text should be visible if isStudent is true</div> 
 ```
 
 ## Variable Links  
 
-Variable links can be simply implemented as literal ADOR placements ({{XXXX}}) on the href attribute. Alternatively, use an xmp-href attribute with reference to a link ADOR. For example:  
+Variable links can be simply implemented as literal ADOR placements ({{XXXX}}) on the href attribute. Alternatively, use an `xmp-href` attribute with reference to a link ADOR. For example:  
 ```html
 <a xmp-href="{{xmp.r['Blog']}}">users blog</a>
 ```
