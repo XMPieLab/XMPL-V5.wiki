@@ -18,7 +18,7 @@ The project plan is an exception. You should make sure to create write ADORs tha
 # Updating Data through Forms
 The Sample site has a full [example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
 
-You can define an HTML form, let the user type in the data you wish them to update, and use the XMPL tags to both associates write ADORs with these values and ensure they get submitted to the server. Consider the following example: 
+You can define an HTML form, let the user type in the data you wish him/her to update, and use the XMPL tags to associate write ADORs with these values and ensure they get submitted to the server. Consider the following example: 
 
 ```html
 <form xmp-update xmp-success-url="index.html"> 
