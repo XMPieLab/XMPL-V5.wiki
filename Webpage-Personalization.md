@@ -67,7 +67,7 @@ To place the text of an ADOR use the `xmp-text` attribute, as in the following e
 
 ## Variable Images  
 
-Variable images can either come from the uProduce server, as assets or reside on the website. Consider the following HTML snippet: 
+Variable images can either come from the uProduce server as assets, or reside on the website. Consider the following HTML snippet: 
 ```html
 <!-- fetching an asset from the server -->
 <img xmp-image-asset="xmp.r['MainImage']"/>
@@ -76,7 +76,7 @@ Variable images can either come from the uProduce server, as assets or reside on
 <img xmp-src="images/xmp.r['Image2']"/> 
 ```
 
-In the first img tag the attribute xmp-image-asset is used. Its value is an ADOR reference. When evaluated, the asset with the value of the ADOR MainImage for the recipient will be placed as the source of the image.  
+In the first img tag the `xmp-image-asset` attribute is used. Its value is an ADOR reference. When evaluated, the asset with the value of the ADOR MainImage for the recipient will be placed as the source of the image.  
 
 The second example shows a variable image using local site images. The src attribute of the image is set to the image in the images folder, whose name is stored in the value of Image2 ADOR.   
 
