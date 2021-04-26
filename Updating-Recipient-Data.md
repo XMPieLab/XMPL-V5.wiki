@@ -3,7 +3,7 @@ In this entry, we will look into the options for updating recipient data with XM
 Two methods are available:    
 
 1. Using forms to update data with user input
-2. Automatically updating data on page load(coming soon)
+2. Automatically updating data on page load (coming soon)
 
 As an example of a form using XMPL you can look into [**"update.html"**](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html). To set it up and run it using the steps described in the [[Getting Started]] page.
 
