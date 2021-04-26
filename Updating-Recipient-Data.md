@@ -86,13 +86,13 @@ In this example, we have an input field that is placed inside a form that will c
 
 It is possible to place other attributes on an update form:  
 
-* **xmp-success-url** and **xmp-failure-url** - redirect to the URL provided as a value in case of form success or fails to submit  
+* **xmp-success-url** and **xmp-failure-url** - redirects to the URL provided as a value in case of form succeeds or fails to be submitted.
 
-* **xmp-success-trigger** can be added to trigger an email or external touchpoint to be sent when an activity completes successfully. The attribute value can be an Email Touchpoint ID to use for sending the email. 
+* **xmp-success-trigger** - triggers an email or external touchpoint to be sent when an activity completes successfully. The attribute value can be an email touchpoint ID. 
 
-* **xmp-success-js** and **xmp-failure-js** - javascript code (normally function calls) to run in case of success or failure to submit the form.  
+* **xmp-success-js** and **xmp-failure-js** - JavaScript code (normally function calls) to run in case of success or failure to submit the form.  
 
-Inside Sample site you can find [example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html) how to use these attributes. 
+In the Sample site you can find [examples](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html) how to use these attributes. 
 
 ## Submit Button Overrides
 
