@@ -16,7 +16,7 @@ Setting up a webpage that carries out updates is done in the same way as any oth
 The project plan is an exception. You should make sure to create write ADORs that can be associated with the elements that you wish to update. As an example, you can review the SDK Sample Campaign plan.
 
 # Updating Data through Forms
-Inside the Sample site, you can find a full [example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
+The Sample site has a full [example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
 
 You can define an HTML form, let the user type in the data you wish them to update, and use the XMPL tags to both associates write ADORs with these values and ensure they get submitted to the server. Consider the following example: 
 
