@@ -8,7 +8,7 @@ As an example, you can use the [index.html](https://github.com/XMPieLab/XMPL-NG/
 
 # Setup
 
-To set up a webpage for personalization, there are initial items that need to be taken care of. We'll quickly review them here. For more information, go to [[Your First Personalized Page]].
+Setting up a webpage for personalization involves taking care of certain items. We'll quickly review them here. For more information, go to [[Your First Personalized Page]].
 
 A webpage that has been set up looks like this:
 
