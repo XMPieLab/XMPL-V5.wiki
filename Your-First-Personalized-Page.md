@@ -94,4 +94,4 @@ The second link includes the XMPL JavaScript code. This script defines the direc
 
 You are done!
 
-Continue to [[Webpage Personalization]] to learn about more options to personalize the webpage, or to [[XMPL Library Infrastructure]] to learn about what xmp.min.js includes and what is in the xmpcfg.js file.
+Continue to [[Webpage Personalization]] to learn more options to personalize the webpage, or to [[XMPL Library Infrastructure]] to learn what xmp.min.js includes and what is in the xmpcfg.js file.
