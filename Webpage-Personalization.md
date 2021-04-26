@@ -42,11 +42,11 @@ The top div element contains the `xmp-personalized-controller` attribute. This m
 
 The div also defines the `xmp-cloak` attribute. This tag hides its content until the XMPie recipient data is ready. It is good practice to use it to hide any personalized content until it is ready.  
 
-To show text ADOR the span defines the attribute `xmp-text`. This form of writing retrieves the literal value of the respective ADOR for the recipient. For example, we will see “Welcome Jane Jones!” if the recipient id is Jane.Jones.  
+To show the text ADOR the span defines the `xmp-text` attribute. This form of writing retrieves the literal value of the respective ADOR for the recipient. For example, we will see “Welcome Jane Jones!” if the recipient ID is Jane.Jones.  
 
-The xmp.r prefix means that the ADOR value is read from the recipient data.   
+The `xmp.r` prefix means that the ADOR value is read from the recipient data.   
 
-You can use patterns:   
+You can use the following patterns:   
 * xmp.r['ador']  
 * xmp['r']['ador']  
 * xmp['r'].ador  
