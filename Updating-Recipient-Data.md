@@ -45,7 +45,7 @@ Input tags may be used to implement user input. To create a tie between an input
 <input type="text" xmp-write-ador="xmp.r['First Name']"> 
 ```
 
-Note that when you place an ADOR reference using `xmp-write-ador`, then a two-way connection is created. This means that when the page loads if the ADOR has also a "read" expression, the field is populated with its value. In case the value of retrieved ADOR is empty, you can use a xmp-default-value attribute which will be used to define an initial value to the referred write ADOR. If you want the field to be empty always, use an ADOR that has only a written expression.    
+Note that when you place an ADOR reference using `xmp-write-ador`, then a two-way connection is created. This means that when the page loads, if the ADOR has also a "read" expression, the field is populated with its value. In case the value of the retrieved ADOR is empty, you can use an `xmp-default-value` attribute which will be used to define an initial value to the referred write ADOR. If you want the field to be empty always, use an ADOR that has only a written expression.    
 
 Finally, submit the form using a plain submit button. There is no need to provide any special attribute to the submit button for it to submit the form when clicked. 
 
