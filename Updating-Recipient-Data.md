@@ -1,5 +1,3 @@
-This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Updating-Recipient-Data).
-
 In this entry, we will look into the options for updating recipient data with XMPL tags.
 
 Two methods are available:    
@@ -8,6 +6,8 @@ Two methods are available:
 2. Automatically updating data on page load(coming soon)
 
 As an example of a form using XMPL you can look into [**"update.html"**](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html). To set it up and run it using the steps described in the [[Getting Started]] page.
+
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Updating-Recipient-Data).
 
 # Setup
 
