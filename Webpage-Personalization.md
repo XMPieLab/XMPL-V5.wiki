@@ -55,11 +55,11 @@ You can use the following patterns:
 
 
 # Adding ADORs
-All personalized information should be placed in tags inside the main tag containing `xmp-personalized-controller`
+All personalized information should be placed in tags inside the main tag containing the `xmp-personalized-controller` definition.
 
 ## Variable Text  
 
-To place the text of an ADOR use the xmp-text attribute, as in the following example: 
+To place the text of an ADOR use the `xmp-text` attribute, as in the following example: 
 ```html
 <span xmp-text ="xmp.r['FirstName']"></span> <span xmp-text="xmp.r['LastName']"></span> 
 <span xmp-text="{{xmp.r['FirstName']}} {{xmp.r['LastName']}}"></span>
