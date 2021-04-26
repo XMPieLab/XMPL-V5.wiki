@@ -39,7 +39,7 @@ The form tag has two attributes:
 
 * **xmp-success-url** - provides the URL to navigate to after the form is successfully submitted. You may omit this attribute to remain in the same page after the form is submitted.  
 
-Input tags may be used to implement user input. To create a tie between an input field and the matching ADOR, add the xmp-write-ador attribute to the input element, and as its value provide an ADOR reference. For example, the following is a field that sets the First Name ADOR:  
+Input tags may be used to implement user input. To create a tie between an input field and the matching ADOR, add the `xmp-write-ador` attribute to the input element, and as its value provide an ADOR reference. For example, the following is a field that sets the First Name ADOR:  
 
 ```html
 <input type="text" xmp-write-ador="xmp.r['First Name']"> 
