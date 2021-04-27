@@ -15,7 +15,7 @@ All these scenarios cannot use the regular personalization schema.
 
 For these cases, we have the Anonymous page controller. To set it up on a page use the same steps used with a personalized page, described [here](https://github.com/XMPieLab/XMPL-NG/wiki/Webpage-Personalization#setup), but with two differences:
 
-1. Define anonymous page controller as `xmp-anonymous-controller`.
+1. Define the anonymous page controller as `xmp-anonymous-controller`.
 2. There is no need to access the page with a `rid` parameter at the URL, as there is no **r**, meaning a recipient.
 
 The body tag for an anonymous page:
