@@ -11,7 +11,7 @@ In this entry, we will discuss how to gather website behavior data in order to g
 The options for tracking are as follows:
 
 1. Track page entry and exit.
-2. Track success and failure to submit an update, registration, and referral forms (coming soon).
+2. Track success and failure to submit an update, registration and referral forms (coming soon).
 3. Track interaction with various page elements (coming soon).
 
 An example page that utilized most of the tracking options is ["update.html"](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
