@@ -25,7 +25,7 @@ The body tag for an anonymous page:
 </body> 
 ````
 
-As an example, you can review the registration sample [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/registration.html).
+As an example, you can review the [registration sample](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/registration.html).
 
 Once you set up a page to be an anonymous page, it means that it does not initially load data. You can still use all personalization tags, wherever it makes sense. For example, you can create a registration form, as we will soon, and use the same ADOR references as you did with the update form, to indicate which fields should be used to create the initial values for a recipient.
 
