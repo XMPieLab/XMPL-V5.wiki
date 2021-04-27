@@ -74,7 +74,7 @@ In [registration-and-update-page.html](https://github.com/XMPieLab/XMPL-NG/blob/
 
 To implement the "before" and "after" cases the page uses display: none styles for the existing recipient info. And when we have rid in our store use it.  
 
-So far, we have only seen the xmp data structure used in the ADOR reference, such as xmp.r["First Name"] which is used to refer to the First Name ADOR of a recipient. However, xmp has a little more than that. For example, you can get the recipient ID, if available, by `window.xmpProvider.store.xmp.recipientID`. We can show or hide parts of the page based on `window.xmpProvider.store.xmp.recipientID` exists or not.  
+So far, we have only seen the xmp data structure used in the ADOR reference, such as xmp.r["First Name"] which is used to refer to the First Name ADOR of a recipient. However, xmp has a little more than that. For example, you can get the recipient ID, if available, by `window.xmpProvider.store.xmp.recipientID`. We can show or hide parts of the page based on whether `window.xmpProvider.store.xmp.recipientID` exists or not.  
 
 Take a look at the following example: 
 ```html
