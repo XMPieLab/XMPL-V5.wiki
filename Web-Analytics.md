@@ -18,6 +18,8 @@ The options for tracking are as follows:
 
 An example page that utilized most of the tracking options is ["update.html"](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
 
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](hhttps://github.com/XMPieLab/XMPL-SDK/wiki/Web-Analytics).
+
 # The Basics
 
 To set up tracking for an XMPL page you must start with defining an `xmp-tracking-page-name` for the top-level XMPL element. This would be the element for which you defined `xmp-personalized-controller`. 
