@@ -68,8 +68,9 @@ Add the `xmp-password` attribute to the password input that is connected to the 
 Add the `xmp-confirm-password` attribute to the second input where the user will re-enter the password. 
 
 # Transitioning an Anonymous Page to a Personalized Page
-In [registration-and-update-page.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/registration-and-update-page.html) you will find an example of such a page. 
 Let's assume that you don't want to redirect the page to another URL. You prefer to transition the page to become personalized once the registration form is submitted. It is possible to do so since once a form is submitted, all ADORs used in the page (even if currently hidden) are retrieved for the newly created recipient, as well as its fresh recipient ID. 
+
+In [registration-and-update-page.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/registration-and-update-page.html) you will find an example of such a page. 
 
 To implement the "before" and "after" cases the page uses display: none styles for the existing recipient info. And when we have rid in our store use it.  
 
