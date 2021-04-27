@@ -115,7 +115,7 @@ This DOM content will be visible by initial. This is the initial case, where the
 
 This DOM content will be hidden. After we get ADORS the information we will show content. 
 
-To include content that should be shown once the page becomes personalized, use the information from xmpProvider store. For example, if you want to change the page to an update form after the registration form is submitted, use the following code: 
+To include content that should be shown once the page becomes personalized, use the information from the xmpProvider store. For example, if you want to change the page to an update form after the registration form is submitted, use the following code: 
 
 ```javascript
 function onLoad() { 
