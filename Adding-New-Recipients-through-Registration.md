@@ -53,7 +53,7 @@ We will start with defining such a form. Assuming that we have the `xmp-anonymou
 
 ### Password Field in Registration Form  
 
-In order to mark an input as a password field in the Registration form, use the XMPie.Web.NewPassword fixed ADOR name. For example:  
+In order to mark an input as a password field in the registration form, use the XMPie.Web.NewPassword fixed ADOR name. For example:  
 
 ```html
 <form xmp-register> 
@@ -63,7 +63,7 @@ In order to mark an input as a password field in the Registration form, use the 
  
 ### Confirm Password  
 
-In the registration form, you can add a confirmed user password input, in which case the user will need to enter the password twice in order to register.    
+In the registration form, you can add a confirm user password input, in which case the user will need to enter the password twice in order to register.    
 Add the `xmp-password` attribute to the password input that is connected to the XMPie.Web.NewPassword writes ADOR.  
 Add the `xmp-confirm-password` attribute to the second input where the user will re-enter the password. 
 
