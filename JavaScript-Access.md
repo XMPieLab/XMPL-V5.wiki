@@ -8,7 +8,7 @@ If you are working with AngularJS, calling the services from your code is a simp
 
 XMPL provides simple access to the XMPL methods. To get access to these methods use the global variable xmpProvider.
 
-You can see example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-js-syntax.html).
+You can see an example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-js-syntax.html).
 ````javascript
 <script>
 
