@@ -56,7 +56,7 @@ You can see an example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Samp
 ....
 ````	
 
-* `window.xmpProvider` - object that can take access to the XMPL library methods.
+* `window.xmpProvider` - object that can access the XMPL library methods.
 * `window.xmpProvider.api.getAdorValues(accessToken, rid, isLogin, adors, resolved, async)` - create a request to get a list of ADORs.
     * accessToken - accessToken from the config.
     * rid - the recipient ID of the recipient for whom to get the ADORs.
