@@ -87,7 +87,7 @@ A service which takes `document.body`, goes to the HTML, reads all HTML elements
 
 ## Store 
 
-A service which can return recipient ID and ADORs. To get recipient ID use  the `window.xmpProvider.store.xmp.recipientID` variable. To get the ADOR (e.g., FirstName), use `window.xmpProvider.store.xmp.r.FirstName`. 
+A service that can return recipient ID and ADORs. To get recipient ID use  the `window.xmpProvider.store.xmp.recipientID` variable. To get the ADOR (e.g., FirstName), use `window.xmpProvider.store.xmp.r.FirstName`. 
 
 ## TrackEvent 
 
