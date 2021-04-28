@@ -1,5 +1,3 @@
-This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/PDF-on-Demand).
-
 The PDF on Demand feature allows you to include a link to a personalized PDF document
 in a webpage or an email. This link may reference any of your PDF on Demand touchpoints
 in the project including InDesign or XLIM documents.
@@ -50,3 +48,5 @@ You can check example of use [here.](https://github.com/XMPieLab/XMPL-NG/blob/ma
 # Executing the PDF on Demand Link
 
 On clicking the PDF on Demand link the PDF will be available for viewing. 
+
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/PDF-on-Demand).
