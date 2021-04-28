@@ -77,4 +77,4 @@ function setAdorsValue() {
 
 * `window.xmpProvider.api.updateAdors(adorsForm)` - creates a POST request to send a list of ADORs in order to update the ADORs. This request returns an updated list of ADORs. After you get the updated data you can update the template.
 
-Note: For more information about the `xmpProvider` object, see [XmpProvider-NG](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider-NG)
+Note: For more information about the `xmpProvider` object, see [XmpProvider](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider)
