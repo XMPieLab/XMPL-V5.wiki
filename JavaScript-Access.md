@@ -58,12 +58,12 @@ You can see an example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Samp
 
 * `window.xmpProvider` - object that can take access to the XMPL library methods.
 * `window.xmpProvider.api.getAdorValues(accessToken, rid, isLogin, adors, resolved, async)` - create a request to get a list of ADORs.
-** accessToken - accessToken from config,
-rid - the recipient ID of the recipient for whom to get the ADORs
-isLogin -  set the value to "true" to eliminate the need to make two calls – one login and one ADOR fetching,
-adors - the array of requested ADORs,
-resolved - the array of adors names. ADORs in this list should go through asset resolving,
-async - if not passed, a result is returned that when complete will have the recipient data key/value object. if true, an async request will start a query job on the server, and return with a job ID.
+    * accessToken - accessToken from the config.
+    * rid - the recipient ID of the recipient for whom to get the ADORs.
+    * isLogin -  set the value to "true" to eliminate the need to make two calls, one login, and one ADOR fetching.
+    * adors - the array of requested ADORs.
+    * resolved - the array of ADOR names. ADORs in this list should go through asset resolving.
+    * async - if not passed, a result is returned that when complete will have the recipient data key/value object. If true, an async request will start a query job on the server, and return with a job ID.
 
 After you get the list of ARORs you can use it in the template. For Example:
 ````javascript
