@@ -63,7 +63,7 @@ You can see an example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Samp
     * isLogin -  set value to "true" to eliminate the need to make two calls (one login, and one for ADOR fetching).
     * adors - the array of requested ADORs.
     * resolved - the array of ADOR names. ADORs in this list should go through asset resolving.
-    * async - if not passed, a result is returned that when complete will have the recipient data key/value object. If true, an async request will start a query job on the server, and return with a job ID.
+    * async - the async parameter, if passed, makes the request asynchronous. It is intended to be used in cases where fetching the ADORs is expected to take a long time. An async request will start a query job on the server, and return with a job ID. The async parameter, if not passed, returns recipient data as object { key: value }.
 
     After you get the list of ADORs you can use it in the template. For Example:
 ````javascript
