@@ -17,7 +17,7 @@ Use either of the following email attributes, depending on when you wish to trig
 ````html
 <button xmp-clicked-triggered-email="E2">I Like! </button>
 ````
-You can see example following [link](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html)
+See [example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html)
 - Add `xmp-success-trigger` to either a form element that has the `xmp-update` or `xmp-register` attribute, to trigger an email when the form submitted successfully finished. For example:
 ````html
 <form xmp-update>
@@ -27,7 +27,7 @@ You can see example following [link](https://github.com/XMPieLab/XMPL-NG/blob/ma
       xmp-success-trigger="E1,E2">
 </form> 
 ````
-You can see example following [link](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html)
+See [example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html)
 The value of the attribute should be either one of the following:
 
 1. A single ID of a touchpoint, for example, "E1". Touchpoint ID  with this id will be sent.
