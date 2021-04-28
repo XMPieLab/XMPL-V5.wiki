@@ -63,23 +63,23 @@ A service that provides access to the API call methods. In order to use the API 
 * accessToken - accessToken from the config file.
 * options - contains additional data about the event and access data.  
     * sync - defaults to false. If true, the method call becomes synchronous and returns only when the HTTP request is complete. This is generally a bad idea unless you are tracking a page leave event, in which case if you don't use it the event recording may not happen. 
-    * type - can be Page Visit, Clicked or Page Leave.
+    * type - can be either Page Visit, Clicked or Page Leave.
     * recipientID - the recipient for which the event is tracked. At this point in time, tracking is only enabled for cases where the page is personalized, and so recipientID is actually mandatory. 
     * PageName - can be any string (Link name, Button name). 
     * ActionName - can be any string (Link name, Button name).
     * date - current date string.
 
-    Also, optional parameters that are generated on the client:
+    Optional parameters that are generated on the client:
     * ScreenResolution - client window resolution.
     * Browser - browser name and version.
     * Platform - OS name and version.
     * HumanLanguage - browser language.
     * ReferringPageURI - page URL for the page that lead to this page, if relevant.
     * PageParamы - page query string parameters.
-    * JavaEnabled  - JavaScript enabled on the page. For this solution it will always be true, value: 'true'.
-    * ISLandingPage - indication for the landing page. Will be added by uCreate XM Server, value: 'TBD'.
-    * ClientIP - will be added by the server, value: 'TBD'.
-    * UserSession - server session ID. Will be added by server, value: 'TBD'.
+    * JavaEnabled  - JavaScript enabled on the page. For this solution it will always be true (value: 'true').
+    * ISLandingPage - indication of the landing page. Will be added by uCreate XM Server (value: 'TBD').
+    * ClientIP - will be added by the server (value: 'TBD').
+    * UserSession - server session ID. Will be added by server (value: 'TBD').
 
 ## Bind  
 
