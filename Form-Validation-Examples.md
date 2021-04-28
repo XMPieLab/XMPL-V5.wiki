@@ -1,7 +1,7 @@
-This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Form-validation-examples).
-
 This page contains an example of code samples that demonstrate form field validation techniques. 
 You can use simple Client-side form validation. More about it you can read following [the link](https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation)
+
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Form-validation-examples).
 
 # Input type='text'
 #### Required (mandatory)
