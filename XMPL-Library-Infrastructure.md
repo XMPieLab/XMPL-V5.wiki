@@ -1,4 +1,4 @@
-This entry discusses two elements of a personalized site that are required for its setup:
+This entry discusses several elements of a personalized site that are required for its setup:
 * the XMPL library
 * the xmpcfg.js configuration file
 * the xmpProvider
