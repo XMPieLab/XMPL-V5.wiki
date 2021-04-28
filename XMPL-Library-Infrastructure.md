@@ -30,12 +30,12 @@ The file defines an xmpcfg object with a single 'access' key. In it are two keys
 * `url` - The URL of the XMPL server to use for this webpage.
 
 # xmpProvider
-XMPL provides simple accesses for the XMPL methods. To get access to these methods uses the global variable xmpProvider.  
+XMPL provides simple access to the XMPL methods. To get access to these methods use the global `xmpProvider` variable.  
 
-XmpProvider is entry point to the library. XmpProvider includes method render which we use for update HTML elements. XmpProvider has getters as api, store, trackEvent, and bind.
+`XmpProvider` is an entry point to the library. It includes the render method which we use to update HTML elements. XmpProvider has getters such as api, store, trackEvent, and bind.
 
-## Api
-Service which provides access to the api call methods. In order to use the API call use the following methods: 
+## API
+A service that provides access to the API call methods. In order to use the API call, use the following methods: 
 
 ### addRecipient(adors) 
 
@@ -43,12 +43,12 @@ Service which provides access to the api call methods. In order to use the API c
 
 ### getAdorValues(accessToken, rid, isLogin, adors, resolved, async) 
 
-- accessToken - string - accessToken from config;
-- rid - string - the recipient ID of the recipient for whom to get the ADORs;
-- isLogin - boolean - set the value to "true" to eliminate the need to make two calls – one login and one ADOR fetching;
-- adors - array - array of requested ADORs;
-- resolved[optional] - array - array of ador names. ADORs in this list should go through asset resolving. Note that it may be that 'resolved' will appear but 'adors' will not;
-- async[optional] - boolean - if not passed, a result is returned that when complete will have the recipient data key/value object. if true, an async request will start a query job on the server, and return with a job ID.  
+    * accessToken - string - accessToken from config;
+    * rid - string - the recipient ID of the recipient for whom to get the ADORs;
+    * isLogin - boolean - set the value to "true" to eliminate the need to make two calls – one login and one ADOR fetching;
+    * adors - array - array of requested ADORs;
+    * resolved[optional] - array - array of ador names. ADORs in this list should go through asset resolving. Note that it may be that 'resolved' will appear but 'adors' will not;
+    * async[optional] - boolean - if not passed, a result is returned that when complete will have the recipient data key/value object. if true, an async request will start a query job on the server, and return with a job ID.  
 
 ### updateAdors(adors) 
 
