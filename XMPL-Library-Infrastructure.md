@@ -100,4 +100,4 @@ A service that creates tracking events. The methods of the service are:
 
 The TrackEvent service provides access to the methods that track page entry and exit. These methods will be called when we have on the page the `xmp-tracking-page-name` attribute. 
 
-If your website is SPA (single page application) and the user changes the router path to trigger page leave event, use `trackEvent.trackingLeave()`. This method can be called manually in the component unmount hook.
+If your website is a SPA (single page application) and the user changes the router path to trigger page leave event, use `trackEvent.trackingLeave()`. This method can be called manually in the component unmount hook.
