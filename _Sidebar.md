@@ -35,7 +35,7 @@
 
 **[[XMPL Library Infrastructure]]**  
 
-**[[How Does it Work]]**  
+**[[How Does it Work?]]**  
 
 **[[PDF on Demand]]**
 
