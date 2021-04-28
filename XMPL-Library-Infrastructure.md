@@ -25,8 +25,8 @@ var xmpcfg = {
 
 (Other keys may be defined under `access`, but are irrelevant to the functionality of the library).
 
-The file defines an xmpcfg object with a single 'access' key. In it there are two keys: 
-* `accessToken` - An identifier of the Circle project for the XMPL server to use in order to identify this project/campaign out of the available projects/campaigns.
+The file defines an xmpcfg object with a single 'access' key. In it are two keys: 
+* `accessToken` - An identifier of the Circle project for the XMPL server to use in order to identify this project/campaign, out of the available projects/campaigns.
 * `url` - The URL of the XMPL server to use for this webpage.
 
 # xmpProvider
