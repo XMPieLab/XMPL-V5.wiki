@@ -65,7 +65,7 @@ You can see an example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Samp
     * resolved - the array of ADOR names. ADORs in this list should go through asset resolving.
     * async - if not passed, a result is returned that when complete will have the recipient data key/value object. If true, an async request will start a query job on the server, and return with a job ID.
 
-After you get the list of ARORs you can use it in the template. For Example:
+After you get the list of ADORs you can use it in the template. For Example:
 ````javascript
 function setAdorsValue() {
    $("#FirstName").text(window.xmpProvider.store.xmp.r.FirstName);
@@ -75,6 +75,6 @@ function setAdorsValue() {
 }
 ````
 
-`window.xmpProvider.api.updateAdors(adorsForm)` - create POST request to send list of ADORs in order to update ADORs. This request return an updated list of ADORs. After you get updated data you can update the template.
+* `window.xmpProvider.api.updateAdors(adorsForm)` - creates a POST request to send a list of ADORs in order to update the ADORs. This request returns an updated list of ADORs. After you get the updated data you can update the template.
 
-Note: to get more information about xmpProvider object follow to [the link](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider-NG)
+Note: For more information about the `xmpProvider` object, see [XmpProvider-NG](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider-NG)
