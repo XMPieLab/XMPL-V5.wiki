@@ -12,7 +12,7 @@ This entry discusses several elements of a personalized site that are required f
 
 # The xmpcfg.js File
 
-The file downloaded from a Circle project contains a javascript definition of the connection data to the Circle project (and through it to the uProduce campaign supporting it). A typical xmpcfg.js file looks like this:
+The file downloaded from a Circle project contains a JavaScript definition of the connection data to the Circle project (and through it to the uProduce campaign supporting it). A typical xmpcfg.js file looks like this:
 
 ````javascript
 var xmpcfg = {
@@ -23,7 +23,7 @@ var xmpcfg = {
 };
 ````
 
-(Other keys may be defined under `access`, they are irrelevant to the functionality of the library).
+(Other keys may be defined under `access`, but are irrelevant to the functionality of the library).
 
 The file defines an xmpcfg object with a single 'access' key. In it there are two keys: 
 * `accessToken` - An identifier of the Circle project for the XMPL server to use in order to identify this project/campaign out of the available projects/campaigns.
