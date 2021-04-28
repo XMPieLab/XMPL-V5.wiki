@@ -57,9 +57,9 @@ You can see an example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Samp
 ````	
 
 * `window.xmpProvider` - object that can access the XMPL library methods.
-* `window.xmpProvider.api.getAdorValues(accessToken, rid, isLogin, adors, resolved, async)` - create a request to get a list of ADORs.
-    * accessToken - accessToken from the config.
-    * rid - the recipient ID of the recipient for whom to get the ADORs.
+* `window.xmpProvider.api.getAdorValues(accessToken, rid, isLogin, adors, resolved, async)` - creates a request to get a list of ADORs.
+    * accessToken - config accessToken.
+    * rid - recipient ID of the recipient for whom to get the ADORs.
     * isLogin -  set the value to "true" to eliminate the need to make two calls, one login, and one ADOR fetching.
     * adors - the array of requested ADORs.
     * resolved - the array of ADOR names. ADORs in this list should go through asset resolving.
