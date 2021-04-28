@@ -1,5 +1,3 @@
-This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Error-Handling).
-
 By default, all errors are displayed to the user on a full error page. To control the error display on the page, use xmp-failure-js on the form and `xmp-turn-off-default-error="true"` to the body tag.  
 
 ```html
@@ -17,3 +15,5 @@ By default, all errors are displayed to the user on a full error page. To contro
   } 
 </script>
 ```
+
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Error-Handling).
