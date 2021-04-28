@@ -1,9 +1,10 @@
-This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/XMPL-Library-Infrastructure).
-
 This entry discusses two elements of a personalized site that are required for its setup:
 * the XMPL library
 * the xmpcfg.js configuration file
 * the xmpProvider
+
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/XMPL-Library-Infrastructure).
+
 
 # XMPL Library
 
