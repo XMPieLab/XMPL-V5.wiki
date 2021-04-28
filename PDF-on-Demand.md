@@ -12,17 +12,17 @@ touchpoint's friendly ID, for example: XMPie.PDF.P1.
 
 You can use PDF on Demand as follows:
 
-**Web usage:**
+* **Web usage:**
 Create webpages with links for downloading PDFs on Demand. Webpage visitors can then generate personalized documents and save them to a file or print them on their local printer. This is useful for scenarios such as buying concert tickets, creating a personalized "book" based on the visitor's website choices, etc. Since the PDF is created "on demand", that is, when the visitor clicks the link, it reflects the most up-to-date data.
 
-**Email usage:**
+* **Email usage:**
 Create emails with links for downloading PDFs on Demand. When a recipient clicks such a link, a personalized PDF is presented on demand. The PDF reflects the status of the data at the time the email was sent (as opposed to the status of the data at the time the link was clicked). This way, the PDF on Demand emulates an attachment, without actually being an attachment. Since the PDF is generated only for recipients who click the email link, this feature saves you the need to produce PDFs for your entire recipient list, thereby significantly reducing production and storage resources.
 
 The PDF On Demand shows time-dependent data, defined as follows:
 
-**Web usage:** The PDF on Demand shows the data available at the time the link was clicked. For example, you can use PDF on Demand to show the current bank account balance.
+* **Web usage:** The PDF on Demand shows the data available at the time the link was clicked. For example, you can use PDF on Demand to show the current bank account balance.
 
-**Email usage:** The PDF on Demand shows the data available at the time the email was sent. This is useful, for example, for issuing monthly bank statements. The email sent in January will show the January details, the email sent in February will show the February details, etc. Clicking the January statement link at any later stage will always display the January statement.
+* **Email usage:** The PDF on Demand shows the data available at the time the email was sent. This is useful, for example, for issuing monthly bank statements. The email sent in January will show the January details, the email sent in February will show the February details, etc. Clicking the January statement link at any later stage will always display the January statement.
 
 A PDF on Demand  touchpoint is similar to the print touchpoint except for the final
 output format and tracking. When using a print touchpoint, a recipients receives
