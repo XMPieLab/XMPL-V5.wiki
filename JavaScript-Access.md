@@ -6,7 +6,7 @@ If you are working with AngularJS, calling the services from your code is a simp
 
 # Access the XmpProvider in a Non-XMPL Page
 
-XMPL provides simple access to the XMPL methods. To get access to these methods use the global variable `xmpProvider`.
+XMPL provides simple access to the XMPL methods. To access these methods use the `xmpProvider` global variable.
 
 You can see an example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-js-syntax.html).
 ````javascript
@@ -59,8 +59,8 @@ You can see an example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Samp
 * `window.xmpProvider` - object that can access the XMPL library methods.
 * `window.xmpProvider.api.getAdorValues(accessToken, rid, isLogin, adors, resolved, async)` - creates a request to get a list of ADORs.
     * accessToken - config accessToken.
-    * rid - recipient ID of the recipient for whom to get the ADORs.
-    * isLogin -  set the value to "true" to eliminate the need to make two calls, one login, and one ADOR fetching.
+    * rid - ID of the recipient for whom the ADORs are fetched.
+    * isLogin -  set value to "true" to eliminate the need to make two calls (one login, and one for ADOR fetching).
     * adors - the array of requested ADORs.
     * resolved - the array of ADOR names. ADORs in this list should go through asset resolving.
     * async - if not passed, a result is returned that when complete will have the recipient data key/value object. If true, an async request will start a query job on the server, and return with a job ID.
