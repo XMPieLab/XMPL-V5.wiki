@@ -14,5 +14,5 @@ The XMPL page access to the uProduce server is mediated by an XMPL server, which
 The REST services provide all functionality that is available to an XMPL site. In fact, you can access the REST layer directly, independently of XMPL, which simply provides Javascript and HTML add-ons on top of it.
 
 # `xmpProvider`
-The `xmpProvider` is a class in XMPL library that provides access to the properties and methods XMPL.
-For more information follow the [link](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider).
+`xmpProvider` is a class in the XMPL library that provides access to the properties and methods of XMPL.
+Click [here](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider) for more information.
