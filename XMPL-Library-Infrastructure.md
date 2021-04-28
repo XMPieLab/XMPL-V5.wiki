@@ -43,12 +43,12 @@ A service that provides access to the API call methods. In order to use the API 
 
 ### getAdorValues(accessToken, rid, isLogin, adors, resolved, async) 
 
-    * accessToken - string - accessToken from config;
-    * rid - string - the recipient ID of the recipient for whom to get the ADORs;
-    * isLogin - boolean - set the value to "true" to eliminate the need to make two calls – one login and one ADOR fetching;
-    * adors - array - array of requested ADORs;
-    * resolved[optional] - array - array of ador names. ADORs in this list should go through asset resolving. Note that it may be that 'resolved' will appear but 'adors' will not;
-    * async[optional] - boolean - if not passed, a result is returned that when complete will have the recipient data key/value object. if true, an async request will start a query job on the server, and return with a job ID.  
+* accessToken - string - config accessToken.
+* rid - string - ID of the recipient for whom the ADORs are fetched.
+* isLogin - boolean - set value to "true" to eliminate the need to make two calls (one login, and one for ADOR fetching).
+* adors - array - the array of requested ADORs.
+* resolved[optional] - array - the array of ADOR names. ADORs in this list should go through asset resolving. Note that it may be that "resolved" will appear but "adors" will not.
+* async[optional] - boolean - the async parameter, if passed, makes the request asynchronous. It is intended to be used in cases where fetching the ADORs is expected to take a long time. An async request will start a query job on the server, and return with a job ID. If not passed, the async parameter returns recipient data as an object { key: value }.  
 
 ### updateAdors(adors) 
 
@@ -56,48 +56,48 @@ A service that provides access to the API call methods. In order to use the API 
 
 ### trigger(touchPointID, customizations) 
 
-- touchPointID - touchpoint friendly id 
+- touchPointID - touchpoint friendly id. 
 
 ### events(accessToken, options) 
 
-* accessToken - accessToken from config file;
-* options - options object contain extra data about the event and access data.  
-    * sync - defaults to false. If true the method call becomes synchronous and will return only when the HTTP request is complete. This is generally a bad idea unless you are tracking a page leave event, in which case if you don't use it the event recording may not happen. 
-    * type - can be Page Visit, Clicked, Page Leave 
-    * recipientID - recipient to track this event for. At this point in time tracking is only enabled for cases where the page is personalized, and so recipientID is actually mandatory., 
-    * PageName - can be any string (Link name, Button name), 
-    * ActionName - can be any string (Link name, Button name), 
-    * date - current date string 
+* accessToken - accessToken from the config file.
+* options - contains additional data about the event and access data.  
+    * sync - defaults to false. If true, the method call becomes synchronous and returns only when the HTTP request is complete. This is generally a bad idea unless you are tracking a page leave event, in which case if you don't use it the event recording may not happen. 
+    * type - can be Page Visit, Clicked or Page Leave.
+    * recipientID - the recipient for which the event is tracked. At this point in time, tracking is only enabled for cases where the page is personalized, and so recipientID is actually mandatory. 
+    * PageName - can be any string (Link name, Button name). 
+    * ActionName - can be any string (Link name, Button name).
+    * date - current date string.
 
     Also, optional parameters that are generated on the client:
-    * ScreenResolution - client window resolution,
-    * Browser - browser name and version,
-    * Platform - os name and version,
-    * HumanLanguage - browser language,
-    * ReferringPageURI - page URL for the page that lead to this page, if relevan,
-    * PageParamы - page query string parameters,
-    * JavaEnabled  - javascript enabled on page. for this solution it'll alwasy be true, value: 'true',
-    * ISLandingPage - indication for landing page, will be added by uCreate XM Server, value: 'TBD',
-    * ClientIP - will be added by server, value: 'TBD',
-    * UserSession - server session ID, will be added by server, value: 'TBD' 
+    * ScreenResolution - client window resolution.
+    * Browser - browser name and version.
+    * Platform - OS name and version.
+    * HumanLanguage - browser language.
+    * ReferringPageURI - page URL for the page that lead to this page, if relevant.
+    * PageParamы - page query string parameters.
+    * JavaEnabled  - JavaScript enabled on the page. For this solution it will always be true, value: 'true'.
+    * ISLandingPage - indication for the landing page. Will be added by uCreate XM Server, value: 'TBD'.
+    * ClientIP - will be added by the server, value: 'TBD'.
+    * UserSession - server session ID. Will be added by server, value: 'TBD'.
 
 ## Bind  
 
-Service which takes document.body, goes to html, reads all html elements in the body, checks what elements should be deleted and bind necessary elements. And do another render. 
+A service which takes `document.body`, goes to the HTML, reads all HTML elements in the body, checks which elements should be deleted, and binds necessary elements. Then renders again. 
 
 ## Store 
 
-Service which can return recipient id and adors. To get rid use  window.xmpProvider.store.xmp.recipientID variable. To get ador (e.g., FirstName) use window.xmpProvider.store.xmp.r.FirstName. 
+A service which can return recipient ID and ADORs. To get rid use  the `window.xmpProvider.store.xmp.recipientID` variable. To get the ADOR (e.g., FirstName), use `window.xmpProvider.store.xmp.r.FirstName`. 
 
 ## TrackEvent 
 
-Service which creates tracking events. Service includes methods: 
-* trackingVisit - send an event when a user visits the page
-* trackingLeave - send an event when user leave the page 
-* browserParams – list parameters that can send information about the current browser 
+A service that creates tracking events. The methods of the service are: 
+* trackingVisit - send an event when a user visits the page.
+* trackingLeave - send an event when a user leaves the page.
+* browserParams – list parameters that can send information about the current browser. 
 
 ### TrackingLeave 
 
-TrackEvent service provides access to the method trackingLeave. This method will be called when we have on the page attribute xmp-tracking-page-name and when will be called beforeunload event. In order to trigger an event on page leave in react or angular routing, you can use this method manually in component unmount.  
+The TrackEvent service provides access to the `trackingLeave` method. This method will be called when we have on the page the `xmp-tracking-page-name` attribute and when will be called beforeunload event. In order to trigger an event on the page leave in React or Angular routing, you can use this method manually in component unmount.  
 `window.xmpProvider.trackEvent.trackingLeave()`
 
