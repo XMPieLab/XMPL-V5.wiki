@@ -2,7 +2,7 @@ The XMPL library can be used with React and Angular. See a full [React example](
 
 # React 
 
-The React library can be used with the XMPL library. To work with the React application inside public/index.html, add to the head xmpcfg.js and xmpl.min.js. The xmpcfg.js file should be initialized first, the second - XMPL library.
+The React library can be used with the XMPL library. To work with the React application inside public/index.html, add to the head **xmpcfg.js** and **xmpl.min.js**. The xmpcfg.js file should be initialized first, the second - XMPL library.
 
 You can use the same syntax as for Vanilla JavaScript. However, in order to use attributes in React, set up an initial value for them, otherwise, React gives an error and doesn’t render this attribute to the DOM. To avoid this problem use: 
 ```html
