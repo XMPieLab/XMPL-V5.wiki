@@ -45,7 +45,7 @@ window.handleError = function () {
 ```
 See [code example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/ProfileInformationXMPLAndJS.js). 
 
-### Using xmpl library with react syntax 
+### Using XMPL library with React syntax 
 
 In order to get data from the API you can use the **getAdorValues ** method from the API inside xmpProvider. 
 Inside useEffect create an API call to get ADOR values. When data is ready you can get ADOR values from the `window.xmpProvider.store.xmp.r` object.
