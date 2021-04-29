@@ -19,7 +19,7 @@ const useXmpl = () => {
 ```
 To update data from the XMPL library in React, you can create a custom hook. Every time when HTML renders, xmpProvider will do another render and bind the new value. Add this hook for each component that uses the XMPL library. 
 
-See [code example ](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/utils.js).
+See [code example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/utils.js).
 
 
 ### Success and fail handler  
