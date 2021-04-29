@@ -2,7 +2,7 @@ The XMPL library can be used with React and Angular. See a full [React example](
 
 # React 
 
-The React library can be used with the XMPL library. To work with the React application inside public/index.html, add to the head xmpcfg.js and xmpl.min.js. The first should be initialized config file, the second – XMPL library.  
+The React library can be used with the XMPL library. To work with the React application inside public/index.html, add to the head xmpcfg.js and xmpl.min.js. The xmpcfg.js file should be initialized first, the second - XMPL library.
 
 You can use the same syntax as for Vanilla JavaScript. However, in order to use attributes in React, set up an initial value for them, otherwise, React gives an error and doesn’t render this attribute to the DOM. To avoid this problem use: 
 ```html
@@ -17,14 +17,14 @@ const useXmpl = () => {
   }) 
 } 
 ```
-To update data from xmpl library in react you can create custom hook which every time when html renders, xmpProvider will do another render and bind new value. You need add this hook for each component that use xmpl library. 
+To update data from the XMPL library in React, you can create a custom hook. Every time when HTML renders, xmpProvider will do another render and bind the new value. Add this hook for each component that uses the XMPL library. 
 
-Code example you can see [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/utils.js).
+See [code example ](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/utils.js).
 
 
 ### Success and fail handler  
 
-To handle success or failure function after some action initialize the global function which will be called on success or failure 
+To handle the success or failure function, after an action initialize the global function, which will be called on success or failure. 
 ```html
 <form 
   xmp-update={''} 
@@ -47,8 +47,8 @@ Code example you can find [here](https://github.com/XMPieLab/XMPL-NG/blob/main/S
 
 ### Using xmpl library with react syntax 
 
-In order to get data from API you can use method **getAdorValues ** from API inside xmpProvider. 
-Inside useEffect create API call to get ADORs value. When data is ready you can get ADORs value from the object `window.xmpProvider.store.xmp.r` 
+In order to get data from the API you can use the **getAdorValues ** method from the API inside xmpProvider. 
+Inside useEffect create an API call to get ADOR values. When data is ready you can get ADOR values from the `window.xmpProvider.store.xmp.r` object.
 ```javascript
 const xmpReady = () => { 
   setFirstName(window.xmpProvider.store.xmp.r.FirstName); 
@@ -65,7 +65,7 @@ useEffect(() => {
 }, []); 
 ```
 
-When you get data from API response you can save this value to the state and use it inside react render. 
+When you get data from the API response, you can save this value to the state and use it inside react render. 
 ```html
 <div className='form__section'> 
   <div className='form__group-title'>First Name:</div> 
@@ -74,15 +74,15 @@ When you get data from API response you can save this value to the state and use
   </div> 
 </div> 
 ```
-Code example you can find [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/ProfileInformation.js).
+See [code example ](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/ProfileInformation.js).
 
 # Angular 
 
-Angular framework can be used with XMPL library. To work with XMPL inside Angular add to the index.html head xmpcfg.js and xmpl.min.js. The first should be initialized config file, the second should be initialized XMPL library. 
+The React library can be used with the XMPL library. To work with the React application inside public/index.html, add to the head xmpcfg.js and xmpl.min.js. The xmpcfg.js file should be initialized first, the second - XMPL library.
 
-### Bind xmpl element to DOM 
+### Bind XMPL element to DOM 
 
-To update data from xmpl library you can subscribe to the changes in UI. When some changes happen, we are waiting 100 milliseconds and run the render. This means it goes to html, reads all html elements in the body, checks what elements should be deleted and bind necessary elements. IsStable means that when all changes are done then we can trigger events that bind new html elements. 
+To update data from the XMPL library you can subscribe to the changes in UI. When some changes happen, we are waiting 100 milliseconds and run the render. This means it goes to html, reads all html elements in the body, checks what elements should be deleted and bind necessary elements. IsStable means that when all changes are done then we can trigger events that bind new html elements. 
 
 ```javascript
   constructor(appRef: ApplicationRef) { 
