@@ -78,7 +78,7 @@ See [code example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/
 
 # Angular 
 
-The React library can be used with the XMPL library. To work with the React application inside public/index.html, add to the head xmpcfg.js and xmpl.min.js. The xmpcfg.js file should be initialized first, the second - XMPL library.
+The Angular library can be used with the XMPL library. To work with the React application inside public/index.html, add to the head xmpcfg.js and xmpl.min.js. The xmpcfg.js file should be initialized first, the second - XMPL library.
 
 ### Bind XMPL element to DOM 
 
