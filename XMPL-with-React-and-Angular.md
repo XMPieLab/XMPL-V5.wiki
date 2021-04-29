@@ -43,7 +43,7 @@ window.handleError = function () {
   window.location.pathname = "/failure"; 
 }; 
 ```
-Code example you can find [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/ProfileInformationXMPLAndJS.js). 
+See [code example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/ProfileInformationXMPLAndJS.js). 
 
 ### Using xmpl library with react syntax 
 
