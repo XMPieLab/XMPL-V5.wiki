@@ -102,7 +102,7 @@ For the xmp-src, xmp-href attributes you can use the `<img xmp-src="images/xmp.r
 
 ### Using the XMPL library with Angular syntax 
 
-In order to get data from the API, you can use the **getAdorValues ** method from the API inside xmpProvider.
+In order to get data from the API, you can use the **getAdorValues** method from the API inside xmpProvider.
 Inside ngOnInit create an API call to get ADOR values. When data is ready you can get ADOR values from the `window.xmpProvider.store.xmp.r` object.
 
 ```javascript
