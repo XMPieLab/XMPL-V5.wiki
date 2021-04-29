@@ -82,7 +82,8 @@ The Angular library can be used with the XMPL library. To work with the React ap
 
 ### Bind XMPL element to DOM 
 
-To update data from the XMPL library you can subscribe to the changes in the UI. When some changes take place, we wait 100 milliseconds and then run the render. This means that it goes to HTML, reads all HTML elements in the body, checks what elements should be deleted, and binds the necessary elements. IsStable means that when all changes are done we can trigger events that bind the new HTML elements. 
+To update data from the XMPL library you can listen to the changes in the UI. appRef is a reference to an Angular application running on a page. This class has the isStable property that returns an Observable. It indicates when the application is stable or unstable. 
+When some changes take place, we wait 100 milliseconds and then run the render. This means that the xmpProvider method bind goes to HTML, reads all HTML elements in the body, checks what elements should be deleted, and binds the necessary elements. IsStable means that when all changes are done we can trigger events that bind the new HTML elements. 
 
 ```javascript
   constructor(appRef: ApplicationRef) { 
