@@ -1,4 +1,4 @@
-The XMPL library can be used with React and Angular. You can see a full [React example](https://github.com/XMPieLab/XMPL-NG/tree/main/Sample%20sites/react) and [Angular example](https://github.com/XMPieLab/XMPL-NG/tree/main/Sample%20sites/angular).
+The XMPL library can be used with React and Angular. See a full [React example](https://github.com/XMPieLab/XMPL-NG/tree/main/Sample%20sites/react) and [Angular example](https://github.com/XMPieLab/XMPL-NG/tree/main/Sample%20sites/angular).
 
 # React 
 
