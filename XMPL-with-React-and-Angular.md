@@ -65,7 +65,7 @@ useEffect(() => {
 }, []); 
 ```
 
-When you get data from the API response, you can save this value to the state and use it inside react render. 
+When you get data from the API response, you can save this value to the state and use it inside React render. 
 ```html
 <div className='form__section'> 
   <div className='form__group-title'>First Name:</div> 
