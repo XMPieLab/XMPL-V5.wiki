@@ -82,7 +82,7 @@ The React library can be used with the XMPL library. To work with the React appl
 
 ### Bind XMPL element to DOM 
 
-To update data from the XMPL library you can subscribe to the changes in UI. When some changes happen, we are waiting 100 milliseconds and run the render. This means it goes to html, reads all html elements in the body, checks what elements should be deleted and bind necessary elements. IsStable means that when all changes are done then we can trigger events that bind new html elements. 
+To update data from the XMPL library you can subscribe to the changes in the UI. When some changes take place, we wait 100 milliseconds and then run the render. This means that it goes to HTML, reads all HTML elements in the body, checks what elements should be deleted, and binds the necessary elements. IsStable means that when all changes are done we can trigger events that bind the new HTML elements. 
 
 ```javascript
   constructor(appRef: ApplicationRef) { 
@@ -91,18 +91,18 @@ To update data from the XMPL library you can subscribe to the changes in UI. Whe
       .subscribe(() => (window as any).xmpProvider.bind(document.body).render()); 
   } 
 ```
-Code example you can find [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/angular/src/app/app.component.ts).
+See [code example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/angular/src/app/app.component.ts).
 
 ### Attribute syntax 
 
-Since Angular has been using special syntax for their templates, for avoiding compiler error, please use inside Angular application syntax without curly brackets.  
+Since Angular uses special syntax for their templates to avoid compiler errors, use inside the Angular application syntax without curly brackets.  
 
-For attributes xmp-src, xmp-href you can use syntax  `<img xmp-src="images/xmp.r['Image2']"/>` 
+For the xmp-src, xmp-href attributes you can use the `<img xmp-src="images/xmp.r['Image2']"/>` attributes.
 
-### Using XMPL library with Angular syntax 
+### Using the XMPL library with Angular syntax 
 
-In order to get data from API you can use method **getAdorValues ** from API inside xmpProvider
-Inside ngOnInit create API call to get ADORs value. When data is ready you can get ADORs value from the object `window.xmpProvider.store.xmp.r`
+In order to get data from the API, you can use the **getAdorValues ** method from the API inside xmpProvider.
+Inside ngOnInit create an API call to get ADOR values. When data is ready you can get ADOR values from the `window.xmpProvider.store.xmp.r` object.
 
 ```javascript
 ngOnInit(): void { 
@@ -131,7 +131,7 @@ xmpReady = () => {
 ```
  
 
-When you get data from API response you can save the value to properties and use it inside Angular component template. 
+When you get data from the API response, you can save the value to properties and use it inside the Angular component template. 
 ```html
 <div class="form__section"> 
   <div class="form__group-title">First Name:</div> 
@@ -140,4 +140,4 @@ When you get data from API response you can save the value to properties and use
   </div> 
 </div>
 ```
-Code example you can find [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/angular/src/app/pages/update-with-angular-syntax-personalized-page/update-with-angular-syntax-personalized-page.component.ts).
+See [code example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/angular/src/app/pages/update-with-angular-syntax-personalized-page/update-with-angular-syntax-personalized-page.component.ts).
