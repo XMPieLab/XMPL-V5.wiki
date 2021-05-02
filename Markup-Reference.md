@@ -33,7 +33,7 @@ Once you set up a page to be an anonymous page, it does not initially load data.
 # Basics
 
 ### xmp-text 
-To add text content use attribute xmp-text where value of attribute is ADORs. Formats of ADORs could be: 
+To add text content use the `xmp-text` attribute, where the value of the attribute is an ADOR. Available ADOR Formats are: 
 
 * xmp.r.ador 
 * xmp.r['ador'] 
@@ -45,7 +45,7 @@ Welcome <span xmp-text="xmp.r['FirstName']"></span><span xmp-text="xmp.r['LastNa
 ````
 
 ### xmp-src
-The xmp-src attribute can be used in an img element to declare a variable image URL. The attribute value may contain ADOR references to provide the image variability. For example:  
+The `xmp-src` attribute can be used in an img element to declare a variable image URL. The attribute value may contain ADOR references to provide the image variability. For example:  
  
 ````html
 <img xmp-src="images/{{xmp.r['image_offer'}}" /> 
