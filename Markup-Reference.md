@@ -51,8 +51,6 @@ The `xmp-src` attribute can be used in an img element to declare a variable imag
 <img xmp-src="images/{{xmp.r['image_offer'}}" /> 
 ````
 
-The HTML declaration defines an image object whose source is an image in the site images folder, the name of which is determined by the image_offer ADOR. For instance, if for the viewing recipient the value is goat.jpg, then the displayed image would be from images/goat.jpg. 
-
 The HTML declaration defines an image object whose source is an image in the site images folder, the name of which is determined by the `image_offer` ADOR. For instance, if for the viewing recipient the value is `goat.jpg`, then the displayed image would be from `images/goat.jpg`.
 
 
