@@ -138,7 +138,7 @@ Coming soon
 The password input which is connected to the XMPie.Web.NewPassword write ADOR. 
 
 ### xmp-confirm-password
-The confirm password input where the user will re-enter the password. 
+The confirm password input where the user re-enters the password. 
 
 # Success/Failure Behavior Modifiers
 The attributes described in this section determine the behavior of the page in three possible scenarios:  
