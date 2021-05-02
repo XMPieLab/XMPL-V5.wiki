@@ -158,7 +158,7 @@ xmp-success-trigger can be added to trigger an email or external touchpoint to b
 When xmp-success-url is added to an element and the action completes successfully, the viewer will be navigated to a new website. The URL is defined by the value of the attribute. 
 
 ### xmp-failure-url
-When xmp-failure-url is added to an element and action fails to complete, the viewer will be navigated to a new website. The URL is defined by the value of the attribute.   
+When xmp-failure-url is added to an element and the action fails to complete, the viewer will be navigated to a new website. The URL is defined by the value of the attribute.   
 
 ### xmp-success-js
 Add xmp-success-js to run javascript code upon successful completion of the activity. The attribute value should be javascript code to run (similarly to the onclick attribute). 
