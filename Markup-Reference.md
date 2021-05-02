@@ -134,7 +134,7 @@ The form should be used in the context of an `xmp-anonymous-controller`.
 ### xmp-refer
 Coming soon
 
-### xmp-password]
+### xmp-password
 The password input which is connected to the XMPie.Web.NewPassword write ADOR. 
 
 ### xmp-confirm-password
