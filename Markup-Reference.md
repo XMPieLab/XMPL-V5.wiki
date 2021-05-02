@@ -55,7 +55,7 @@ The HTML declaration defines an image object whose source is an image in the sit
 
 
 ### xmp-href
-The xmp-href attribute can be used in an a (anchor) element to declare a variable target URL (href). The attribute value may contain ADOR references to provide the URL variability. For example: 
+The xmp-href attribute can be used in an (anchor) element to declare a variable target URL (href). The attribute value may contain ADOR references to provide the URL variability. For example: 
 
 ````html
 <a xmp-href="{{xmp.r['offer_page']}}">click here</a> 
