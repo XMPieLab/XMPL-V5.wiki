@@ -22,11 +22,13 @@ The topmost div element contains the `xmp-personalized-controller` attribute. Th
 ````
 
 ### xmp-anonymous-controller 
+Once you set up a page to be an anonymous page, it does not initially load data. 
+
+
 ````html
 <body xmp-anonymous-controller xmp-cloak ></body> 
 ````
 
-Once you set up a page to be an anonymous page, it does not initially load data. 
 
 # Basics
 
