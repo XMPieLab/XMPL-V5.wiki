@@ -1,10 +1,10 @@
 To convert XMPL pages to the new NG version, use the [migration tool](https://github.com/XMPieLab/XMPL-NG/tree/main/Migration%20tool).
 
 ## Prerequisite
-As a prerequisite, you should install NodeJS. If you don't have a node, go to [https://nodejs.org/](https://nodejs.org/), download the installer, and install it.
+As a prerequisite, you should install NodeJS. If you don't have a node, go to [https://nodejs.org/](https://nodejs.org/) to download and install it.
 
 ## Changes
-1. Migration tool adds changes to text ADORs. Add new directive as xmp-text.
+1. The migration tool adds changes to text ADORs. Add new directive as xmp-text.
 
 Before migration:
 `<p>{{xmp.r['FirstName']}}</p>`
