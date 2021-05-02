@@ -217,7 +217,7 @@ Coming soon
 # Page Load Behavior Tweaks
 
 ### xmp-cloak
-When using the XMPL controllers, anonymous or personalized, the initial login or loading of ADORs may take some time. If you want to hide areas of your page until it is done, apply to them the xmp-cloak attribute. The styles define anything with this attribute to display:none. When the page is loaded the directive definition for xmp-cloak removes itself, so the areas are not shown. 
+When using the XMPL controllers, anonymous or personalized, the initial login or loading of ADORs may take some time. If you want to hide areas of your page until it is done, apply to them the `xmp-cloak` attribute. The styles define anything with this attribute to `display:none`. When the page is loaded the directive definition for xmp-cloak removes itself, so the areas are not shown. 
 
 ### xmp-update-on-page-load
 Coming soon
