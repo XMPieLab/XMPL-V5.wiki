@@ -6,11 +6,11 @@ As a prerequisite, you should install NodeJS. If you don't have a node, go to [h
 ## Changes
 1. The migration tool adds changes to text ADORs. Add new directive as xmp-text.
 
-Before migration:
-`<p>{{xmp.r['FirstName']}}</p>`
+    Before migration:
+    `<p>{{xmp.r['FirstName']}}</p>`
 
-After migration:
-`<p><span xmp-text="{{xmp.r['FirstName']}}"></span></p>`
+    After migration:
+    `<p><span xmp-text="{{xmp.r['FirstName']}}"></span></p>`
 
 2. Change version xmpl library to new.
 3. Add comments which attribute not yet supported.
