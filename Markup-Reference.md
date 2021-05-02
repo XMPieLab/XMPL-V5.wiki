@@ -78,7 +78,7 @@ The second form determines the class name, either gold or plain, based on a cond
 
 ### xmp-show
 
-xmp-show attribute can be added to any HTML element to determine whether it is visible or not. The attribute value should be an ADOR name, whose value is true or false. 
+`xmp-show` attribute can be added to any HTML element to determine whether it is visible or not. The attribute value should be an ADOR name, whose value is true or false. 
 
 ````html
 <div xmp-show="xmp.r['IsFemale']"></div>
