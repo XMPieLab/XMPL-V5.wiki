@@ -1,6 +1,6 @@
-This is **XMPL-NG**. If you want **XMPL-legacy** please move please follow [the link](https://github.com/XMPieLab/XMPL-SDK/wiki/Markup-Reference).
-
 The following provides a full reference for all markup that you can add to your webpage when including XMPL.
+
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Markup-Reference).
 
 # Setup
 
