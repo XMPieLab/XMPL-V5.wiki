@@ -14,7 +14,7 @@ Not supported
 Not supported
 
 ### xmp-personalized-controller
-The topmost div element contains the attribute xmp-personalized-controller. It means that we create a page for personalized webpages where the personalization content is set up by the URL, which contains the recipient ID. 
+The topmost div element contains the xmp-personalized-controller attribute. Tיןד means that we create a page for personalized webpages where the personalization content is set up by the URL, which contains the recipient ID. 
 ````html
 <div xmp-personalized-controller xmp-cloak > 
   Welcome <span xmp-text="xmp.r['FirstName']"></span><span xmp-text="xmp.r['LastName']"></span>! 
