@@ -175,7 +175,7 @@ Not supported
 # Tracking
 
 ### xmp-tracking-page-name
-xmp-tracking-page-name attribute should be placed on the top-level element, containing the controller element. This would be the element for which you defined xmp-personalized-controller. Its value will be the page name for purposes of tracking.   
+`xmp-tracking-page-name` attribute should be placed on the top-level element, containing the controller element. This would be the element for which you defined xmp-personalized-controller. Its value is the page name for purposes of tracking.   
 
 ### xmp-tracking-action
 Coming soon
