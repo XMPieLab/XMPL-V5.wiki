@@ -161,13 +161,13 @@ When xmp-success-url is added to an element and the action completes successfull
 When xmp-failure-url is added to an element and the action fails to complete, the viewer will be navigated to a new website. The URL is defined by the value of the attribute.   
 
 ### xmp-success-js
-Add xmp-success-js to run javascript code upon successful completion of the activity. The attribute value should be javascript code to run (similarly to the onclick attribute). 
+Add xmp-success-js to run JavaScript code upon successful completion of the activity. The attribute value should be JavaScript code to run (similarly to the onclick attribute). 
 
 ### xmp-success-ng
 Not supported
 
 ### xmp-failure-js
-Add xmp-failure-js to run javascript code when the activity fails. The attribute value should be javascript code to run (similarly to the onclick attribute). 
+Add xmp-failure-js to run JavaScript code when the activity fails. The attribute value should be JavaScript code to run (similarly to the onclick attribute). 
 
 ### xmp-failure-ng
 Not supported
