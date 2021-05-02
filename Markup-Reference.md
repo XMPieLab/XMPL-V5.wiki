@@ -117,7 +117,7 @@ Use xmp-write-ador in an XMPL form to associate an input field with an ADOR. The
 ````
 
 ### xmp-default-value
-When using an xmp-write-ador you can, in addition, provide a xmp-default-value attribute which will be used to define an initial value to the referred write ADOR.  In case the value of retrieved ADOR is empty the default value will be assigned (update form). In case the ADOR is not existed yet, the default value will be assigned (the registration form) 
+When using an xmp-write-ador you can, in addition, provide an xmp-default-value attribute which will be used to define an initial value to the referred write ADOR. In case the value of the retrieved ADOR is empty, the default value will be assigned (update form). In case the ADOR does not exist yet, the default value will be assigned (registration form) 
 
 ````html
 <input type="text" xmp-write-ador="xmp.r.Fname" xmp-default-value="John" /> 
