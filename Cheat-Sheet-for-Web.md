@@ -8,7 +8,7 @@ This page is intended for developers who are familiar with the XMPL language. Th
 1. Copy it to the root folder of your website.
 
 # Head
-Add the following references to your HTML file, the XMPL library javascript, and the configuration file:
+Add the following references to your HTML file, the XMPL library JavaScript and the configuration file:
 ````html
 <head>
     <!-- XMPie XMPL library -->
