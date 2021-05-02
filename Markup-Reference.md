@@ -143,9 +143,9 @@ The confirm password input where the user re-enters the password.
 # Success/Failure Behavior Modifiers
 The attributes described in this section determine the behavior of the page in three possible scenarios:  
 
-1.Page load  
-2.Register form submit  
-3.Update form submit  
+* Page load  
+* Register form submit  
+* Update form submit  
 
 In each of these cases, the action may succeed or fail, and you have the ability to define how the page will behave as a result. There are several attributes to do that. For example, xmp-success-url determines a location to navigate to on successful completion of the activity.  
 
