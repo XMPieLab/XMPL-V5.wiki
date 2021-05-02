@@ -55,7 +55,7 @@ The HTML declaration defines an image object whose source is an image in the sit
 
 
 ### xmp-href
-The xmp-href attribute can be used in an (anchor) element to declare a variable target URL (href). The attribute value may contain ADOR references to provide the URL variability. For example: 
+The `xmp-href` attribute can be used in an (anchor) element to declare a variable target URL (href). The attribute value may contain ADOR references to provide the URL variability. For example: 
 
 ````html
 <a xmp-href="{{xmp.r['offer_page']}}">click here</a> 
@@ -92,7 +92,7 @@ Coming soon
 Assets are content elements, such as images and text files, that are uploaded to the Circle campaign. You can use these assets in your HTML by adding assets-specific attributes, such as `xmp-image-asset`, and providing as their values ADORs that when personalized, will have the name of those assets.
 
 ### xmp-image-asset
-Use xmp-image-asset with an img element to set it with an image that is an asset from the Circle project. The value of the xmp-image-asset attribute is an ADOR reference, whose value for a recipient will be an asset name. Use this directive outside the form element.  
+Use xmp-image-asset with an img element to set it with an image that is an asset from the Circle project. The value of the `xmp-image-asset` attribute is an ADOR reference, whose value for a recipient will be an asset name. Use this directive outside the form element.  
 
 For example, the following sets the image with an asset which is the value of the xmp.r.MyAdor ADOR: 
 
@@ -117,14 +117,14 @@ Use xmp-write-ador in an XMPL form to associate an input field with an ADOR. The
 ````
 
 ### xmp-default-value
-When using an xmp-write-ador you can, in addition, provide an xmp-default-value attribute which will be used to define an initial value to the referred write ADOR. In case the value of the retrieved ADOR is empty, the default value will be assigned (update form). In case the ADOR does not exist yet, the default value will be assigned (registration form) 
+When using an xmp-write-ador you can, in addition, provide an `xmp-default-value` attribute which will be used to define an initial value to the referred write ADOR. In case the value of the retrieved ADOR is empty, the default value will be assigned (update form). In case the ADOR does not exist yet, the default value will be assigned (registration form) 
 
 ````html
 <input type="text" xmp-write-ador="xmp.r.Fname" xmp-default-value="John" /> 
 ````
 
 ### xmp-update
-`xmp-update` is an XMPL attribute that you can add to a form element. When the form submit button is clicked, the recipient data is updated. Use this form to provide editing capabilities to the recipient data. xmp-write-ador attributes determine the specific ADORs that are affected by this form. 
+`xmp-update` is an XMPL attribute that you can add to a form element. When the form submit button is clicked, the recipient data is updated. Use this form to provide editing capabilities to the recipient data. `xmp-write-ador` attributes determine the specific ADORs that are affected by this form. 
 
 ### xmp-register
 `xmp-register` is an XMPL attribute that you can add to a form element. When the form submit button is clicked, a new recipient is added with the form data as its initial values, per the defined `xmp-write-ador` attribute inputs. Use this form to register a new recipient.  
@@ -155,19 +155,19 @@ Particularly to forms, you may choose to define the attributes on the submit but
 xmp-success-trigger can be added to trigger an email or external touchpoint to be sent when an activity completes successfully. The attribute value can be an Email Touchpoint ID to use for sending the email. 
 
 ### xmp-success-url
-When xmp-success-url is added to an element and the action completes successfully, the viewer will be navigated to a new website. The URL is defined by the value of the attribute. 
+When `xmp-success-url` is added to an element and the action completes successfully, the viewer will be navigated to a new website. The URL is defined by the value of the attribute. 
 
 ### xmp-failure-url
-When xmp-failure-url is added to an element and the action fails to complete, the viewer will be navigated to a new website. The URL is defined by the value of the attribute.   
+When `xmp-failure-url` is added to an element and the action fails to complete, the viewer will be navigated to a new website. The URL is defined by the value of the attribute.   
 
 ### xmp-success-js
-Add xmp-success-js to run JavaScript code upon successful completion of the activity. The attribute value should be JavaScript code to run (similarly to the onclick attribute). 
+Add `xmp-success-js` to run JavaScript code upon successful completion of the activity. The attribute value should be JavaScript code to run (similarly to the onclick attribute). 
 
 ### xmp-success-ng
 Not supported
 
 ### xmp-failure-js
-Add xmp-failure-js to run JavaScript code when the activity fails. The attribute value should be JavaScript code to run (similarly to the onclick attribute). 
+Add `xmp-failure-js` to run JavaScript code when the activity fails. The attribute value should be JavaScript code to run (similarly to the onclick attribute). 
 
 ### xmp-failure-ng
 Not supported
