@@ -1,1 +1,1 @@
-To see all information about xmpResource please following [link](https://github.com/XMPieLab/XMPL-SDK/wiki/xmpResource-Reference)
+Information about xmpResource can be found [here](https://github.com/XMPieLab/XMPL-SDK/wiki/xmpResource-Reference).
