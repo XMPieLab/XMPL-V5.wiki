@@ -29,7 +29,7 @@ Learn how to use the various features of the library:
 * [[Web Analytics]]. Gather information about user interaction with the site.
 * [[JavaScript Access]]. Access the XMPL services and controller data from your JavaScript code.
 * [[PDF on Demand]]. Add automatically-generated personalized PDFs to your webpage.
-* [[Triggered Emails]]. Set up automatic email sending triggered by click events, form submits or page load events.
+* [[Triggered Emails]]. Set up automatic email sending triggered by click events, form submits, or page load events.
 * [[Form validation examples]]. Samples of validating the values users enter into form fields.
 * [[User Authentication (SecURL)]]. Protect unauthorized users from accessing private recipient information.
 * [[Error Handling]]. Control the error display on the page.
