@@ -46,7 +46,7 @@ Inside the HTML files you can find comments that describe what attributes are no
 </tbody>
 ````
 **Notes:**
-* Check what script and order script you include to head. You can find more information [here](https://github.com/XMPieLab/XMPL-NG/wiki/Cheat-Sheet-for-Web#head).
+* Check what script to include to head. You can find more information [here](https://github.com/XMPieLab/XMPL-NG/wiki/Cheat-Sheet-for-Web#head).
 * The migration tool does not delete unneeded code.
 
 ### Single file
