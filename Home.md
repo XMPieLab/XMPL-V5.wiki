@@ -36,7 +36,7 @@ Learn how to use the various features of the library:
 * [[Clear Browser Storage]]. Work with multiple recipients in the same browser.
 
 Technical overviews of the library:
-* [[XMPL Library Infrastructure]]. Discusses the contents of the library
+* [[XMPL Library Infrastructure]]. Discusses the content of the library
 * [[How Does it Work?]]. Explains how an XMPL webpage works
 
 XMPL with framework and library:
