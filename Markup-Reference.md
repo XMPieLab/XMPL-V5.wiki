@@ -92,13 +92,13 @@ Coming soon
 Assets are content elements, such as images and text files, that are uploaded to the Circle campaign. You can use these assets in your HTML by adding assets-specific attributes, such as `xmp-image-asset`, and providing as their values ADORs that when personalized, will have the name of those assets.
 
 ### xmp-image-asset
-Use xmp-image-asset with an img element to set it with an image that is an asset from the Circle project. The value of the `xmp-image-asset` attribute is an ADOR reference, whose value for a recipient will be an asset name. Use this directive outside the form element.  
+Use `xmp-image-asset` with an image element to set it with an image that is an asset from the Circle project. The value of the `xmp-image-asset` attribute is an ADOR reference, whose value for a recipient will be an asset name. Use this directive outside the form element.  
 
 For example, the following sets the image with an asset which is the value of the xmp.r.MyAdor ADOR: 
 
 ````html
 <img xmp-image-asset="xmp.r.MyAdor"/> 
-````
+```
 
 ### xmp-text-asset
 Coming soon
@@ -117,7 +117,7 @@ Use xmp-write-ador in an XMPL form to associate an input field with an ADOR. The
 ````
 
 ### xmp-default-value
-When using an xmp-write-ador you can, in addition, provide an `xmp-default-value` attribute which will be used to define an initial value to the referred write ADOR. In case the value of the retrieved ADOR is empty, the default value will be assigned (update form). In case the ADOR does not exist yet, the default value will be assigned (registration form) 
+When using an xmp-write-ador you can, in addition, provide an `xmp-default-value` attribute which will be used to define an initial value to the referred write ADOR. In case the value of the retrieved ADOR is empty, the default value will be assigned (update form). In case the ADOR does not exist yet, the default value will be assigned (the registration form) 
 
 ````html
 <input type="text" xmp-write-ador="xmp.r.Fname" xmp-default-value="John" /> 
@@ -135,7 +135,7 @@ The form should be used in the context of an `xmp-anonymous-controller`.
 Coming soon
 
 ### xmp-password
-The password input which is connected to the XMPie.Web.NewPassword write ADOR. 
+The password input connected to the XMPie.Web.NewPassword write ADOR. 
 
 ### xmp-confirm-password
 The confirm password input where the user re-enters the password. 
@@ -206,7 +206,7 @@ Coming soon
 
 When a personalized page is loaded the ADOR references for it are scanned and later the page requests the values of these ADORs for the viewing recipient. Some ADORs, such as uImage-based image ADORs, take a long time to compute, and are therefore loaded asynchronously, automatically displaying a *loading* indicator until the image is loaded.
 
-In some cases you may want to control the ADOR loading so that even if the images are not uImage ADORs they are loaded asynchronously, as they take a long time to compute. The `xmp-async` and `xmp-load-async-ador` help you control whether certain ADORs are be fetched asynchronously. 
+In some cases, you may want to control the ADOR loading so that even if the images are not uImage ADORs they are loaded asynchronously, as they take a long time to compute. The `xmp-async` and `xmp-load-async-ador` help you control whether certain ADORs are be fetched asynchronously. 
 
 ### xmp-async
 Coming soon
