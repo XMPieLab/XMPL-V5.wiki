@@ -46,6 +46,7 @@ Reference material:
 * [[Markup Reference]]. Reference to all attributes, elements, and expressions that can be used in XMPL
 * [[xmpResource Reference]]. Reference to the XMPL services layer
 * [[XmpProvider]]. Reference to xmpProvider class
+* [XmpProvider class](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider)
 * [[XMPL migration tool]]
 
 **Note:** If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki).
