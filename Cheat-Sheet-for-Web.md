@@ -38,7 +38,7 @@ To use a custom failure page, add `xmp-failure-url="error.html"` to the list of 
 
 # ADORs
 #### Text 
-To add text content use the xmp-text attribute, where the value of the attribute is ADORs. ADOR formats can be: 
+To add text content use the `xmp-text` attribute, where the value of the attribute is ADORs. ADOR formats can be: 
 * xmp.r.ador 
 * xmp.r['ador'] 
 * xmp['r']['ador'] 
