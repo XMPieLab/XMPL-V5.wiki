@@ -1,14 +1,14 @@
 One method of adding new recipients to your database is by providing a registration page through which new viewers can register themselves and become recipients.
 
-The XMPL library allows you to define pages that start off as anonymous pages, lacking personalization, and define in them registration forms. When a user submits a registration form, the page can redirect to a personalized page per the initial data provided by the user and the calculated data that became available. You can also stay in the same page and only alter its view to become personalized.
+The XMPL library allows you to define pages that start as anonymous pages, lacking personalization, and define in them registration forms. When a user submits a registration form, the page can redirect to a personalized page per the initial data provided by the user and the calculated data that became available. You can also stay on the same page and only alter its view to become personalized.
 
-In this entry we will look into anonymous pages and registration forms.
+In this entry, we will look into anonymous pages and registration forms.
 
 **Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Adding-New-Recipients-through-Registration).
 
 # Anonymous Pages
 
-So far, in [[Webpage Personalization]] and [[Updating Recipient Data]] we saw pages that are personalized. This means that when a page loads, the recipient ID is realized from the URL or a passed cookie. Data is then retrieved from the database based on the requirements of the page, and personalized data is presented.
+So far, in [[Webpage Personalization]] and [[Updating Recipient Data]] we saw personalized pages. This means that when a page loads, the recipient ID is realized from the URL or a passed cookie. Data is then retrieved from the database based on the requirements of the page, and personalized data is presented.
 
 There are other scenarios where we will want to use XMPL HTML tags and attributes that do not involve the initial loading of a recipient. For example, we may want to create a registration form in which initially there is no recipient, but only after the user submits the data we direct him/her to a personalized page (or not). There are scenarios where we will want to use XMPL outside of a viewer (recipient paradigm).
 All these scenarios cannot use the regular personalization schema. 
@@ -63,7 +63,7 @@ In order to mark an input as a password field in the registration form, use the 
  
 ### Confirm Password  
 
-In the registration form, you can add a confirm user password input, in which case the user will need to enter the password twice in order to register.    
+In the registration form, you can add a confirm user password input, in which case the user will need to enter the password twice to register.    
 Add the `xmp-password` attribute to the password input that is connected to the XMPie.Web.NewPassword writes ADOR.  
 Add the `xmp-confirm-password` attribute to the second input where the user will re-enter the password. 
 
