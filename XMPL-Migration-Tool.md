@@ -31,7 +31,7 @@ xmp-text-asset
 not yet supported in version 4.0
 * ==========================================================  -->
 ````
-This file stores information about attributes that are not yet supported, which appear as comments.
+The file stores information about attributes that are not yet supported, which appear as comments.
 
 ````html
 <tbody>
