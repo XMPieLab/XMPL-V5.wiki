@@ -38,7 +38,7 @@ To use a custom failure page, add `xmp-failure-url="error.html"` to the list of 
 
 # ADORs
 #### Text 
-To add text content use the `xmp-text` attribute, where the value of the attribute is ADORs. ADOR formats can be: 
+To add text content use the `xmp-text` attribute, where the value of the attribute is an ADOR. ADOR formats can be: 
 * xmp.r.ador 
 * xmp.r['ador'] 
 * xmp['r']['ador'] 
@@ -198,8 +198,8 @@ In order to mark an input as a password field in the Registration form, use the 
 #### Password Field in Update Form
 
 You can allow the user to change his/her password after authentication.
-In order to mark an input as the new password field in the Update form, use the ````XMPie.Web.NewPassword```` fixed ADOR name.
-In order to mark an input as the existing password field in the Update form, use the ````XMPie.Web.ExistingPassword```` fixed ADOR name.
+To mark an input as the new password field in the Update form, use the ````XMPie.Web.NewPassword```` fixed ADOR name.
+To mark an input as the existing password field in the Update form, use the ````XMPie.Web.ExistingPassword```` fixed ADOR name.
 For example:
 ````html
 <form xmp-update>
@@ -222,7 +222,7 @@ For example:
 Coming soon
 
 #### Automatic Redirect to Login Page
-Comming soon
+Coming soon
  
 #### Confirm Password
 In the registration form, you can add a confirmed user password input, in which case the user will need to enter the password twice in order to register.
