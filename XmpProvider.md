@@ -1,20 +1,20 @@
 XMPL provides simple accesses for the XMPL methods. To get access to these methods uses the global variable **xmpProvider**.  
 
-XmpProvider is an entry point to the library. xmpProvider is a class in the XMPL library that provides access to the properties and methods in XMPL. XmpProvider includes the render method which is used to update HTML elements. XmpProvider has access to the public methods for classes api, store, trackEvent, and method bind.
+XmpProvider is an entry point to the library. xmpProvider is a class in the XMPL library that provides access to the properties and methods in XMPL. XmpProvider includes the render method which is used to update HTML elements. XmpProvider has access to the public methods for API classes, store, trackEvent, and method bind.
 
-## Api
-Service which provides access to the api call methods. In order to use the API call use the following methods: 
+## API
+Service which provides access to the API call methods. To use the API call, use the following methods: 
 
 ### addRecipient(adors) 
 
-- adors - array of requested ADORs. 
+- adors - an array of requested ADORs. 
 
 ### getAdorValues(accessToken, rid, isLogin, adors, resolved, async) 
 
 - accessToken - string - accessToken from config;
 - rid - string - the recipient ID of the recipient for whom to get the ADORs;
 - isLogin - boolean - set the value to "true" to eliminate the need to make two calls – one login and one ADOR fetching;
-- adors - array - array of requested ADORs;
+- adors - array - an array of requested ADORs;
 - resolved[optional] - array - array of ador names. ADORs in this list should go through asset resolving. Note that it may be that 'resolved' will appear but 'adors' will not;
 - async[optional] - boolean - if not passed, a result is returned that when complete will have the recipient data key/value object. if true, an async request will start a query job on the server, and return with a job ID.  
 
@@ -32,7 +32,7 @@ Service which provides access to the api call methods. In order to use the API c
 * options - options object contain extra data about the event and access data.  
     * sync - defaults to false. If true the method call becomes synchronous and will return only when the HTTP request is complete. This is generally a bad idea unless you are tracking a page leave event, in which case if you don't use it the event recording may not happen. 
     * type - can be Page Visit, Clicked, Page Leave 
-    * recipientID - recipient to track this event for. At this point in time tracking is only enabled for cases where the page is personalized, and so recipientID is actually mandatory., 
+    * recipientID - recipient to track this event for. At this point, tracking is only enabled for cases where the page is personalized, and so recipientID is actually mandatory., 
     * PageName - can be any string (Link name, Button name), 
     * ActionName - can be any string (Link name, Button name), 
     * date - current date string 
@@ -51,7 +51,7 @@ Service which provides access to the api call methods. In order to use the API c
 
 ## Bind  
 
-Service which takes document.body, goes to html, reads all html elements in the body, checks what elements should be deleted and bind necessary elements. And do another render. 
+Service which takes document.body, goes to html, reads all html elements in the body, checks what elements should be deleted, and bind necessary elements. And do another render. 
 
 ## Store 
 
@@ -66,7 +66,7 @@ Service which creates tracking events. Service includes methods:
 
 ### TrackingLeave 
 
-TrackEvent service provides access to the method trackingLeave. This method will be called when we have on the page attribute xmp-tracking-page-name and when will be called beforeunload event. In order to trigger an event on page leave in react or angular routing, you can use this method manually in component unmount.  
+The TrackEvent service provides access to the trackingLeave method. This method is called when on the page is the `xmp-tracking-page-name` attribute called before unload event. To trigger an event on page leave in React or Angular routing, you can use this method manually in a component unmount.  
 `window.xmpProvider.trackEvent.trackingLeave()`
 
 # XmpReady 
