@@ -43,7 +43,7 @@ XMPL and other libraries:
 * [[XMPL with React and Angular]]. Examples of how to use React.js and Angular with XMPL
 
 Reference material:
-* [[Markup]] (All attributes, elements, and expressions that can be used in XMPL)
+* [[Markup Reference]] (All attributes, elements, and expressions that can be used in XMPL)
 * [XMPL resource layer](https://github.com/XMPieLab/XMPL-SDK/wiki/xmpResource-Reference)
 * [XmpProvider class](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider)
 * [[XMPL migration tool]]
