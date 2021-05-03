@@ -4,9 +4,9 @@ We now need to analyze it. For example, we want to learn how many people reached
 
 We can perform such analysis using XMPie's Marketing Console application, and the ability of XMPL-based sites to gather information.
 
-Performing analysis with XMPie's Marketing Console is very useful because you can use all the information from the user database. This means presenting it in reports as well as making queries based on it. This is a result of having the recipient data available *in addition* to the website behavior data.
+Performing analysis with XMPie's Marketing Console is very useful because you can use all the information from the user database. This means presenting it in reports as well as making queries based on it. This is a result of having the recipient data available, *in addition* to the website behavior data.
 
-In this entry, we will discuss how to gather website behavior data in order to generate interesting reports.
+In this entry, we will discuss how to gather website behavior data to generate interesting reports.
 
 The options for tracking are as follows:
 
