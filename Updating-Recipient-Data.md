@@ -37,7 +37,7 @@ The form tag has two attributes:
 
 * **xmp-update** - marks the form for updating ADORs. When the form is submitted upon a submit button click, all ADORs that are associated with it (via the xmp-write-ador attribute in the contained elements) are collected with their respective form values and sent to the server to update the recipient data.  
 
-* **xmp-success-url** - provides the URL to navigate to after the form is successfully submitted. You may omit this attribute to remain in the same page after the form is submitted.  
+* **xmp-success-url** - provides the URL to navigate to after the form is successfully submitted. You may omit this attribute to remain on the same page after the form is submitted.  
 
 Input tags may be used to implement user input. To create a tie between an input field and the matching ADOR, add the `xmp-write-ador` attribute to the input element, and as its value provide an ADOR reference. For example, the following is a field that sets the First Name ADOR:  
 
@@ -45,7 +45,7 @@ Input tags may be used to implement user input. To create a tie between an input
 <input type="text" xmp-write-ador="xmp.r['First Name']"> 
 ```
 
-Note that when you place an ADOR reference using `xmp-write-ador`, then a two-way connection is created. This means that when the page loads, if the ADOR has also a "read" expression, the field is populated with its value. In case the value of the retrieved ADOR is empty, you can use an `xmp-default-value` attribute which will be used to define an initial value to the referred write ADOR. If you want the field to be empty always, use an ADOR that has only a written expression.    
+Note that when you place an ADOR reference using the `xmp-write-ador`, a two-way connection is created. This means that while the page is loads, if the ADOR also has a "read" expression, the field is populated with its value. In case the value of the retrieved ADOR is empty, you can use an `xmp-default-value` attribute which will be used to define an initial value to the referred write ADOR. If you want the field to always be empty, use an ADOR that has only a written expression.    
 
 Finally, submit the form using a plain submit button. There is no need to provide any special attribute to the submit button for it to submit the form when clicked. 
 
@@ -92,7 +92,7 @@ It is possible to place other attributes on an update form:
 
 * **xmp-success-js** and **xmp-failure-js** - JavaScript code (normally function calls) to run in case of success or failure to submit the form.  
 
-In the Sample site you can find [examples](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html) how to use these attributes. 
+In the Sample site, you can find [examples](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html) how to use these attributes. 
 
 ## Submit Button Overrides
 
