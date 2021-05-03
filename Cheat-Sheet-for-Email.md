@@ -1,4 +1,4 @@
-This page acts as a quick reminder for the email creation workflow, and as a source for code snippets which can be easily copied and pasted.
+This page acts as a quick reminder for the email creation workflow, and as a source for code snippets that can be easily copied and pasted.
 
 Note: Email clients do not support all features which are supported by web browsers. Therefore, XMPL for email only supports that subset of the XMPL language which the email clients support.
 
@@ -6,9 +6,9 @@ Note: Email clients do not support all features which are supported by web brows
 
 - Example 2: Email clients do not support external CSS files but do support inline styles, therefore XMPL for email does not support external CSS files but does support inline styles.
 
-Emails can be in HTML and/or Text formats. Both formats support nesting of XMPL code.
+Emails can be in HTML and/or Text formats. Both formats support the nesting of XMPL code.
 
-About Text emails: Due to the limitations of a text emails, some HTML email features are not supported in Text emails. For example, Style and Graphic ADORs are not supported in Text emails.
+About Text emails: Due to the limitations of text emails, some HTML email features are not supported in Text emails. For example, Style and Graphic ADORs are not supported in Text emails.
 
 About HTML email testing: After defining the HTML email body, you can test the HTML page in your browser before uploading it to the email touchpoint. To test the email page in your browser, you have to download the Config file and add the web tags in the Head and Body/Div tags (see [[Cheat Sheet for Web]] for more details). Note that the XMPL email interpreter will ignore the web tags. 
 
@@ -81,11 +81,11 @@ Create a link to an address supplied by an ADOR.
 ````
 
 #### Link Tracking Name
-Requires XES version 3.5 and above. Circle automatically assigns each link a tracking name. If you wish you may define your own tracking name in order to easily identify specific links in your email. 
+Requires XES version 3.5 and above. Circle automatically assigns each link a tracking name. If you wish you may define your own tracking name to easily identify specific links in your email. 
 ````html
 <a xmp-tracking-action="ViewInBrowser" href="{{XMPie.Email.ViewInBrowser}}">View in browser</a>
 ````
-Link tags can include the numbers 0–9, the letters A–Z (both uppercase and lowercase, English only), hyphens (-) and underscores (_).
+Link tags can include the numbers 0–9, the letters A–Z (both uppercase and lowercase, English only), hyphens (-), and underscores (_).
 Spaces and special characters are not allowed.
 
 #### Disable Link Tracking
