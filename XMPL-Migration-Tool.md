@@ -20,7 +20,7 @@ To convert XMPL pages to the new version:
 1. Locate the folder where the migration.js file is located.
 2. Install dependencies from the **package.json** file.
 3. Choose a file or folder that you want to convert, and copy its path.
-4. On the command line, type `node migration.js [[Path to file or folder that you what to update to the new version]]`.
+4. On the command line, type `node migration.js [[Path to file or folder that you want to update to the new version]]`.
 5. When the migration is complete, an `xmpNG` folder will be created in the sibling directory. In this folder, you can find copies of files with the new syntax.
 6. In the folder a log.txt file will be created with information about all files that were converted. Example of the log file:
 ````html
