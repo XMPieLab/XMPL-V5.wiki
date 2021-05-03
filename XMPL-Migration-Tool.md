@@ -32,7 +32,9 @@ not yet supported in version 4.0
 * ==========================================================  -->
 ````
 This file stores information about attributes that are not yet supported.
-7. Inside the HTML files you can find comments that describe what attributes are not supported.
+
+
+Inside the HTML files you can find comments that describe what attributes are not supported.
 ````html
 <tbody>
 <!--xmp-repeat not yet supported in version 4.0-->
@@ -43,7 +45,7 @@ This file stores information about attributes that are not yet supported.
   </tr>
 </tbody>
 ````
-**Notes:
+**Notes:**
 * Check what script and order script you include to head. You can find more information [here](https://github.com/XMPieLab/XMPL-NG/wiki/Cheat-Sheet-for-Web#head).
 * The migration tool does not delete unneeded code.
 
