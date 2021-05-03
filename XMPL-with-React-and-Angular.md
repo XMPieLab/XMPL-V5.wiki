@@ -4,7 +4,7 @@ The XMPL library can be used with React and Angular. See a full [React example](
 
 The React library can be used with the XMPL library. To work with the React application inside public/index.html, add to the head **xmpcfg.js** and **xmpl.min.js**. The xmpcfg.js file should be initialized first, the second - XMPL library.
 
-You can use the same syntax as for Vanilla JavaScript. However, in order to use attributes in React, set up initial values for them. Otherwise, React gives an error and doesn’t render these attributes to the DOM. To avoid this problem use: 
+You can use the same syntax as Vanilla JavaScript. However, to use attributes in React set up initial values for them. Otherwise, React gives an error and doesn’t render these attributes to the DOM. To avoid this problem use: 
 ```html
 <div xmp-personalized-controller={""}></div> 
 ```
@@ -102,7 +102,7 @@ For the xmp-src, xmp-href attributes you can use the `<img xmp-src="images/xmp.r
 
 ### Using the XMPL library with Angular syntax 
 
-In order to get data from the API, you can use the **getAdorValues** method from the API inside xmpProvider.
+To get data from the API, you can use the **getAdorValues** method from the API inside xmpProvider.
 Inside ngOnInit create an API call to get ADOR values. When data is ready you can get ADOR values from the `window.xmpProvider.store.xmp.r` object.
 
 ```javascript
