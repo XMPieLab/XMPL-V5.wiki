@@ -28,8 +28,8 @@ Use the following steps to create a new project with the sample campaign data.
 
 We now have a campaign set up on uProduce, with a basic plan. Now let's add to it a recipient list to be used as a data source.
 
-1. If you just loaded the plan, the current window should be the "Library", if its not, open it (Build>Library).
-2. To add a recipient data source, select "Data Source" from the window menu, and then "New Data Source". Browse and select the "Sample Recipients.xlsx" file from the "Sample Campaign" folder. The data source is now loaded. 
+1. If you just loaded the plan, the current window should be the "Library". If it's not, open it (Build > Library).
+2. To add a recipient data source, select "Data Source" from the Window menu, and then "New Data Source". Browse and select the "Sample Recipients.xlsx" file from the "Sample Campaign" folder. The data source is now loaded. 
 3. We'll now adapt it for website usage. This will provide all recipients rows with a recipient ID, and convert the text ADORs to values that may be updated in forms. To do so, click "Adapt for Web".
 3. In the dialog box choose "Next". The next step will ask you to specify the format of the recipient ID. We'll use `[[First Name]].[[Last Name]]` (copy this into the text box). Click "Finish" to finalize the data source adaptation. 
 4. In the Library window click "Save".
@@ -90,7 +90,7 @@ Create an 'index.html' file and paste into it the following code:
 ````
 
 Save it, and double-click it to load it in your default web browser. 
-At first, you will see nothing. You will have to add a Recipient ID to the file URL in order to see some personalized data.    
+At first, you will see nothing. You will have to add a Recipient ID to the file URL to see some personalized data.    
 
 In the address bar of the browser change "index.html" to "index.html?rid=Allison.White" and press Enter. 
 The web page should now look like this:    
@@ -103,7 +103,7 @@ You can see other personalized pages by providing a different recipient ID. Try 
 You've created a personalized webpage.
 
 # 5. Install the HTTP Server (for navigation between pages)
-Some of the examples in this SDK show links that redirect to other personalized pages. The recipient ID is passed then through local storage. For this to work you will have to run the site not through double-clicking, but rather install it on an HTTP server (of your choice) and browse to the site URL. A simple method to achieve this is to use the `http-server` of nodeJS.
+Some of the examples in this SDK show links that redirect to other personalized pages. The recipient ID is passed then through local storage. For this to work you will have to run the site, not through double-clicking, but rather install it on an HTTP server (of your choice) and browse to the site URL. A simple method to achieve this is to use the `http-server` of nodeJS.
 This entry will provide instructions on how to install it:
 
 1. Install NodeJS - If you don't have a node, go to [https://nodejs.org/](https://nodejs.org/), download the installer, and install it.
