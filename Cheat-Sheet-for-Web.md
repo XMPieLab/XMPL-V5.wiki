@@ -253,11 +253,11 @@ To control the error display on your page use:
 # Directive / Google Charts
 Coming soon
 
-#Google Maps
+ Google Maps
 To add Google Maps, you may want to use the open-source project
 [https://github.com/XMPieLab/XMPL-Maps](https://github.com/XMPieLab/XMPL-Maps)
 
-#Wordpress
+# Wordpress
 To add WordPress, you may want to use the open-source project
 [https://github.com/XMPieLab/XMPL-Wordpress](https://github.com/XMPieLab/XMPL-Wordpress)
 ***
