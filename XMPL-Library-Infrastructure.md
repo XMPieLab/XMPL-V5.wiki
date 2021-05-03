@@ -32,14 +32,14 @@ The file defines an xmpcfg object with a single 'access' key. In it are two keys
 # xmpProvider
 XMPL provides simple access to the XMPL methods. To get access to these methods use the global `xmpProvider` variable.  
 
-`XmpProvider` is an entry point to the library. It includes the render method which we use to update HTML elements. XmpProvider has getters such as api, store, trackEvent, and bind.
+`XmpProvider` is an entry point to the library. It includes the render method which we use to update HTML elements. XmpProvider has getters such as API, store, trackEvent, and bind.
 
 ## API
 A service that provides access to the API call methods. In order to use the API call, use the following methods: 
 
 ### addRecipient(adors) 
 
-- adors - array of requested ADORs. 
+- adors - an array of requested ADORs. 
 
 ### getAdorValues(accessToken, rid, isLogin, adors, resolved, async) 
 
@@ -63,8 +63,8 @@ A service that provides access to the API call methods. In order to use the API 
 * accessToken - accessToken from the config file.
 * options - contains additional data about the event and access data.  
     * sync - defaults to false. If true, the method call becomes synchronous and returns only when the HTTP request is complete. This is generally a bad idea unless you are tracking a page leave event, in which case if you don't use it the event recording may not happen. 
-    * type - can be either Page Visit, Clicked or Page Leave.
-    * recipientID - the recipient for which the event is tracked. At this point in time, tracking is only enabled for cases where the page is personalized, and so recipientID is actually mandatory. 
+    * type - can be either Page Visit, Clicked, or Page Leave.
+    * recipientID - the recipient for which the event is tracked. At this point, tracking is only enabled for cases where the page is personalized, and so recipientID is actually mandatory. 
     * PageName - can be any string (Link name, Button name). 
     * ActionName - can be any string (Link name, Button name).
     * date - current date string.
@@ -83,7 +83,7 @@ A service that provides access to the API call methods. In order to use the API 
 
 ## Bind  
 
-A service which takes `document.body`, goes to the HTML, reads all HTML elements in the body, checks which elements should be deleted, and binds necessary elements. Then renders again. 
+A service that takes `document.body`, goes to the HTML, reads all HTML elements in the body, checks which elements should be deleted, and binds necessary elements. Then renders again. 
 
 ## Store 
 
