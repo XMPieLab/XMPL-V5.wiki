@@ -113,9 +113,9 @@ Coming soon
 
 Radio buttons get a slightly different form:
 ````html
-	<input type="radio" value="Sports"  xmp-write-ador="xmp.r.MyAdor">Sports <br/>
-	<input type="radio" value="Pickup"  xmp-write-ador="xmp.r.MyAdor">Pickup <br/>
-	<input type="radio" value="Antique"  xmp-write-ador="xmp.r.MyAdor">Antique <br/>
+<input type="radio" value="Sports"  xmp-write-ador="xmp.r.MyAdor">Sports <br/>
+<input type="radio" value="Pickup"  xmp-write-ador="xmp.r.MyAdor">Pickup <br/>
+<input type="radio" value="Antique"  xmp-write-ador="xmp.r.MyAdor">Antique <br/>
 ````
 # Self Registration (GURL)
 The self registration requires an `xmp-anonymous-controller`:
