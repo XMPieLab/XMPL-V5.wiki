@@ -1,6 +1,6 @@
 When creating your webpage you may want to access the XMPL objects from your JavaScript code. You may want to access the XMPL services, which allow you to perform activities related to your XMPie campaign data, such as get the ADORs of a recipient, update their data, and track activities. If you have an XMPL controller on your page you may want to access it as well.
 
-If you are working with AngularJS, calling the services from your code is a simple matter of including the `xmpResource` service, which should be available once you include the basic XMPL JavaScript (xmp.min.js).   
+Calling the services from your code is a simple matter of including the `xmpResource` service, which should be available once you include the basic XMPL JavaScript (xmp.min.js).   
 
 **Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/JavaScript-Access).
 
