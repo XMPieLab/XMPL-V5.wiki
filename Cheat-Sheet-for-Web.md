@@ -68,7 +68,7 @@ In this case, make sure to add all possible ADOR values as class definitions in 
 
 Use of expression to determine the class name:
 ````html
-<p xmp-class="{'gold': xmp.r['FirstName'] === 'David', 'plain': xmp.r.LastName === 'NewLastName12221' }" class="base">Text</p> 
+<p xmp-class="{'gold': xmp.r['FirstName'] === 'David', 'plain': xmp.r.LastName === 'IncorrectLastName' }" class="base">Text</p> 
 ````
 In this case, make sure to add the class options to your site CSS.
 
@@ -101,10 +101,10 @@ Coming soon
 <form xmp-update xmp-success-url="index.html"> 
   <ul> 
     <li>First Name: 
-      <input type="text" xmp-write-ador="xmp.r['First Name']"> 
+      <input type="text" xmp-write-ador="xmp.r['FirstName']"> 
     </li> 
     <li>Last Name: 
-      <input type="text" xmp-write-ador="xmp.r['Last Name']"> 
+      <input type="text" xmp-write-ador="xmp.r['LastName']"> 
     </li> 
   </ul> 
   <input class="btn-primary" type="submit" value="save"> 
@@ -128,8 +128,8 @@ And the form is as follows:
 ````html
 <form xmp-register xmp-success-url="index.html"> 
   <ul>
-    <li>First Name : <input type="text" xmp-write-ador="xmp.r['First Name']"  size="30" /></li> 
-    <li>Last Name : <input type="text" xmp-write-ador="xmp.r['Last Name']"  size="30" /></li> 
+    <li>First Name : <input type="text" xmp-write-ador="xmp.r['FirstName']"  size="30" /></li> 
+    <li>Last Name : <input type="text" xmp-write-ador="xmp.r['LastName']"  size="30" /></li> 
   </ul> 
   <input class="btn-primary" type="submit" value="save"> 
 </form> 
