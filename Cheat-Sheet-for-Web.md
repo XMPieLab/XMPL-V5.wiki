@@ -98,7 +98,7 @@ Coming soon
 
 # Update
 ````html
-<form xmp-update xmp-success-url="index.html"> 
+<form xmp-update xmp-success-url="success.html"> 
   <ul> 
     <li>First Name: 
       <input type="text" xmp-write-ador="xmp.r['FirstName']"> 
@@ -126,7 +126,7 @@ The self registration requires an `xmp-anonymous-controller`:
 
 And the form is as follows:
 ````html
-<form xmp-register xmp-success-url="index.html"> 
+<form xmp-register xmp-success-url="success.html"> 
   <ul>
     <li>First Name : <input type="text" xmp-write-ador="xmp.r['FirstName']"  size="30" /></li> 
     <li>Last Name : <input type="text" xmp-write-ador="xmp.r['LastName']"  size="30" /></li> 
