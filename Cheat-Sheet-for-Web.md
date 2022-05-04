@@ -94,7 +94,28 @@ The PDF on Demand shows the data available at the time the link in the webpage w
 
 
 #### Table ADOR
-Coming soon
+`<ul>
+    <li xmp-repeat="item in xmp.r['Courses']">
+      <span xmp-repeat-value="item['Hours']"></span> hours
+    </li>
+</ul>`
+
+# Website Referral Source and Media Parameters
+Circle Web analytics can be enhanced by tracking the source which referred traffic to the website, so that you can assess which of your campaign touchpoints, or media performed best. For example, the source could be the touchpoint from which the web URL is clicked in order to arrive at the website (e.g., E1-Invitation), and the media is the type of touchpoint media (email, SMS, webpage, social media, print document's QR Code).
+
+Tracking the media and source of the website visit is achieve by using URL parameters: `xmpmedia` for the media type and `xmpsrc` for the name.
+
+If you have PersonalEffect 10.2 or later, you can use Special Web ADORs that are created automatically and will include referral tracking parameters in the web URL by default. Alternatively, you can manually add parameters to the URL.
+
+Examples:
+````html
+https://mycompanydomain.com/mycampaign/MyRecipientKey?xmpmedia=SocialMedia&xmpsrc=Facebook
+https://mycompanydomain.com/mycampaign/index.html?rid=MyRecipientKey&xmpmedia=Web&xmpsrc=CompanySite
+https://mycompanydomain.com/mycampaign?xmpsrc=E1
+````
+
+For more information about Web Analytics and the referral source and media parameters, refer to [Web Analytics](https://github.com/XMPieLab/XMPL-NG/wiki/Web-Analytics).
+
 
 # Update
 ````html
