@@ -1,3 +1,37 @@
-Coming soon
-
 **Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Corporate-Websites).
+
+# Anonymous Controller
+An anonymous controller is used for web pages that are generic -- that are not aware of the recipient visiting them.    Note that during the visit of an anonymous controller the recipient might be revealed (by registration of the recipient, or bypassing the recipient as a parameter from an external source).  Once the recipient is identified the page becomes a personalized page. This is commonly used in corporate websites.
+
+# Corporate Website
+The following methods and attributes add the corporate website functionality to the anonymous controller.
+
+1. `xmp-remember-recipient` – if set, after xmp-register the recipient is stored in a cookie, and following visits to the page will remember the recipient and show personalized info.
+
+    For example:
+    ````html
+    <div
+      xmp-cloak
+      xmp-remember-recipient
+      xmp-anonymous-controller >
+    ````
+
+2. `forgetRecipient()` 
+
+    Comming soon
+
+3. `setRecipient(_recipientId_)`
+
+    Comming soon
+
+4. `rememberRecipient()`
+
+    Comming soon
+
+
+# Conditional Rendering
+Sometimes you need to toggle the behavior based on whether the user is still anonymous or has identified. In the former case, there is no RecipientID, while in the latter there is. The example how you can do it you can find [here].
+
+
+# WordPress
+Your website is on WordPress?  You might consider the open source project that enables XMPL in wordpress. See: [XMPL-Wordpress](https://github.com/XMPieLab/XMPL-Wordpress/wiki)
