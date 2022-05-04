@@ -159,7 +159,13 @@ And the form is as follows:
 ````
 
 # Refer a Friend
-Coming soon
+````html
+<form xmp-refer>
+    <span>First Name:</span>
+    <input type="text" xmp-write-ador="xmp.referredRecipient.Fname">
+    <input class="btn-primary" type="submit" value="save" xmp-success-url="thanks.html">
+</form> 
+````
 
 # Form Validation
 It is common for a form to use validation. XMPL is based on Vanilla JavaScript. 
