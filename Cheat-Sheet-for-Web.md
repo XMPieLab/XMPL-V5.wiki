@@ -192,21 +192,10 @@ To trigger a touchpoint on page load, use ````xmp-success-trigger````
       xmp-success-trigger="E3">
 ````
 
-To trigger a touchpoint on clicking a button, use ````xmp-clicked-triggered-email````
-````html
-<button xmp-clicked-triggered-email="E2">I Like! </button>
-````
-
 You can also trigger more than one touchpoint by separating them with a comma:
 ````html
 xmp-success-trigger="E1,E2,X1"
 ````
-````html
-xmp-clicked-triggered-email="X3,X4"
-````
-
-**Note:** A prerequisite for external touchpoint is XMPL 3.1. In every webpage that uses an external touchpoint, make sure that the library references in the head tag refer to XMPL **3.1**. 
-
 
 # User Authentication - SecURL
 #### Sign-In
