@@ -11,7 +11,6 @@ The following methods and attributes add the corporate website functionality to 
     For example:
     ````html
     <div
-      xmp-cloak
       xmp-remember-recipient
       xmp-anonymous-controller >
     ````
@@ -30,7 +29,7 @@ The following methods and attributes add the corporate website functionality to 
 
 
 # Conditional Rendering
-Sometimes you need to toggle the behavior based on whether the user is still anonymous or has identified. In the former case, there is no RecipientID, while in the latter there is. The example how you can do it you can find [here].
+Sometimes you need to toggle the behavior based on whether the user is still anonymous or has identified. In the former case, there is no RecipientID, while in the latter there is. The example how you can do it you can find [here](https://github.com/XMPieLab/XMPL-NG/wiki/Adding-New-Recipients-through-Registration#transitioning-an-anonymous-page-to-a-personalized-page).
 
 
 # WordPress
