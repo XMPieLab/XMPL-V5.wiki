@@ -199,10 +199,33 @@ xmp-success-trigger="E1,E2,X1"
 
 # User Authentication - SecURL
 #### Sign-In
-Coming soon
+````html
+<body xmp-personalized-controller>
+    <form xmp-signin xmp-success-url="index.html" xmp-failure-js="onError()">
+        <ul>
+            <li>
+                Username : <input type="text" xmp-username>
+            </li>
+            <li>
+                Password : <input type="password" xmp-password>
+            </li>
+        </ul>
+        <input type="submit" value="Sign-In">
+    </form> 
+
+    <script>
+        function onError(){
+            //TODO
+        }
+    </script>
+</body>
+````
 
 #### Sign-Out
-Coming soon
+Sign-out allows the user to sign out from his/her authentication session.
+````html
+<input type="submit" value="Sign-Out" xmp-signout>
+````
 
 #### Password Field in Registration Form
 
@@ -240,7 +263,29 @@ For example:
 Coming soon
 
 #### Automatic Redirect to Login Page
-Coming soon
+You can set all personal pages to automatically redirect to the login page if the user is not authenticated.
+1. Create a file named ````xmpcustom.js```` in your site folder.
+2. In this file add a link (relative or absolute link) to login page in the following format:
+````javascript
+var xmpcustom = {
+  loginUrl: 'https://Domain/Site/login.html'
+}
+````
+3.	In all personal pages add, the following link to xmpcustom.js:
+````html
+<script src="xmpcustom.js" type="text/javascript"></script>
+````
+
+OR
+
+Add <script> tag to the head of HTML with `xmpcustom` value
+````html
+<script>
+    var xmpcustom = {
+      loginUrl: 'https://Domain/Site/login.html'
+    }
+</script>
+````
  
 #### Confirm Password
 In the registration form, you can add a confirmed user password input, in which case the user will need to enter the password twice in order to register.
