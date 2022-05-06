@@ -71,11 +71,11 @@ This works because when the XMPL scans the page for ADOR references of either of
 
 You can choose to stay on the same page by not providing the `xmp-success-url`. If you want to transition the page to a stage that is aware of the referred recipient data after the form has been submitted, use a similar method to the one used in registration, described [here](https://github.com/XMPieLab/XMPL-NG/wiki/Adding-New-Recipients-through-Registration#transitioning-an-anonymous-page-to-a-personalized-page).
 
-To stay on the page after the form was submitted and show/hide relevant sections upon successful submission check if `referredID` is available and set relevamt css styles. The referred recipient ID becomes available only after submit, and therefore can control the different areas visibility.
+To stay on the page after the form was submitted and show/hide relevant sections upon successful submission check if `referredID` is available and set relevant css styles. The referred recipient ID becomes available only after submission, and therefore can control the visibility of the different areas.
 
-# Anonymous Page
+# Using an Anonymous Page
 
-Cooming soon
+Although most of the time you would use a refer form on a personalized page (using an attribute `xmp-personalized-controller`), you can definitely use it also on an anonymous page (using `xmp-anonymous-controller`). The usage method is identical.
 
 # Next
 
