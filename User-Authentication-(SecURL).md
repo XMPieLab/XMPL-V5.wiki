@@ -38,7 +38,10 @@ One option to sign in the user is by providing an interactive form. You can defi
 
     <script>
         function onError(){
-            //TODO
+            const resposeData = window.XMPLLastHttpError;
+            const errorCode = resposeData.ErrorCode;
+            const displayMessage = resposeData.DisplayMessage;
+            alert(displayMessage);
         }
     </script>
 </body>
