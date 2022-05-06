@@ -215,7 +215,10 @@ xmp-success-trigger="E1,E2,X1"
 
     <script>
         function onError(){
-            //TODO
+          const resposeData = window.XMPLLastHttpError;
+          const errorCode = resposeData.ErrorCode;
+          const displayMessage = resposeData.DisplayMessage;
+          alert(displayMessage);
         }
     </script>
 </body>
