@@ -1,3 +1,5 @@
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Error-Handling).
+
 By default, all errors are displayed to the user on a full error page. To control the error display on the page, use `xmp-failure-js` on the form and `xmp-turn-off-default-error="true"` in the body tag.  
 
 ```html
@@ -11,9 +13,13 @@ By default, all errors are displayed to the user on a full error page. To contro
 
 <script> 
   function OnError() { 
-    alert("Error"); 
+    const resposeData = window.XMPLLastHttpError;
+    const errorCode = resposeData.ErrorCode;
+    const displayMessage = resposeData.DisplayMessage;
+    alert(displayMessage);
   } 
 </script>
 ```
 
-**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Error-Handling).
+Additional points:
+* ````XMPLLastHttpError```` – Includes the error code and the display message. For more details about XMPL error codes, refer to XMPL Rest API help. You can access the XMPL Rest API help from Circle > Library > Web area.
