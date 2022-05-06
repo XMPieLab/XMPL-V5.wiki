@@ -58,6 +58,12 @@ A service that provides access to the API call methods. In order to use the API 
 
 - touchPointID - touchpoint friendly id. 
 
+### unsubscribe(accessToken, rid, isUnsubscribe) 
+
+* accessToken - accessToken from the config file.
+* rid - string - ID of the recipient for whom the ADORs are fetched.
+* isUnsubscribe - boolean - set the subscription status to true or false.
+
 ### events(accessToken, options) 
 
 * accessToken - accessToken from the config file.
