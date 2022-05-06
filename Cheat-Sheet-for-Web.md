@@ -302,6 +302,17 @@ Example:
 ````
 
 # Reset Browser to Current Recipient
+Use one of the following options:
+
+Option 1
+
+
+Add ````xmp-clear-all-cookies-onload```` to the body tag. On page load, the current recipient will be reset.
+````html
+<body xmp-anonymous-controller xmp-clear-all-cookies-onload >
+````
+
+Option 2
 
 Add ````xmp-clear```` to the button. On button click, the current recipient will be reset.
 ````html
