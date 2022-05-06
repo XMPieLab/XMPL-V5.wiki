@@ -87,6 +87,18 @@ A service that provides access to the API call methods. In order to use the API 
     * ClientIP - will be added by the server (value: 'TBD').
     * UserSession - server session ID. Will be added by server (value: 'TBD').
 
+### getAsyncRequestId({accessToken, adors, rid}) 
+
+* accessToken - accessToken from the config file.
+* rid - string - ID of the recipient for whom the ADORs are fetched.
+* adors - array - an array of requested ADORs.
+
+Initially, the call to getAsyncRequestId will return the job ID to start tracking, unless the status is already no longer no progress.
+
+### checkStatus(accessToken, requestId)
+
+checkStatus should be used after a call to getAsyncRequestId where async ADOR was passed, starting an asynchronous job retrieving ADOR values.
+
 ## Bind  
 
 A service that takes `document.body`, goes to the HTML, reads all HTML elements in the body, checks which elements should be deleted, and binds necessary elements. Then renders again. 
