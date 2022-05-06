@@ -297,6 +297,13 @@ Example:
 <input type="password" xmp-confirm-password>
 ````
 
+# Reset Browser to Current Recipient
+
+Add ````xmp-clear```` to the button. On button click, the current recipient will be reset.
+````html
+<button xmp-clear>Clear</button>
+````
+
 # Error Handling
 To control the error display on your page use:
 1. ````XMPLLastHttpError```` – Includes the error code and the display message. For more details about XMPL error codes, refer to XMPL Rest API help. You can access the XMPL Rest API help from Circle > Library > Web area.
@@ -308,7 +315,10 @@ To control the error display on your page use:
 ...
 <script> 
   function OnError() { 
-    alert("Error"); 
+    const resposeData = window.XMPLLastHttpError;
+    const errorCode = resposeData.ErrorCode;
+    const displayMessage = resposeData.DisplayMessage;
+    alert(displayMessage);
   } 
 </script>
 ````
