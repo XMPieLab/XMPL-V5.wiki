@@ -30,6 +30,7 @@ Landing pages (the page you link to with the recipient ID):
 ````html
 <body xmp-personalized-controller
       xmp-cloak
+      xmp-clear-all-cookies-onload
       xmp-tracking-page-name="Landing">
 YOUR PERSONAL CONTENT HERE
 </body>
