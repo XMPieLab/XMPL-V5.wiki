@@ -311,9 +311,6 @@ Adors can be updated with JS expression
 ### xmp-load-ador
 Use `xmp-load-ador` as an attribute anywhere within the controller element to declare ADORs for loading. Its value should be a comma-separated list of ADOR references. 
 
-### xmp-load-ador-timeout
-Coming soon
-
 ### xmp-no-caching
 Coming soon
 
