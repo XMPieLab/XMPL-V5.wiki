@@ -7,7 +7,7 @@ You do this by creating a "refer" form on a webpage. The refer form functionalit
 XMPL isolates the recipient data from the referred recipient data, so you can use both in the same page. Using the fields of the referred recipient, for both the initial addition stage and the later thank-you-for-reference stage is *very* similar to using the regular recipient fields, including the ability to use all types of ADORs.
 
 The following section discusses the creation of "refer" forms and what can be done with them.    
-To see an example of a refer form, refer to the SDK [**"refer.html"**].
+To see an example of a refer form click [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/personalized-page.html).
 
 # Set Up a Refer Form
 
