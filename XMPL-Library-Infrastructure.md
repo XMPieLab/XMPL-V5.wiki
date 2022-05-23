@@ -41,14 +41,16 @@ A service that provides access to the API call methods. In order to use the API 
 
 - adors - an array of requested ADORs. 
 
-### getAdorValues(accessToken, rid, isLogin, adors, resolved, async) 
+### getAdorValues(params) 
 
+Params - is object that includes:
 * accessToken - string - config accessToken.
 * rid - string - ID of the recipient for whom the ADORs are fetched.
 * isLogin - boolean - set value to "true" to eliminate the need to make two calls (one login, and one for ADOR fetching).
 * adors - array - the array of requested ADORs.
 * resolved[optional] - array - the array of ADOR names. ADORs in this list should go through asset resolving. Note that it may be that "resolved" will appear but "adors" will not.
-* async[optional] - boolean - the async parameter, if passed, makes the request asynchronous. It is intended to be used in cases where fetching the ADORs is expected to take a long time. An async request will start a query job on the server, and return with a job ID. If not passed, the async parameter returns recipient data as an object { key: value }.  
+* async[optional] - boolean - the async parameter, if passed, makes the request asynchronous. It is intended to be used in cases where fetching the ADORs is expected to take a long time. An async request will start a query job on the server, and return with a job ID. If not passed, the async parameter returns recipient data as an object { key: value },
+* noCache - bool - check if there should be no caching done for GET requests.
 
 ### updateAdors(adors) 
 
