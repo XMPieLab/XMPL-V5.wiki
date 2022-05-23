@@ -36,7 +36,16 @@ You can see an example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Samp
         setAdorsToInput();
       }
 
-      window.xmpProvider.api.getAdorValues(accessToken, rid, true, adorList, [], false)
+      window.xmpProvider.api.getAdorValues({
+        accessToken:accessToken, 
+        rid: rid, 
+        isLogin: true, 
+        adors: adorList, 
+        resolved: [], 
+        async: false, 
+        isCached: false, 
+        noCache: false
+      })
         .then(getAdors);
 
       $(' #form ').submit(function (event) {
