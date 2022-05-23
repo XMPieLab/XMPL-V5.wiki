@@ -15,24 +15,24 @@ To add a refer form to your page use a plain HTML form and add to it the `xmp-re
 The following is an example of a simple refer form:    
 
 ````html
-      <form xmp-refer xmp-success-url="success.html">
-        <div class="form__section">
-          <div class="form__group-title">First Name:</div>
-          <div class="form__group">
-            <input class="input__element" type="text" size="30" xmp-write-ador="xmp.referredRecipient['FirstName']" />
-          </div>
-        </div>
+<form xmp-refer xmp-success-url="success.html">
+  <div class="form__section">
+    <div class="form__group-title">First Name:</div>
+    <div class="form__group">
+      <input class="input__element" type="text" size="30" xmp-write-ador="xmp.referredRecipient['FirstName']" />
+    </div>
+  </div>
 
-        <div class="form__section">
-          <div class="form__group-title">Last Name:</div>
-          <div class="form__group">
-            <input class="input__element" type="text" size="30" xmp-write-ador="xmp.referredRecipient['LastName']" />
-          </div>
-        </div>     		
-        <button class="btn btn__primary" type="submit">
-          <span class="btn__content" >Save</span>
-        </button>
-      </form>		
+  <div class="form__section">
+    <div class="form__group-title">Last Name:</div>
+    <div class="form__group">
+       <input class="input__element" type="text" size="30" xmp-write-ador="xmp.referredRecipient['LastName']" />
+     </div>
+   </div>     		
+   <button class="btn btn__primary" type="submit">
+      <span class="btn__content" >Save</span>
+   </button>
+</form>		
 ````
 
 The form tag contains the following attributes:    
