@@ -1,6 +1,6 @@
 **Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Refer-a-Friend).
 
-XMPL provides the ability to extend your recipient base by creating pages that allow an existing recipient to recommend the company, site, or product to a friend.
+XMPL's `xmp-refer` attribute provides the ability to extend your recipient base by creating pages that allow an existing recipient to recommend the company, site, or product to a friend.
      
 You do this by creating a "refer" form on a webpage. The refer form functionality is similar to the update and registration forms, however instead of the current recipient's fields the target referred recipient fields are edited, and once the form is submitted the referred recipient is added. Once the form is submitted and the referred recipient is added to the database, the page may redirect to another page, possibly thanking the recipient for recommending the site to the referred person, or stay in the same page, for transitioning to a thank you text and/or recommending the site to another person.      
 
