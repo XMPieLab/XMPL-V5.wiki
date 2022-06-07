@@ -36,7 +36,7 @@ The following is an example of a simple refer form:
 ````
 
 The form tag contains the following attributes:    
-1. `xmp-refer` - marks this form as a refer form. When submitted, the values in the form together with their respective ADOR references are collected and a new referred recipient is created.
+1. `xmp-refer` - marks this form as a refer form. When submitted, the values in the form, together with their respective ADOR references, are collected and a new referred recipient is created.
 2. `xmp-success-url` - similarly to other forms, the `xmp-success-url` attribute can be used to define a redirection URL once the form is submitted. This attribute is optional.
 
 All other attributes that are common for XMPL forms are available [here](https://github.com/XMPieLab/XMPL-NG/wiki/Updating-Recipient-Data#other-attributes). You can find explanations about them on the following page: [Update Recipient Data](https://github.com/XMPieLab/XMPL-NG/wiki/Updating-Recipient-Data#other-attributes).
