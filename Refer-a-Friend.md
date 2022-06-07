@@ -47,7 +47,7 @@ Other than this, ADOR usage is the same. The name of the ADOR should be provided
 
 # Post Submit Behavior
 
-Once the form is submitted, using a plain submit button, the XMPL infrastructure sends a recipient addition request to the XMPL server. It is very similar to how registration works, however, data is retrieved from the registration. An addition request about the referred recipient is saved in `xmp.referredRecipient`. In addition, the referred recipient ID is saved in `xmp.referredID` (as opposed to the recipient ID which is stored in `xmp.recipientID`).
+Once the form is submitted using a plain submit button, the XMPL infrastructure sends a recipient addition request to the XMPL server. This is very similar to how registration works. An addition request about the referred recipient is saved in `xmp.referredRecipient`. In addition, the referred recipient ID is saved in `xmp.referredID` (as opposed to the recipient ID which is stored in `xmp.recipientID`).
 
 At this point, you can either choose to stay on the same page, transition to a "thank you" phase, and/or allow to refer another recipient, or just navigate to another personalized or non-personalized page.
 
