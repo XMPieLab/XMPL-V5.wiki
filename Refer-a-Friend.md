@@ -41,7 +41,8 @@ The form tag contains the following attributes:
 
 All other attributes that are common for XMPL forms are available in the [Updating Recipient Data](https://github.com/XMPieLab/XMPL-NG/wiki/Updating-Recipient-Data#other-attributes) page. 
 
-Similar to other forms, the association between ADORs and form fields is carried out using `xmp-write-ador`, however, there is a critical difference. The reference to a referred recipient uses `xmp.referredRecipient[XXXXX]` instead of `xmp.r[XXXXX]`. This is because we want to affect the *referred recipient* data and not the *viewing recipient* data. This isolation allows us to use both entities on the same page, as we will see later when defining reference thank you pages.    
+Similar to other forms, the association between ADORs and form fields is carried out using `xmp-write-ador`. However, there is a critical difference. The reference to a referred recipient uses `xmp.referredRecipient[XXXXX]` instead of `xmp.r[XXXXX]`. This is because we want to affect the *referred recipient* data and not the *viewing recipient* data. This isolation allows us to use both entities on the same page, as we will see later when defining reference thank you pages. 
+
 Other than this, ADOR usage is the same. The name of the ADOR should be provided, and it should refer to a written ADOR in the plan.
 
 # Post Submit Behavior
