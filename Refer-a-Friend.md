@@ -2,7 +2,7 @@
 
 XMPL's `xmp-refer` attribute provides the ability to extend your recipient base by adding a recipient via a Refer-a-friend webpage form.
      
-You do this by creating a "refer" form on a webpage. The refer form functionality is similar to the update and registration forms. These forms updated the current recipient. The Refer-a-friend form allows the current recipient to add another recipient (a friend). Once the form is submitted and the referred recipient is added to the database, the page may redirect to a thank you page or remain on the same page and suggest that you recommend another friend.      
+You do this by creating a "refer" form on a webpage. The refer form functionality is similar to the update and registration forms. These forms update the current recipient. The Refer-a-friend form allows the current recipient to add another recipient (a friend). Once the form is submitted and the referred recipient is added to the database, the page may redirect to a thank you page or remain on the same page and suggest that you recommend another friend.      
 
 XMPL isolates the recipient data from the referred recipient data, so you can use both in the same page. Using the fields of the referred recipient, for both the initial addition stage and the later thank-you-for-reference stage is *very* similar to using the regular recipient fields, including the ability to use all types of ADORs.
 
