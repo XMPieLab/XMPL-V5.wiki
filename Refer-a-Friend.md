@@ -68,7 +68,7 @@ The following is an extract from this page. It is important to note that this pa
 ````
 
 Note how both entities are used on the same page - the `xmp.r` entity is used for its `First Name` ADOR, and the `xmp.referredRecipient` entity is used for its `First Name` and `Last Name` ADORs.
-This works because when the XMPL scans the page for ADOR references of either of the entities and based on the provided data of recipient and referred recipient IDs retrieves it from the server.
+When the XMPL scans the page for ADOR references of either entities, based on the provided data of recipient and referred recipient IDs retrieves it from the server.
 
 # Transitioning to "Thank You" on the Same Page
 
