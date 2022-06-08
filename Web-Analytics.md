@@ -1,3 +1,5 @@
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](hhttps://github.com/XMPieLab/XMPL-SDK/wiki/Web-Analytics).
+
 We have an exciting campaign, with flashing graphics and astounding interactivity, and of course, it is personalized.    
 
 We now need to analyze it. For example, we want to learn how many people reached the important pages and what did they do on them; does user behavior differ according to age group; do certain users want to receive a specific type of offering, while others a different one. 
@@ -17,8 +19,6 @@ The options for tracking are as follows:
 3. Track interaction with various page elements (coming soon).
 
 An example page that utilized most of the tracking options is [update.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
-
-**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](hhttps://github.com/XMPieLab/XMPL-SDK/wiki/Web-Analytics).
 
 # The Basics
 
