@@ -84,7 +84,7 @@ In order to mark an input as a password field in the Registration form, use the 
 ````
 
 Additional points:
-* When Authentication is enabled, a new user must create a password for himself.
+* When Authentication is enabled, a new user must create a password for himself/herself.
 * A new user must also enter a username only if the Username ADOR is selected in Circle. Use the username ADOR name selected in Circle.
 * XMPL protects the password ADOR and never passes/exposes it. You cannot use the Password ADOR name.
 * Password (and optionally Username) is also mandatory in the Refer-a-Friend form (xmp-refer). 
@@ -156,4 +156,4 @@ Another option is to display an alert:
 ````html
 <input type="password" xmp-confirm-password xmp-failure-js="alert('Passwords do not match!')" >
 ````
-When an error occurs, a css class ````xmp-confirm-error```` is added to the confirm password input, and the function set in ````xmp-failure-js```` is called.
+When an error occurs, a CSS class ````xmp-confirm-error```` is added to the confirm password input, and the function set in ````xmp-failure-js```` is called.
