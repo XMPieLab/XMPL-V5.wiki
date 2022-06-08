@@ -49,11 +49,11 @@ Other than this, ADOR usage is the same. The name of the ADOR should be provided
 
 Once the form is submitted using a plain submit button, the XMPL infrastructure sends a recipient addition request to the XMPL server. This is very similar to how registration works. An addition request about the referred recipient is saved in `xmp.referredRecipient`. In addition, the referred recipient ID is saved in `xmp.referredID`.
 
-At this point, you can either choose to stay on the same page, transition to a "thank you" page and/or allow to refer another recipient, or just navigate to another personalized or non-personalized page.
+At this point, you can either choose to stay on the same page, transition to a "thank you" page which allows to refer another recipient, or just navigate to another personalized or non-personalized page.
 
 # Redirecting to a Thank You Page
 
-When navigating to another page after submitting the form, the referred recipient ID is saved in a cookie and transferred to the next page. This means that if the next page contains any references to the referred recipient ADORs, they will be loaded with data once the page loads, in a similar manner to how the recipient data is loaded on a personalized page.
+When navigating to another page after submitting the form, the referred recipient ID is saved in a cookie and transferred to the next page. This means that if the next page contains any references to the referred recipient ADORs, they will be loaded with data once the page loads, similarly to how recipient data is loaded in a personalized page.
 
 This allows you to create a thank you page. You can see an example in [referThankYou.html].
 
