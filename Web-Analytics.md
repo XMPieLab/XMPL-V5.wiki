@@ -1,4 +1,4 @@
-**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](hhttps://github.com/XMPieLab/XMPL-SDK/wiki/Web-Analytics).
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Web-Analytics).
 
 We have an exciting campaign, with flashing graphics and astounding interactivity, and of course, it is personalized.    
 
