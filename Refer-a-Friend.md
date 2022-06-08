@@ -53,7 +53,7 @@ At this point, you can either choose to stay on the same page, transition to a "
 
 # Redirecting to a Thank You Page
 
-When navigating to another page after submitting the form, the referred recipient ID is saved in a cookie and transferred to the next page. This means that if the next page contains any references to the referred recipient ADORs, they will be loaded with data once the page loads, similarly to how recipient data is loaded in a personalized page.
+When navigating to another page after submitting the form, the referred recipient ID is saved in a cookie and transferred to the next page. This means that if the next page contains any references to the referred recipient's ADORs, they will be loaded with data once the page loads, similarly to how recipient data is loaded in a personalized page.
 
 This allows you to create a thank you page. You can see an example in [referThankYou.html].
 
@@ -68,18 +68,18 @@ The following is an extract from this page. It is important to note that this pa
 ````
 
 Note how both entities are used on the same page - the `xmp.r` entity is used for its `First Name` ADOR, and the `xmp.referredRecipient` entity is used for its `First Name` and `Last Name` ADORs.
-When the XMPL scans the page for ADOR references of either entities, based on the provided data of recipient and referred recipient IDs retrieves it from the server.
+When XMPL scans the page for ADOR references of either entities, based on the provided data of recipient and referred recipient IDs, it retrieves it from the server.
 
 # Transitioning to "Thank You" on the Same Page
 
-You can choose to stay on the same page by not providing the `xmp-success-url`. If you want to transition the page to a stage that is aware of the referred recipient data after the form has been submitted, use a similar method to the one used in registration, described [here](https://github.com/XMPieLab/XMPL-NG/wiki/Adding-New-Recipients-through-Registration#transitioning-an-anonymous-page-to-a-personalized-page).
+You can choose to stay on the same page by not providing the `xmp-success-url`. If you wish to transition the page to a stage that is aware of the referred recipient data after the form has been submitted, use a similar method to the one used in registration, described [here](https://github.com/XMPieLab/XMPL-NG/wiki/Adding-New-Recipients-through-Registration#transitioning-an-anonymous-page-to-a-personalized-page).
 
-To stay on the page after the form was submitted and show/hide relevant sections upon successful submission check if `referredID` is available and set relevant css styles. The referred recipient ID becomes available only after submission, and therefore can control the visibility of the different areas.
+To stay on the page after the form has been submitted and show/hide relevant sections upon successful submission, check if `referredID` is available and set relevant css styles. The referred recipient ID becomes available only after submission, and therefore can control the visibility of the different areas.
 
 # Using an Anonymous Page
 
-Although most of the time you would use a refer form on a personalized page (using an attribute `xmp-personalized-controller`), you can definitely use it also on an anonymous page (using `xmp-anonymous-controller`). The usage method is identical.
+Although usually you would use a refer form on a personalized page (using an `xmp-personalized-controller` attribute), you can definitely use it also on an anonymous page (using `xmp-anonymous-controller`). The usage method is identical.
 
 # Next
 
-Another method of adding more people to your campaign is by the means of social media. To learn how to add social media sharing to your webpage with XMPL, refer to [[Social Media Tags]].
+Another method of adding more recipients to your campaign is by means of social media. To learn how to add social media sharing to your webpage using XMPL, refer to [[Social Media Tags]].
