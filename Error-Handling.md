@@ -6,7 +6,7 @@ By default, all errors are displayed to the user on a full error page. To contro
  <body xmp-personalized-controller xmp-turn-off-default-error="true"> 
 ```
 
-`xmp-turn-off-default-error` - Prevents the default error page from being displayed when an error occurs. 
+`xmp-turn-off-default-error` prevents the default error page from being displayed when an error occurs. 
 
 ```javascript
 <form xmp-update xmp-success-js="onSuccess()" xmp-failure-js="onError()"></form> 
@@ -21,4 +21,4 @@ By default, all errors are displayed to the user on a full error page. To contro
 </script>
 ```
 
-Note: ````XMPLLastHttpError```` – Includes the error code and the display message. For more details about XMPL error codes, refer to XMPL Rest API help. You can access the XMPL Rest API help from Circle > Library > Web area.
+**Note:* ````XMPLLastHttpError```` includes the error code and the display message. For more details about XMPL error codes, refer to XMPL Rest API help. You can access the XMPL Rest API help from Circle > Library > Web area.
