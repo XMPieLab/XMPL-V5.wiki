@@ -1,4 +1,4 @@
-The following provides a full reference to all markup that you can add to your webpage when including XMPL.
+The following provides a full reference to all markup that you can add to your webpage when using XMPL.
 
 **Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Markup-Reference).
 
