@@ -8,7 +8,7 @@ We can perform such analysis using XMPie's Circle Analytics, and the ability of 
 
 ![Alt](https://github.com/xmpieLab/XMPL-SDK/blob/master/Images/CircleAnalytics.jpg "Circle Web Analytics")
 
-Performing analysis with XMPie's Marketing Console is very useful because you can use all the information from the user database. This means presenting it in reports as well as making queries based on it. This is a result of having the recipient data available, *in addition* to the website behavior data.
+Performing analysis with XMPie's Circle Analytics is very useful because you can use all the information from the user database. This means presenting it in reports as well as making queries based on it. This is a result of having the recipient data available, *in addition* to the website behavior data.
 
 In this entry, we will discuss how to gather website behavior data to generate interesting reports.
 
