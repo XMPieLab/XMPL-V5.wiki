@@ -55,9 +55,9 @@ At this point, you can either choose to stay on the same page, transition to a "
 
 When navigating to another page after submitting the form, the referred recipient ID is saved in a cookie and transferred to the next page. This means that if the next page contains any references to the referred recipient's ADORs, they will be loaded with data once the page loads, similarly to how recipient data is loaded in a personalized page.
 
-This allows you to create a thank you page. You can see an example in [referThankYou.html].
+This allows you to create a thank you page. You can see an example in [thanksRefer.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/thanksRefer.html).
 
-The following is an extract from this page. It is important to note that this page is redirected from the [refer.html] page and does not contain any form whatsoever:
+The following is an extract from this page. It is important to note that this page is redirected from the [rerferFriend.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/rerferFriend.html) page and does not contain any form whatsoever:
 
 ````html
 <div class="section-title">
