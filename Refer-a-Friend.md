@@ -60,11 +60,18 @@ This allows you to create a thank you page. You can see an example in [thanksRef
 The following is an extract from this page. It is important to note that this page is redirected from the [rerferFriend.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/rerferFriend.html) page and does not contain any form whatsoever:
 
 ````html
-<div class="section-title">
-  <p>Thanks <span xmp-text="xmp.r['First Name']"></span>. 
-  We will be with <span xmp-text="xmp.referredRecipient['First Name']"></span> <span xmp-text="xmp.referredRecipient['Last Name']"></span> soon.</p>
-  <a href="index.html">back home</a>
-</div>
+<body xmp-personalized-controller>
+  <div class="section-title">
+    <p>
+      <span id="firstName">
+        <span xmp-text="Thanks {{xmp.r['FirstName']}}. "></span>
+      </span>
+      <span id="referredRecipient">
+        <span xmp-text="We will be with {{xmp.referredRecipient['FirstName']}} {{xmp.referredRecipient['LastName']}} soon."></span>
+      </span>
+    </p>
+  </div>
+</body>
 ````
 
 Note how both entities are used on the same page - the `xmp.r` entity is used for its `First Name` ADOR, and the `xmp.referredRecipient` entity is used for its `First Name` and `Last Name` ADORs.
