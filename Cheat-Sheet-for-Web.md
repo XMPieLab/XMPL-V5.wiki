@@ -13,7 +13,7 @@ Add the following references to your HTML file, the XMPL library JavaScript and 
 <head>
     <!-- XMPie XMPL library -->
     <script src="./xmpcfg.js"></script>
-    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.0/xmpl.min.js"></script>
+    <script src="https://xmpl-lib.s3.eu-west-1.amazonaws.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
 </head>
 ````
 
@@ -21,7 +21,7 @@ Add the following references to your HTML file, the XMPL library JavaScript and 
 Scripts should be placed in the header. The first link includes the `xmpcfg.js` file that was downloaded from Circle. This file includes the connection data for the project. XMPL uses it to connect to the XMPL server and fetch the particular project data. The last link includes the XMPL library. Note that the config value should be initialized before the XMPL library.  
 ```html
 <script src="./xmpcfg.js"></script>
-<script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.0/xmpl.min.js"></script>
+<script src="https://xmpl-lib.s3.eu-west-1.amazonaws.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
 ```
 
 # Body or div
