@@ -76,7 +76,7 @@ Create an 'index.html' file and paste into it the following code:
     <title>Sample Recipient Page</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <script src="./xmpcfg.js"></script>
-    <script src="./xmpl.min.js"></script>
+    <script src="https://xmpl-lib.s3.eu-west-1.amazonaws.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
   </head>
 
   <body>
