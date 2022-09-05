@@ -117,6 +117,8 @@ The PDF on Demand shows the data available at the time the link in the webpage w
 ````
 Сlicks of links and buttons can be tracked in Circle Analytics by adding the `xmp-tracking-action` parameter to the tag. If your page has many links and buttons to track, you can add ":CTA" to the end of the action name on the button or link which is the page's main Call To Action. In Circle Analytics you can then choose to report on clicks of all page links, or on only the main Call To Action.
 
+**Note!** This attribute works if page has `xmp-tracking-page-name`
+
 # Website Referral Source and Media Parameters
 Circle Web analytics can be enhanced by tracking the source which referred traffic to the website, so that you can assess which of your campaign touchpoints, or media performed best. For example, the source could be the touchpoint from which the web URL is clicked in order to arrive at the website (e.g., E1-Invitation), and the media is the type of touchpoint media (email, SMS, webpage, social media, print document's QR Code).
 
