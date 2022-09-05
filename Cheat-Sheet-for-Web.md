@@ -55,7 +55,7 @@ For example, the following sets the image with an asset which is the value of th
 
 The `xmp-src` attribute can be used in an img element to declare a variable image URL. The attribute value may contain ADOR references to provide the image variability. For example:
 ```html
-<img xmp-src="images/{{xmp.r['image_offer'}}" /> 
+<img xmp-src="images/{{xmp.r['image_offer']}}" /> 
 ```
 The HTML declaration defines an image object whose source is an image in the site images folder, the name of which is determined by the image_offer ADOR. For instance, if for the viewing recipient the value is goat.jpg, then the displayed image would be from images/goat.jpg.
 
