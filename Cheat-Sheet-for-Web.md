@@ -41,9 +41,14 @@ To use a custom failure page, add `xmp-failure-url="error.html"` to the list of 
 #### Text 
 To add text content use the `xmp-text` attribute, where the value of the attribute is an ADOR. ADOR formats can be: 
 * xmp.r.ador 
-* xmp.r['ador'] 
+`<span xmp-text="xmp.r.FirstName"></span>`
+* xmp.r['ador']
+`<span xmp-text="xmp.r['FirstName']"></span>` 
 * xmp['r']['ador'] 
+`<span xmp-text="xmp['r']['FirstName']"></span>`
 * xmp['r'].ador 
+`<span xmp-text="xmp['r'].FirstName"></span>
+`
 
 #### Graphic (Image)
 Use `xmp-image-asset` with an image element to set it with an image that is an asset from the Circle project. The value of the `xmp-image-asset` attribute is an ADOR reference, whose value for a recipient will be an asset name. Use this directive outside the form element.  
