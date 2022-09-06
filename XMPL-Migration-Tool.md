@@ -17,7 +17,7 @@ As a prerequisite, install NodeJS. If you don't have NodeJS, go to [https://node
 
 ## Usage
 To convert XMPL pages to the new version:
-1. Locate the folder where the migration.js file is located.
+1. Locate the folder where the migrate.js file is located.
 2. Install dependencies from the **package.json** file.
 3. Choose a file or folder that you want to convert, and copy its path.
 4. On the command line, type `node migration.js [[Path to file/folder that you want to update to the new version]]`.
@@ -48,7 +48,7 @@ The file stores information about attributes that are not yet supported, which a
 * The migration tool does not delete unneeded code.
 
 ### Single file
-In the command line insert `node migration.js [[Path\to\the\file]]`.
+In the command line insert `node migrate.js [[Path\to\the\file]]`.
 
 ### Folder
-In the command line insert `node migration.js [[Path\to\the\folder]]`.
+In the command line insert `node migrate.js [[Path\to\the\folder]]`.
