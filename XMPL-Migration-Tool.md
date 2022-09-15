@@ -21,6 +21,7 @@ As a prerequisite, install NodeJS. If you don't have NodeJS, go to [https://node
 To convert XMPL pages to the new version:
 1. Locate the folder where the migrate.js file is located.
 2. Install dependencies from the **package.json** file.
+   To do it use command `npm install`
 3. Choose a file or folder that you want to convert, and copy its path.
 4. On the command line, type `node migrate.js [[Path to file/folder that you want to update to the new version]]`.
 5. When the migration is complete, an `xmplNG` folder will be created in the sibling directory. In this folder, you can find copies of files with the new syntax.
