@@ -17,7 +17,7 @@ The header of the page looks like this:
     <title>Sample Recipient Page</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <script src="./xmpcfg.js"></script>
-    <script src="./xmpl.min.js"></script>
+    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
   </head>
 ````
 The link tag in the header contains a reference to the XPML library and XMPL config file. It is necessary to define the files in the head tag.
