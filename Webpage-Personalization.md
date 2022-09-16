@@ -21,7 +21,7 @@ A webpage that has been set up looks like this:
     <title>Sample Recipient Page</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <script src="./xmpcfg.js"></script>
-    <script src="./xmpl.min.js"></script>
+    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
   </head>
 
   <body>
