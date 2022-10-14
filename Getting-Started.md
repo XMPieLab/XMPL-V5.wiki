@@ -24,12 +24,12 @@ Use the following steps to create a new project with the sample campaign data.
 3. Go to the "Build" tab and click the "Connect" button to connect to campaign data.
 4. A dialog box opens. Click the "2G Production" option.
 5. The next dialog box asks for a uProduce connection. Select a uProduce system and account to host the project data on, and click Next.
-6. In the next step choose "Upload the Plan File", and then upload the plan file to start a project with a plan. In the "Sample Campaign" folder browse to the "Sample_Campaign_Logic.plan" file, and click OK.
+6. In the next step choose "Upload the Plan File", and then upload the plan file to start a project with a plan. In the "Sample Campaign" folder browse to the "**Sample_Campaign_Logic.plan**" file, and click OK.
 
 We now have a campaign set up on uProduce, with a basic plan. Now let's add to it a recipient list to be used as a data source.
 
 1. If you just loaded the plan, the current window should be the "Library". If it's not, open it (Build > Library).
-2. To add a recipient data source, select "Data Source" from the Window menu, and then "New Data Source". Browse and select the "Sample_Recipients.xlsx" file from the "Sample Campaign" folder. The data source is now loaded. 
+2. To add a recipient data source, select "Data Source" from the Window menu, and then "New Data Source". Browse and select the "**Sample_Recipients.xlsx**" file from the "Sample Campaign" folder. The data source is now loaded. 
 3. We'll now adapt it for website usage. This will provide all recipients rows with a recipient ID, and convert the text ADORs to values that may be updated in forms. To do so, click "Adapt for Web".
 3. In the dialog box choose "Next". The next step will ask you to specify the format of the recipient ID. We'll use `[[FirstName]].[[LastName]]` (copy this into the text box). Click "Finish" to finalize the data source adaptation. 
 4. In the Library window click "Save".
@@ -39,7 +39,7 @@ Finally, we will add some images and preset texts that we can later use on the w
 1. In the "Library" window select the "Assets" tab. The dialog box shows the asset sources list, which is now Empty. Click "New" to create a new asset source.
 2. Select an asset source of type "Local" and provide it with a name, such as "Assets". Click "Save".
 3. The list will now have a single "Assets" asset source. Select it by clicking its name.
-4. Click the "Upload" button to upload some assets to the asset source. Browse to the "uProduce_Assets.zip" file in the "Sample Campaign" folder, and click the "Save" button to upload the assets to the campaign. When you are done, you will see a list of image and text files populating the asset source files list.
+4. Click the "Upload" button to upload some assets to the asset source. Browse to the "**uProduce_Assets.zip**" file in the "Sample Campaign" folder, and click the "Save" button to upload the assets to the campaign. When you are done, you will see a list of image and text files populating the asset source files list.
 
 You have finished creating a project and a campaign.
 
