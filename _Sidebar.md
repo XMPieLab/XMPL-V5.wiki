@@ -12,7 +12,7 @@
 
 **[[Cheat Sheet for Web (NG)]]**
 
-**[[Cheat Sheet for Email]]**
+**[[Cheat Sheet for Email (NG)]]**
 
 ## User Manual
 **[[Getting Started]]**   
