@@ -6,11 +6,13 @@
 
 ## General
 
+**[Release Updates (9-Jan-2022)](https://github.com/XMPieLab/XMPL-NG/wiki/Release-Updates)**
+
 **[[Home]]**
 
-**[[Cheat Sheet for Web]]**
+**[[Cheat Sheet for Web (NG)]]**
 
-**[[Cheat Sheet for Email]]**
+**[[Cheat Sheet for Email (NG)]]**
 
 ## User Manual
 **[[Getting Started]]**   
