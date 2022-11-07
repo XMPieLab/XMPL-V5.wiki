@@ -6,7 +6,7 @@
 
 ## General
 
-**[Release Updates (9-Jan-2022)](https://github.com/XMPieLab/XMPL-NG/wiki/Release-Updates)**
+**[Release Updates (13-Nov-2022)](https://github.com/XMPieLab/XMPL-NG/wiki/Release-Updates)**
 
 **[[Home]]**
 
