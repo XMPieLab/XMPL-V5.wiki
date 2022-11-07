@@ -10,9 +10,9 @@
 
 **[[Home]]**
 
-**[[Cheat Sheet for Web (NG)]]**
+**[[Cheat Sheet for Web - NG]]**
 
-**[[Cheat Sheet for Email (NG)]]**
+**[[Cheat Sheet for Email - NG]]**
 
 ## User Manual
 **[[Getting Started]]**   
