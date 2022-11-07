@@ -10,7 +10,7 @@
 
 **[[Home]]**
 
-**[[Cheat Sheet for Web]]**
+**[[Cheat Sheet for Web (NG)]]**
 
 **[[Cheat Sheet for Email]]**
 
