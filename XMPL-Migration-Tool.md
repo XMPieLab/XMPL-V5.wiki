@@ -3,7 +3,7 @@ To convert XMPL pages to the new NG version, use the [migration tool](https://gi
 ## Prerequisite
 As a prerequisite, install NodeJS. If you don't have NodeJS, go to [https://nodejs.org/](https://nodejs.org/) to download and install it.
 
-**Note! The name of files and folders mustn't contain space.** 
+**Note! The files and folders path mustn't contain space.** 
 
 ## Changes
 1. The migration tool makes changes to text ADORs. Add a new directive as `xmp-text`.
@@ -16,15 +16,16 @@ As a prerequisite, install NodeJS. If you don't have NodeJS, go to [https://node
 
 2. Change the XMPL library to the new version.
 3. Add comments as to which attribute is not yet supported.
+4. Move the link to xmpcfg.js up to the library link. 
 
 ## Usage
 To convert XMPL pages to the new version:
 1. Locate the folder where the migrate.js file is located.
 2. Install dependencies from the **package.json** file.
    To do it use command `npm install`
-3. Choose a file or folder that you want to convert, and copy its path.
-4. On the command line, where migrate.js file is located, type `node migrate.js [[Path to file/folder that you want to update to the new version]]`.
-5. When the migration is complete, an `xmplNG` folder will be created in the sibling directory. In this folder, you can find copies of files with the new syntax.
+3. Choose a file or folder that you want to convert, and copy its path. **Note! The files and folders path mustn't contain space.**
+4. On the command line, where migrate.js file is located, type `node migrate.js --input [[Path to file/folder that you want to update to the new version]] --output [[Path to the folder where will be located the new version]]`.
+5. When the migration is complete, in a folder, which was added in --output flag, you can find copies of files with the new syntax. 
 6. In this folder a **log.txt** file is created containing information about the files that were converted. Example of a log file:
 ````html
 D:\{{path to the file}}\page.html
