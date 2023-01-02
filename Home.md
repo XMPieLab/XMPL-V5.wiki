@@ -1,8 +1,6 @@
-### [XMPL-NG (Beta)](https://github.com/XMPieLab/XMPL-NG/wiki) is now available. 
-Contact product@xmcircle.com to join the beta.
-##
-
 **Welcome to the XMPL-NG (Beta)!**
+
+Contact product@xmcircle.com to join the beta.
 
 XMPL technology is part of the XMPie OpenXM technology stack that includes XMPL HTML, XMPL JavaScript and XMPL Rest API.
 
