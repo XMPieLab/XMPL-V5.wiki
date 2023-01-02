@@ -201,17 +201,20 @@ Not supported
 # Social Media Share
 
 ### xmp-facebook-share
-Coming soon
+
+Contact [product@xmpie.com](mailto:product@xmpie.com) if you need this attribute.
 
 ### xmp-twitter-share
-Coming soon
+
+Contact [product@xmpie.com](mailto:product@xmpie.com) if you need this attribute.
 
 # Email
 
 Email sending may be triggered by placing the `xmp-clicked-triggered-email` attribute on areas where a click triggers the sending of an email, as well as defining `xmp-success-trigger` on the form/page controller. The attributes below control email sending.
 
 ### xmp-email
-Coming soon
+
+Contact [product@xmpie.com](mailto:product@xmpie.com) if you need this attribute.
 
 ### xmp-clicked-triggered-email
 
