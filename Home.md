@@ -1,5 +1,6 @@
 ### Attention: [XMPL-NG (Beta)](https://github.com/XMPieLab/XMPL-NG/wiki) is now available. 
 Contact product@xmcircle.com to join the beta.
+##
 
 **Welcome to the XMPL-NG (Beta)!**
 
