@@ -202,11 +202,11 @@ Not supported
 
 ### xmp-facebook-share
 
-Contact [product@xmpie.com](mailto:product@xmpie.com) if you need this attribute.
+Contact [product@xmcircle.com](mailto:product@xmcircle) if you need this attribute.
 
 ### xmp-twitter-share
 
-Contact [product@xmpie.com](mailto:product@xmpie.com) if you need this attribute.
+Contact [product@xmcircle](mailto:product@xmcircle) if you need this attribute.
 
 # Email
 
@@ -214,7 +214,7 @@ Email sending may be triggered by placing the `xmp-clicked-triggered-email` attr
 
 ### xmp-email
 
-Contact [product@xmpie.com](mailto:product@xmpie.com) if you need this attribute.
+Contact [product@xmcircle](mailto:product@xmcircle) if you need this attribute.
 
 ### xmp-clicked-triggered-email
 
