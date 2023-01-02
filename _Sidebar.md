@@ -4,7 +4,7 @@
 
 
 
-## General XMPL-NG **BETA**
+## XMPL-NG **BETA**
 
 **[Release Updates (13-Nov-2022)](https://github.com/XMPieLab/XMPL-NG/wiki/Release-Updates)**
 
