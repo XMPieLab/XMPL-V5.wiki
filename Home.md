@@ -1,10 +1,10 @@
-**Welcome to the XMPL-NG (Beta)!**
+**Welcome to the XMPL-NG (beta)!**
 
 Do you  want to take part in the beta? If so, contact product@xmcircle.com.
 
 XMPL technology is part of the XMPie OpenXM technology stack that includes XMPL HTML, XMPL JavaScript and XMPL Rest API.
 
-XMPL-NG works with all supported XMPL server versions. However, XMPL v 3.3 is the latest and recommended version. Contact <a href="mailto:support@xmpie.com">XMPie support</a> to upgrade if you are on an earlier version.
+XMPL-NG works with all supported XMPL server versions. However, XMPL v. 3.3 is the latest and recommended version. Contact <a href="mailto:support@xmpie.com">XMPie Support</a> to upgrade if you are on an earlier version.
 
 If you are already familiar with XMPL, you may want to see our [[XMPL Migration Tool]] or quickly consult our [Cheat Sheet](https://github.com/XMPieLab/XMPL-NG/wiki/Cheat-Sheet-for-Web-%28NG%29). Otherwise, read on.
 
