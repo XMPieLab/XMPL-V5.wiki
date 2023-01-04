@@ -6,7 +6,10 @@ As a prerequisite, install NodeJS. If you don't have NodeJS, go to [https://node
 **Note! The files and folders path mustn't contain space.** 
 
 ## How the HTML page will change following migration
-1. The migration tool makes changes to text ADORs by adding a new `xmp-text` directive.
+
+The migration tool makes the following changes to the HTML page:
+
+1. Changes to text ADORs by adding a new `xmp-text` directive.
 
     Before migration:
     `<p>{{xmp.r['FirstName']}}</p>`
@@ -14,9 +17,9 @@ As a prerequisite, install NodeJS. If you don't have NodeJS, go to [https://node
     After migration:
     `<p><span xmp-text="{{xmp.r['FirstName']}}"></span></p>`
 
-2. Change the XMPL library to the new version.
-3. Add comments as to which attribute is not yet supported.
-4. Move the link to xmpcfg.js up to the library link. 
+2. Changes the XMPL library to the new version.
+3. Adds comments as to which attribute is not yet supported.
+4. Moves the link to xmpcfg.js up to the library link. 
 
 ## Usage
 To convert XMPL pages to the new version:
