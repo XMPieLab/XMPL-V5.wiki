@@ -3,7 +3,7 @@ To convert XMPL pages to the new NG version, use the [migration tool](https://gi
 ## Prerequisite
 As a prerequisite, install NodeJS. If you don't have NodeJS, go to [https://nodejs.org/](https://nodejs.org/) to download and install it.
 
-**Note! The files and folders path mustn't contain space.** 
+**Note! The files and folders path mustn't contain spaces.** 
 
 ## Changes to the HTML page following migration
 
