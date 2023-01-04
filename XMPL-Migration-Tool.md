@@ -25,9 +25,9 @@ The migration tool makes the following changes to the HTML page:
 To convert XMPL pages to the new version:
 1. Locate the folder where the migrate.js file is located.
 2. Install dependencies from the **package.json** file.
-   To do it use command `npm install`
-3. Choose a file or folder that you want to convert, and copy its path. **Note! The files and folders path mustn't contain space.**
-4. On the command line, where migrate.js file is located, type `node migrate.js --input [[Path to file/folder that you want to update to the new version]] --output [[Path to the folder where will be located the new version]]`.
+   To do so use the `npm install` command.
+3. Choose the file or folder that you want to convert, and copy its path. **Note! The files and folders path mustn't contain spaces.**
+4. On the command line, where the migrate.js file is located, type `node migrate.js --input [[Path to file/folder that you want to update to the new version]] --output [[Path to the folder where will be located the new version]]`.
 5. When the migration is complete, in a folder, which was added in --output flag, you can find copies of files with the new syntax. 
 6. In this folder a **log.txt** file is created containing information about the files that were converted. Example of a log file:
 ````html
