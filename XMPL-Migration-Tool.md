@@ -6,7 +6,7 @@ As a prerequisite, install NodeJS. If you don't have NodeJS, go to [https://node
 **Note! The files and folders path mustn't contain space.** 
 
 ## How the HTML page will change following migration
-1. The migration tool makes changes to text ADORs. Add a new directive as `xmp-text`.
+1. The migration tool makes changes to text ADORs by adding a new `xmp-text` directive.
 
     Before migration:
     `<p>{{xmp.r['FirstName']}}</p>`
