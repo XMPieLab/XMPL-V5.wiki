@@ -18,7 +18,6 @@ Additional features that the library supports include:
 * Add new recipients to your database via registration and referral forms (referral forms - coming soon)
 * Update data based on recipient behavior (coming soon)
 * Use XMPie's tracking infrastructure through tracking tags
-* Post on Facebook or share via Twitter (coming soon)
 
 
 The library communicates with the XMPie campaign via an XMPL server. The server defines a collection of REST services for the library that you can use independently if you wish to perform custom or client-side activity without involving the XMPie client library. This SDK also includes information about these REST services.
