@@ -9,7 +9,7 @@ Note! The files and folders path mustn't contain spaces.
 
 The migration tool makes the following changes to the HTML page:
 
-1. Changes to text ADORs by adding a new `xmp-text` directive.
+1. Changes the text ADORs by adding a new `xmp-text` directive.
 
     Before migration:
     `<p>{{xmp.r['FirstName']}}</p>`
