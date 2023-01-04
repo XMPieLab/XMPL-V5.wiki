@@ -5,7 +5,7 @@ As a prerequisite, install NodeJS. If you don't have NodeJS, go to [https://node
 
 **Note! The files and folders path mustn't contain space.** 
 
-## How the HTML page which change following migration
+## How the HTML page will change following migration
 1. The migration tool makes changes to text ADORs. Add a new directive as `xmp-text`.
 
     Before migration:
