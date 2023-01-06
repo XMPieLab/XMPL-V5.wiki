@@ -1,6 +1,6 @@
 This page is intended for developers who are familiar with the XMPL language. This page acts as a quick reminder for the website creation workflow, and as a source for code snippets that can be easily copied and pasted.
 
-**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki).
+**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Cheat-Sheet-for-Web).
 
 # Download the Config File
 1. In Circle, open the project that you wish to connect to.
@@ -16,17 +16,14 @@ Add the following references to your HTML file, the XMPL library JavaScript and 
     <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
 </head>
 ````
+The first link includes the `xmpcfg.js` file that was downloaded from Circle. This file includes the connection data for the project. XMPL uses it to connect to the XMPL server and fetch the particular project data. 
 
-# Add scripts
-Scripts should be placed in the header. The first link includes the `xmpcfg.js` file that was downloaded from Circle. This file includes the connection data for the project. XMPL uses it to connect to the XMPL server and fetch the particular project data. The last link includes the XMPL library. Note that the config value should be initialized before the XMPL library.  
-```html
-<script src="./xmpcfg.js"></script>
-<script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
-```
+The second link includes the XMPL library. Note that the xmpcfg.js file should be initialized before the XMPL library.  
 
 # Body or div
 Add the following attributes to the body or div tag of the section that needs to be personalized.
-Landing pages (the page you link to with the recipient ID):
+
+Personalized landing pages (the page you link to with the recipient ID):
 ````html
 <body xmp-personalized-controller
       xmp-cloak
@@ -35,11 +32,21 @@ Landing pages (the page you link to with the recipient ID):
 YOUR PERSONAL CONTENT HERE
 </body>
 ````
+Personalized internal pages (pages that follow the landing page):
+````html
+<body xmp-personalized-controller
+      xmp-cloak
+      xmp-tracking-page-name="Page2">
+YOUR PERSONAL CONTENT HERE
+</body>
+````
 To use a custom failure page, add `xmp-failure-url="error.html"` to the list of attributes, where error.html is your failure page.
 
 # ADORs
 #### Text 
-To add text content use the `xmp-text` attribute, where the value of the attribute is an ADOR. ADOR formats can be: 
+To add personalized text, use the `xmp-text` attribute on an HTML element that can contain text, for example, a span, div, td, or li tag. The value of the attribute is the name of a Text ADOR from your Circle project.
+
+ADOR name formats can be one of: 
 * xmp.r.ador 
 `<span xmp-text="xmp.r.FirstName"></span>`
 * xmp.r['ador']
@@ -50,56 +57,84 @@ To add text content use the `xmp-text` attribute, where the value of the attribu
 `<span xmp-text="xmp['r'].FirstName"></span>
 `
 
-#### Graphic (Image)
-Use `xmp-image-asset` with an image element to set it with an image that is an asset from the Circle project. The value of the `xmp-image-asset` attribute is an ADOR reference, whose value for a recipient will be an asset name. Use this directive outside the form element.  
+**Note:** If the ADOR name contains a space, you must use one of:
+* xmp.r['ador']
+`<span xmp-text="xmp.r['First Name']"></span>` 
+* xmp['r']['ador'] 
+`<span xmp-text="xmp['r']['First Name']"></span>`
 
-For example, the following sets the image with an asset which is the value of the xmp.r.MyAdor ADOR: 
+#### Graphic (Image)
+Use `xmp-image-asset` with an image element to set it's source with an image that is an asset in the Circle project. The value of the `xmp-image-asset` attribute is the name of a graphic ADOR, which has a value that sets the name of an asset to use for each recipient. Use this directive outside the form element.  
+
+For example, the following sets the image element with an asset which is the value of the xmp.r.MyAdor graphic ADOR: 
 ```html
 <img xmp-image-asset="xmp.r.MyAdor"/> 
 ```
 
-The `xmp-src` attribute can be used in an img element to declare a variable image URL. The attribute value may contain ADOR references to provide the image variability. For example:
+If you prefer to have the images in the website folder, in an image element you can use the path to the images together with the `xmp-src` attribute and the name of a graphic ADOR. For example:
 ```html
 <img xmp-src="images/{{xmp.r['image_offer']}}" /> 
 ```
-The HTML declaration defines an image object whose source is an image in the site images folder, the name of which is determined by the image_offer ADOR. For instance, if for the viewing recipient the value is goat.jpg, then the displayed image would be from images/goat.jpg.
+The above HTML declaration defines an image object whose source is an image in the site images folder, the name of which is determined by the image_offer graphic ADOR. For instance, if for the viewing recipient the value is goat.jpg, then the displayed image would be from images/goat.jpg.
 
 
 #### Style 
-When the ADOR value is the class name:
+When the style ADOR value is the class name:
 ````html
 <p xmp-class="xmp.r.FirstName" class="base">Text</p> 
 ````
 In this case, make sure to add all possible ADOR values as class definitions in your site's CSS.
 
-Use of expression to determine the class name:
+Alternatively, you can use an expression to determine the CSS class name to use:
 ````html
 <p xmp-class="{'gold': xmp.r['FirstName'] === 'David', 'plain': xmp.r.LastName === 'IncorrectLastName' }" class="base">Text</p> 
 ````
-In this case, make sure to add the class options to your site CSS.
+Again, make sure to add the class definitions to your site CSS.
 
 #### Visibility 
-Show a tag only if the expression is true:
+Show an element only if the visibility ADOR expression is true:
 ````html
 <div xmp-show="xmp.r['IsFemale']">Text</div>
 ````
 
 #### Link
-Create a link to an address supplied by an ADOR.
+Create a link to an address supplied by a link or text ADOR.
 ````html
 <a xmp-href="{{xmp.r['Blog']}}">users blog</a>
+<a xmp-href="{{xmp.r['Suppliers']}}" xmp-tracking-action="Clicked Suppliers:CTA">List of Suppliers</a>
 ````
 
+**Note 1:** Clicks of links and buttons can be tracked in Circle Analytics by adding the `xmp-tracking-action` parameter to the tag. 
+
+**Note 2:** If your page has many links and buttons to track, you can add ":CTA" to the end of the action name on the button or link which is the page's main Call To Action. In Circle Analytics you can then choose to report on clicks of all page links, or on only the main Call To Action.
+
 #### PDF on Demand
-Create a link to a PDF on Demand touchpoint.
-The PDF on Demand shows the data available at the time the link in the webpage was clicked.
+Creates a link to a PDF on Demand touchpoint in the Circle project.
 ````html
 <a xmp-href="{{xmp.r['XMPie.PDF.P1']}}">View the PDF</a>
 <a xmp-href="{{xmp.r['XMPie.PDF.P2']}}">Get your coupons</a>
 ````
+**Note:** The ID of the PDF on Demand touchpoint from the Circle project diagram is required as the last parameter - P1 or P2 in the above examples. Also, the personalized content of the PDF on Demand document will show the recipient data that is available at the time the link is clicked.
 
+#### Table 
+Displays an HTML table or a list with the values from a table ADOR.
 
-#### Table ADOR
+The `xmp-repeat` attribute is added to the HTML element that should be repeated for each row in the table ADOR. The value of the attribute should set the name of an object that will contain properties for each of the table column values, the keyword "in", and the name of the table ADOR.
+
+Inside the element which is repeated, the table column values can be displayed by using the `xmp-repeat-value` attribute on a span element. The value of the attribute should be the object name defined by the xmp-repeat and name of a column that is available in the table ADOR.
+````html
+<table>
+   <tr>
+	<th>First Name</th>
+	<th>Last Name</th> 
+   </tr>
+   <tr xmp-repeat="department in xmp.r['Departments']">
+ 	<td xmp-repeat-value="department['FirstName']"></td>
+ 	<td xmp-repeat-value="department['LastName']"></td>
+   </tr>
+</table>
+````
+Or
 ````html
 <ul>
     <li xmp-repeat="item in xmp.r['Courses']">
@@ -357,11 +392,7 @@ To control the error display on your page use:
 # Directive / Google Charts
 Coming soon
 
- Google Maps
+Google Maps
 To add Google Maps, you may want to use the open-source project
 [https://github.com/XMPieLab/XMPL-Maps](https://github.com/XMPieLab/XMPL-Maps)
-
-# Wordpress
-To add WordPress, you may want to use the open-source project
-[https://github.com/XMPieLab/XMPL-Wordpress](https://github.com/XMPieLab/XMPL-Wordpress)
 ***
