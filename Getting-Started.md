@@ -37,7 +37,7 @@ Use the following steps to create a new project with the sample campaign package
 11. In the Recipient Key Format field, enter: `[[firstname]].[[lastname]]`. (You can place the cursor in the box, and click the field names from the list, as well as type manually.)
 12. Click Finish, then Close, then Save.
 
-**Note:** In step 9, for good security, you would generally click to "auto-generate a secure ID" so that personalized URLs are difficult to guess. But to make it easier to test the web pages in this tutorial, we will use the firstname and lastnames in the URL.
+**Note:** In step 9, for good security, you would generally click to "auto-generate a secure ID" so that personalized URLs are difficult to guess. But to make it easier to test the web pages in this tutorial, we will use the firstname and lastname in the URL.
 
 # 2. Download the Configuration File
 
