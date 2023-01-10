@@ -5,7 +5,7 @@ As a prerequisite, install NodeJS version 12 or later. If you don't have NodeJS,
 
 Note! The files and folders path mustn't contain spaces. 
 
-## Changes to the HTML page following migration
+## Changes made by the tool
 
 The migration tool makes the following changes to the HTML page:
 
@@ -21,7 +21,7 @@ The migration tool makes the following changes to the HTML page:
 3. Adds comments as to which attribute is not yet supported.
 4. Moves the link to xmpcfg.js up to the library link. 
 
-## Usage
+## How to use the tool
 To convert XMPL pages to the new version:
 1. Locate the folder where the migrate.js file is located.
 2. Install dependencies from the **package.json** file.
