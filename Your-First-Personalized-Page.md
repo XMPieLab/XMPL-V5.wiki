@@ -34,7 +34,7 @@ Copy the XMPL-NG library scripts from below and add them to the head section of 
 ````
 The first script loads the xmpcfg.js file that you downloaded from your Circle project.
 
-The second script loads the XMPL-NG library so that the attribues we add will work.
+The second script loads the XMPL-NG library so that the attributes we add will work.
 
 It is necessary to define the files in the head section. Your head element should now look like this:
 ````html
@@ -129,7 +129,7 @@ xmp-show="xmp.r.isClubMember"
 Your line should now look like this:
 ![Alt](https://github.com/XMPieLab/XMPL-NG/blob/main/tutorial-images/4-visibility-personalization.jpg "Visibility Personalization")
 
-On line 132 you will find a div element that contains a web form. I want to hide this div if the recipient has already submitted the form. In the campaign plan file, there is a visibilty ADOR called "showForm" that contains the logic to show or hide the form.
+On line 132 you will find a div element that contains a web form. I want to hide this div if the recipient has already submitted the form. In the campaign plan file, there is a visibility ADOR called "showForm" that contains the logic to show or hide the form.
 
 Copy the attribute below and add to the end of the opening div element:
 ````html
@@ -138,7 +138,7 @@ xmp-show="xmp.r.showForm"
 Your line should now look like this:
 ![Alt](https://github.com/XMPieLab/XMPL-NG/blob/main/tutorial-images/5-visibility-personalization2.jpg "Visibility Personalization example 2")
 
-A little lower down on line 156 is a div element that contains a thank you message and is hidden with a `style="display:none"` attribute. When the web form is hidden, I want to show this div instead. In the campaign plan file, there is a visibilty ADOR called "showThanks" that contains the logic to show or hide the thanks div.
+A little lower down on line 156 is a div element that contains a thank you message and is hidden with a `style="display:none"` attribute. When the web form is hidden, I want to show this div instead. In the campaign plan file, there is a visibility ADOR called "showThanks" that contains the logic to show or hide the thanks div.
 
 Delete the `style="display:none"` attribute.
 
