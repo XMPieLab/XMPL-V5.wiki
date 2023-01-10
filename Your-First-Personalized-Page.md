@@ -3,13 +3,13 @@ The following tutorial will take you through the basics of creating a personaliz
 **Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Your-First-Personalized-Page).
 
 Before you begin:
-* Download the [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/Getting-Started/XMPL-NG-Tutorial-materials.zip)
+* Download the [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/XMPL-NG-Tutorial-materials.zip)
 * Review the [[Getting Started]] page to setup the tutorial campaign on your Circle and uProduce servers.
 
 # Objectives
 
 On this page, we will:
-* Take a basic HTML page (provided in the [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/Getting-Started/XMPL-NG-Tutorial-materials.zip)) and add the XMPL-NG library to the page. 
+* Take a basic HTML page (provided in the [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/XMPL-NG-Tutorial-materials.zip)) and add the XMPL-NG library to the page. 
 * Add XMPL-NG attributes to control personalized or data-driven:
   * Texts
   * Images
