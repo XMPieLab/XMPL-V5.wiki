@@ -1,116 +1,122 @@
-The following tutorial will take you through the basics of creating a personalized webpage with XMPL.
+The following tutorial will take you through the basics of creating a sample Circle project and a simple XMPL-NG personalized web page.
 
-Before you begin,
-
-* Download the [tutorial materials](https://github.com/XMPieLab/XMPL-NG/zipball/main)
-
-* Access the [code samples](https://github.com/XMPieLab/XMPL-NG/tree/main/Getting%20Started%20Site)
+Before you begin, download the [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/Getting-Started/XMPL-NG-Tutorial-materials.zip) that are needed for this getting started tutorial.
 
 **Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Getting-Started).
 
-# Prerequisite
-As a prerequisite, you should have an XMPie Circle account and an XMPL server connected to it.
-The XMPie Circle account will be used to set up a campaign on your uProduce server, and the XMPL server will be used to communicate that campaign information with the website.
+# Prerequisites
+In order to complete this tutorial, you should have:
+* Access to a PersonalEffect TransMedia, TransMedia Pro or Enterprise server,
+* An XMPie Circle account and have your XMPL server connected to it, and
+* At least a basic understanding of HTML and JavaScript.
 
-# 1. Set up Personalized Data 
+# 1. Set up the sample Circle Project 
 
-We'll begin with setting up a Circle project. The project will be tied to a uProduce server on which it will define a campaign to hold the project recipient list and project assets (variable images and preset texts).
+To start, we need to set up the Circle project so that the personalized pages can connect to it. The Circle project is linked to:
+* Your uProduce server on which we will define a campaign to hold the project plan, recipient list (data) and project assets (variable images and preset texts).
+* Your XMPL server which will host the final personalized web pages.
 
-The [SDK Materials](https://github.com/XMPieLab/XMPL-NG/zipball/main) folder contains sample campaign data in the "Sample Campaign" folder that you can use as an example campaign.   
-Use the following steps to create a new project with the sample campaign data.
+The [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/Getting-Started/XMPL-NG-Tutorial-materials.zip) folder contains:
+* A sample campaign package (CPKG) that we will use to setup the sample campaign,
+* A copy of the data file used in the campaign package, 
+* A website folder to start the tutorial, and 
+* A website folder which is completed and can be used as a reference.
+ 
+Use the following steps to create a new project with the sample campaign package.
 
-1. Log in to [Circle](https://eu2.xmcircle.com/CampaignFlow/) and create a new project (File > Open/Organize > New project).
-2. Save the project (File > Save).
-3. Go to the "Build" tab and click the "Connect" button to connect to campaign data.
-4. A dialog box opens. Click the "2G Production" option.
-5. The next dialog box asks for a uProduce connection. Select a uProduce system and account to host the project data on, and click Next.
-6. In the next step choose "Upload the Plan File", and then upload the plan file to start a project with a plan. In the "Sample Campaign" folder browse to the "**Sample_Campaign_Logic.plan**" file, and click OK.
+1. Log in to [Circle](https://xmcircle.com/) and create a new project (File > Open/Organize > New project).
+2. Save the project (File > Save) and enter a unique name for the project.
+3. Go to the "Build" tab and click the "Connect" button.
+4. Select your uProduce server from the drop-down list, and click "+" to create a new account. 
+5. Enter an account name, confirm the other default settings and click to save the account.
+6. Click to go to the next step of the uProduce Connection dialog.
+7. Click to "Upload a Campaign Package File (.cpkg)".
+8. Click "Choose file" and select the "GettingStarted.cpkg" file provided in the tutorial materials. Click "Upload". Close the dialog when done.
+9. You will see Master List dialog, and now need to configure the Recipient ID that will be used to identify users in the URL. Click "database field".
+10. Click Next.
+11. In the Recipient Key Format field, enter: `[[firstname]].[[lastname]]`. (You can place the cursor in the box, and click the field names from the list, as well as type manually.)
+12. Click Finish, then Close, then Save.
 
-We now have a campaign set up on uProduce, with a basic plan. Now let's add to it a recipient list to be used as a data source.
-
-1. If you just loaded the plan, the current window should be the "Library". If it's not, open it (Build > Library).
-2. To add a recipient data source, select "Data Source" from the Window menu, and then "New Data Source". Browse and select the "**Sample_Recipients.xlsx**" file from the "Sample Campaign" folder. The data source is now loaded. 
-3. We'll now adapt it for website usage. This will provide all recipients rows with a recipient ID, and convert the text ADORs to values that may be updated in forms. To do so, click "Adapt for Web".
-3. In the dialog box choose "Next". The next step will ask you to specify the format of the recipient ID. We'll use `[[FirstName]].[[LastName]]` (copy this into the text box). Click "Finish" to finalize the data source adaptation. 
-4. In the Library window click "Save".
-
-Finally, we will add some images and preset texts that we can later use on the webpage. When you define assets in uProduce, you can later show a different image or text (usually, an offering) to each recipient, based on what rule you have in the plan, or what is present in the data.
-
-1. In the "Library" window select the "Assets" tab. The dialog box shows the asset sources list, which is now Empty. Click "New" to create a new asset source.
-2. Select an asset source of type "Local" and provide it with a name, such as "Assets". Click "Save".
-3. The list will now have a single "Assets" asset source. Select it by clicking its name.
-4. Click the "Upload" button to upload some assets to the asset source. Browse to the "**uProduce_Assets.zip**" file in the "Sample Campaign" folder, and click the "Save" button to upload the assets to the campaign. When you are done, you will see a list of image and text files populating the asset source files list.
-
-You have finished creating a project and a campaign.
+**Note:** In step 9, for good security, you would generally click to "auto-generate a secure ID" so that personalized URLs are difficult to guess. But to make it easier to test the web pages in this tutorial, we will use the firstname and lastnames in the URL.
 
 # 2. Download the Configuration File
 
-After setting up the data for the Circle project, we need to download a configuration file. The file includes javascript code that defines an object that has the project connection information. The XMPL HTML tags infrastructure uses it to connect to the project data.
+Now that the project is setup in Circle and uProduce, we can download the web configuration file from Circle.
+
+The file includes JavaScript code that defines the project connection information needed on the XMPL web pages.
 
 To download the file do the following:
 
-1. Open the Library window for the project by clicking the "Library" button in the project's "Build" tab.
-2. Select the "Website" tab in the "Library" window.
-3. Click the arrow next to the "Configuration file" to download it.
+1. If the Circle Library window was closed, open it by clicking the "Library" button on the project's "Build" tab.
+2. Select "Website" from the list on the left.
+3. Click the down arrow next to "Configuration file".
 ![Download configuration](https://raw.githubusercontent.com/XMPieLab/XMPL-SDK/master/Images/downloadConfiguration.png)
-4. Save the file as "xmpcfg.js". You will later copy it to your website root folder.
+4. Save the file as "xmpcfg.js" in the "web pages - start here" folder provided in the "tutorial materials" download.
+5. If you also wish to use the completed web pages, you should also save a second copy of the "xmpcfg.js" into the "web pages - completed" folder provided in the "tutorial materials" download.
 
-The XMPL library will use the configuration information in this file to connect the webpage to the project data, for fetching and updating variable data.
+# 3. Create your First Webpage
 
-# 3. Set Up a Local Website Folder
+To understand the basic concepts, we will ignore the sample web pages to start with and create a very basic "hello world" example.
 
-Now we are ready to create our first website.
-Create a folder on your computer, and copy the "xmpcfg.js" file from the previous step into this folder.
-
-We will need the XMPL library code and some other relevant resources. In the [SDK Materials](https://github.com/XMPieLab/XMPL-NG/zipball/main) you will find a "Getting Started Site" folder. 
-
-# 4. Create your First Webpage
-
-Create an 'index.html' file and paste into it the following code:
-
+1. In the "web pages - start here" folder where you just saved your xmpcfg.js file, create a new text document named "hello.html".
+2. Open the "hello.html" document in your favorite text or HTML editor.
+3. Copy the following code sample:
 ````html
-<!doctype html>
-<html lang="en">
+<html>
   <head>
-    <meta charset="utf-8">
-    <title>Sample Recipient Page</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My first personalized web page</title>
     <script src="./xmpcfg.js"></script>
     <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
   </head>
-
   <body>
     <div xmp-personalized-controller xmp-cloak>
-      <h1>hello <span xmp-text="xmp.r['FirstName']"></span> <span xmp-text="xmp.r['LastName']"></span></h1>
-      <div><img width="500px" xmp-image-asset="xmp.r['MyImage']"/></div>
+      <h1>Hello world!</h1>
+      <p>
+        This web page is personalized for: 
+        <span xmp-text="xmp.r['firstname']"></span>
+        <span xmp-text="xmp.r['lastname']"></span>
+      </p>
+      <div><img width="500px" xmp-image-asset="xmp.r['photo1']"/></div>
     </div>
   </body>
-
 </html>
 ````
+4. Paste the code sample into your hello.html file and save the file.
+5. Double-click the hello.html file to load it in your default web browser. 
+6. At first, you will see nothing, and after a few seconds you will see an XMPL error that the Recipient ID is not valid. You will have to add a Recipient ID to the file URL to see some personalized data.
+7. In your browser, at the end of the URL, change "hello.html" to "hello.html?rid=Jane.Jones" and press Enter. 
+8. The web page should now look like this:
+![Alt](https://github.com/XMPieLab/XMPL-NG/blob/main/tutorial-images/HelloWorld-Jane.Jones.jpg "Hello World - Jane Jones' personalized page")
+9. You can see your hello.html page personalized for other recipients by providing a different recipient ID. Try for example
+"hello.html?rid=Jerry.Jones", "index.html?rid=Sandra.Smith", or "index.html?rid=Sam.Smith"
 
-Save it, and double-click it to load it in your default web browser. 
-At first, you will see nothing. You will have to add a Recipient ID to the file URL to see some personalized data.    
+**Congratulations!** You've created a personalized web page with XMPL-NG!
 
-In the address bar of the browser change "index.html" to "index.html?rid=Allison.White" and press Enter. 
-The web page should now look like this:    
-![Allison1](https://user-images.githubusercontent.com/55182060/115581622-da0b4100-a2d0-11eb-9475-bf45f2b2ced6.jpg)
+### Notes
+* There are two script tags loaded in the \<head\> section.
+  * The first reads the xmpcfg.js to get the information on how to connect to your Circle project.
+  * The second loads the XMPL-NG library that is used to put the personalized values into the web page.
+* Text ADORs are placed into the document by adding the `xmp-text` attribute to an element that can hold text like the span tag.
+* The value of the xmp-text attribute is the name of a text ADOR in the campaign plan.
+* Graphic ADORs are placed into the document by adding the `xmp-image-asset` attribute to an image (img) element.
+* The value of the xmp-image-asset attribute is the name of a graphic ADOR in the campaign plan.
 
-You can see other personalized pages by providing a different recipient ID. Try for example
-"index.html?rid=Ann.Blake" or "index.html?rid=Carry.Simmons"
+# 4. Install a test HTTP Server (optional)
+Because we are previewing the HTML by double-clicking the file on your desktop, there is no web server involved, and if we click a link to go to another personalized page, the recipient information is not passed to the second page.
 
-**Congratulations!** 
-You've created a personalized webpage.
+If you would like to have the recipient information remembered when you are testing pages on your local desktop, you may want to install and configure a light web server for local testing. The following steps provide instructions on how to install and use the `http-server` of NodeJS.
 
-# 5. Install the HTTP Server (for navigation between pages)
-Some of the examples in this SDK show links that redirect to other personalized pages. The recipient ID is passed then through local storage. For this to work you will have to run the site, not through double-clicking, but rather install it on an HTTP server (of your choice) and browse to the site URL. A simple method to achieve this is to use the `http-server` of nodeJS.
-This entry will provide instructions on how to install it:
+This step is entirely optional. If you prefer, you can use any other local web server software, or simply use the Circle Project Library to Create a Managed Website and copy or upload your test web pages to folder created on your XMPL server.
 
-1. Install NodeJS - If you don't have a node, go to [https://nodejs.org/](https://nodejs.org/), download the installer, and install it.
-2. Install HTTP server - Open terminal/command prompt.    
-Type `npm install http-server -g`. enter. This should install the site.
-3. To run the sample site via http-server, use the terminal/command prompt to get to the sample site folder, and type `http-server`. The site should now be available from the browser via `http://localhost:8080`. To stop the server when it has finished playing the sample, press Ctrl-c.
+If you wish to use NodeJS http-server on your desktop, here are the steps:
 
+1. Go to [https://nodejs.org/](https://nodejs.org/), download the NodeJS installer for your OS.
+2. Install NodeJS.
+3. Open terminal/command prompt.
+4. Install HTTP server by typing `npm install http-server -g`. Hit enter. This should install the HTTP server.
+5. To run the tutorial website via http-server, use the terminal/command prompt to change directory into tutorial website folder, and type `http-server`. 
+6. The site should now be available in your web browser via `http://localhost:8080/hello.html?rid=Jane.Jones`. 
+7. To stop the server when it has finished playing the sample, press Ctrl-c.
 
-# Next
-In [[Your First Personalized Page]] we will inspect the HTML file to realize how personalization is achieved.
+# 5. Next
+In [[Your First Personalized Page]] we will take plain HTML pages and make them dynamic or personalized by adding the XMPL-NG scripts and attributes to the page.
