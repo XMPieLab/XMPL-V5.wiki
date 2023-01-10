@@ -38,7 +38,7 @@ Copy the body element below, and update the body element in your content.html fi
 **Note:** The `xmp-clear-all-cookies-onload` attribute is generally used only on the first or landing page of a personalized website. Since this is the second page, we want to remember the recipient id from the first page, so we don't want to clear the cookies.
 
 # Text Personalization
-On line 53 you will find the static text "\_preference\_":
+On line 53 you will find the static text "\_preference\_".
 
 Copy the span tag below and paste it into the content.html file to replace the static text.
 ````html
@@ -47,6 +47,12 @@ Copy the span tag below and paste it into the content.html file to replace the s
 Lower down on line 58 you will find the static text "\_promoText\_".
 
 Copy the span tag below and paste it into the content.html file to replace the static text and it's containing span tags.
+````html
+<span xmp-text="xmp.r.promoText"></span>
+````
+Lower down on line 95 you will find the static text "\_preference\_".
+
+Copy the span tag below and paste it into the content.html file to replace the static text.
 ````html
 <span xmp-text="xmp.r.preference"></span>
 ````
@@ -68,14 +74,14 @@ xmp-class="xmp.r.backgroundColor"
 ````
 
 # Element Visibility Personalization
-On line 69 is a div element that contains a web form. I want to hide this div if the recipient has already submitted the form. In the campaign plan file, there is a visibilty ADOR called "showForm" that contains the logic to show or hide the form.
+On line 69 is a div element that contains a web form. I want to hide this div if the recipient has already submitted the form. In the campaign plan file, there is a visibility ADOR called "showForm" that contains the logic to show or hide the form.
 
 Copy the attribute below and add to the end of the opening div tag:
 ````html
 xmp-show="xmp.r.showForm"
 ````
 
-A little lower down on line 93 is a div element that contains a thank you message and is hidden with a `style="display:none"` attribute. When the web form is hidden, I want to show this div instead. In the campaign plan file, there is a visibilty ADOR called "showThanks" that contains the logic to show or hide the thanks div.
+A little lower down on line 92 is a div element that contains a thank you message and is hidden with a `style="display:none"` attribute. When the web form is hidden, I want to show this div instead. In the campaign plan file, there is a visibility ADOR called "showThanks" that contains the logic to show or hide the thanks div.
 
 Delete the `style="display:none"` attribute.
 
@@ -121,21 +127,21 @@ While we are on the submit button, we also want to record or track the recipient
 xmp-tracking-action="Requested Follup:CTA"
 ````
 
-There are several other anchor elements on the page which we can also add the `xmp-tracking-action` attribute to:
+There are several other anchor elements on the page onto which we can also add the `xmp-tracking-action` attribute to:
 
 * Line 38, the link to the XMPie website.
 * Line 39, the link to the Campus website.
 * Line 104, the email link.
 
 # Linking back to the index.html page
-On lines 27 and 36, there are anchor elements that link back to the index.html page. Because the index page contans the `xmp-clear-all-cookies-onload` attribute, we need to pass the recipient id in the URL to the page.
+On lines 27 and 36, there are anchor elements that link back to the index.html page. Because the index page contains the `xmp-clear-all-cookies-onload` attribute, we need to pass the recipient id in the URL to the page.
 
 Copy the attribute below and add to the end of the opening anchor (a) tags on lines 27 and 36:
 
 ````html
 xmp-href="index.html?rid={{xmp.r['XMPieRecipientKey']}}"
 ````
-**Note:** The href attribute on the anchor will be overriden by the xmp-href, but for clarity, you may want to remove the existing `href="index.html"`. 
+**Note:** The href attribute on the anchor will be overridden by the xmp-href, but for clarity, you may want to remove the existing `href="index.html"`. 
 
 # Save and test
 
