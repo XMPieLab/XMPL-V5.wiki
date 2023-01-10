@@ -1,9 +1,10 @@
 To convert XMPL pages to the new XMPL-NG version, use the [migration tool](https://github.com/XMPieLab/XMPL-NG/tree/main/Migration_tool).
 
 ## Prerequisite
-As a prerequisite, install NodeJS version 12 or later. If you don't have NodeJS, go to [https://nodejs.org/](https://nodejs.org/) to download and install it.
+As a prerequisite, install NodeJS version 12 or later. 
+If you don't have NodeJS, visit [https://nodejs.org/](https://nodejs.org/), download and install it.
 
-Note! The files and folders path mustn't contain spaces. 
+Note: Files and folder paths mustn't contain spaces. 
 
 ## Changes made by the tool
 
