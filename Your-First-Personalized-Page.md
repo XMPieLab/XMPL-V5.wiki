@@ -3,13 +3,13 @@ The following tutorial will take you through the basics of creating a personaliz
 **Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Your-First-Personalized-Page).
 
 Before you begin:
-* Download the [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/XMPL-NG-Tutorial-materials.zip)
+* Download the [tutorial materials](https://github.com//XMPieLab/XMPL-NG/raw/main/XMPL-NG-Tutorial-materials.zip)
 * Review the [[Getting Started]] page to setup the tutorial campaign on your Circle and uProduce servers.
 
 # Objectives
 
 On this page, we will:
-* Take a basic HTML page (provided in the [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/XMPL-NG-Tutorial-materials.zip)) and add the XMPL-NG library to the page. 
+* Take a basic HTML page (provided in the [tutorial materials](https://github.com//XMPieLab/XMPL-NG/raw/main/XMPL-NG-Tutorial-materials.zip)) and add the XMPL-NG library to the page. 
 * Add XMPL-NG attributes to control personalized or data-driven:
   * Texts
   * Images
@@ -210,8 +210,8 @@ There are several other anchor elements on the page which we can also add the `x
 
 * Line 39, the link to the XMPie website.
 * Line 40, the link to the Campus website.
-* Lines 78, 87, 96, 105, 120,  the links to the Content page.
-* Line 168, the email link.
+* Lines 38, 78, 87, 96, 105, 120,  the links to the Content page.
+* Line 169, the email link.
 
 In the case of these links, you would name the tracking action identifying what the customer did, but not include the ":CTA" keyword since these links are not the main call to action on the page.
 
