@@ -1,6 +1,6 @@
 The following tutorial will take you through the basics of creating a sample Circle project and a simple XMPL-NG personalized web page.
 
-Before you begin, download the [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/Getting-Started/XMPL-NG-Tutorial-materials.zip) that are needed for this getting started tutorial.
+Before you begin, download the [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/XMPL-NG-Tutorial-materials.zip) that are needed for this getting started tutorial.
 
 **Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Getting-Started).
 
@@ -16,7 +16,7 @@ To start, we need to set up the Circle project so that the personalized pages ca
 * Your uProduce server on which we will define a campaign to hold the project plan, recipient list (data) and project assets (variable images and preset texts).
 * Your XMPL server which will host the final personalized web pages.
 
-The [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/Getting-Started/XMPL-NG-Tutorial-materials.zip) folder contains:
+The [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/XMPL-NG-Tutorial-materials.zip) folder contains:
 * A sample campaign package (CPKG) that we will use to setup the sample campaign,
 * A copy of the data file used in the campaign package, 
 * A website folder to start the tutorial, and 
