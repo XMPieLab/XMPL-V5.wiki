@@ -14,11 +14,15 @@
 
 **[[Cheat Sheet for Email (NG)]]**
 
-## User Manual
+## Getting Started Tutorial
+
 **[[Getting Started]]**   
 
 **[[Your First Personalized Page]]** 
- 
+
+**[[Second Tutorial Page]]** 
+
+## User Manual
 **[[Webpage Personalization]]**  
 
 **[[Updating Recipient Data]]**  
