@@ -94,7 +94,15 @@ Again, make sure to add the class definitions to your site CSS.
 #### Visibility 
 Show an element only if the visibility ADOR expression is true:
 ````html
-<div xmp-show="xmp.r['IsFemale']">Text</div>
+<div xmp-show="xmp.r['IsFemale']">Content for female recipients.</div>
+````
+Show an element only if the text ADOR expression is a case-sensitive match:
+````html
+<div xmp-show="xmp.r['ClubLevel']=='Premier'">You are a Premier club member!</div>
+````
+Show an element if the text ADOR expression is NOT a case-sensitive match:
+````html
+<div xmp-show="xmp.r['ClubLevel']!='Gold'">You are a Bronze or Silver club member!</div>
 ````
 
 #### Link
