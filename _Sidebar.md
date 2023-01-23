@@ -6,7 +6,7 @@
 
 ## XMPL-NG **BETA**
 
-**[Release Updates (15-Jan-2023)](https://github.com/XMPieLab/XMPL-NG/wiki/Release-Updates)**
+**[Release Updates (22-Jan-2023)](https://github.com/XMPieLab/XMPL-NG/wiki/Release-Updates)**
 
 **[[Home]]**
 
