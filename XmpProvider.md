@@ -96,8 +96,9 @@ Subscribe to the event when the library store is updated.
 ```javascript
 function onLoad() { 
   function xmpReady() { 
-    console.log("xmpReady") 
-    console.log(window.xmpProvider.store.xmp.r) 
+    console.log("xmpReady")
+    // show First Name ador, which was saved in store
+    console.log(window.xmpProvider.store.xmp.r['First Name']) 
   } 
   window.xmpProvider.store.subscribe(xmpReady) 
 } 
