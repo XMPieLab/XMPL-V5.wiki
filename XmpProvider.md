@@ -82,8 +82,8 @@ When the page is loaded and the API response is ready addPageLoadedEventListener
 function onLoad() { 
   console.log("onLoad", window.xmpProvider) 
   function xmpReady() { 
-    console.log("xmpReady") 
-    console.log(window.xmpProvider.store.xmp.r) 
+    // show ['First Name'] ador, which was saved in store
+    console.log(window.xmpProvider.store.xmp.r['First Name']) 
   }
   window.xmpProvider.store.addPageLoadedEventListener(xmpReady) 
 } 
@@ -96,8 +96,7 @@ Subscribe to the event when the library store is updated.
 ```javascript
 function onLoad() { 
   function xmpReady() { 
-    console.log("xmpReady")
-    // show First Name ador, which was saved in store
+    // show ['First Name'] ador, which was saved in store
     console.log(window.xmpProvider.store.xmp.r['First Name']) 
   } 
   window.xmpProvider.store.subscribe(xmpReady) 
