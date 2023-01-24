@@ -87,6 +87,50 @@ To stay on the page after the form has been submitted and show/hide relevant sec
 
 Although usually you would use a refer form on a personalized page (using an `xmp-personalized-controller` attribute), you can definitely use it also on an anonymous page (using `xmp-anonymous-controller`). The usage method is identical.
 
+# Adding the referrer ID
+
+It is common to want to know who referred the new recipient into the campaign. In order to identify the recipient who referred their friend, you can follow these steps:
+* add a new field into the database to capture the ID of the referrer.
+* add a new recipient schema field in the plan for the new database field.
+* create read and write ADORs for the new database field.
+* add a hidden form field to the refer-a-friend form to hold the recipient ID of the user currently viewing the page.
+* add some custom JavaScript to add the recipient ID into the hidden field.
+
+The code sample below shows a simple example:
+
+````html
+<html>
+<head>
+    <title>Refer a friend</title>
+    <!-- XMPie XMPL library -->
+    <script src="./xmpcfg.js"></script>
+    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
+</head>
+<body xmp-personalized-controller xmp-cloak xmp-tracking-page-name="Refer">
+    <h2>Thanks, <span xmp-text="xmp.r.firstName"></span>!</h2>
+    <p>Enter the details of a friend:</p>
+    <form name="referralForm" xmp-refer>
+        <input name="firstname"xmp-write-ador="xmp.referredRecipient.firstName" type="text" placeholder="Firstname">
+        <input name="lastname"xmp-write-ador="xmp.referredRecipient.lastName" type="text" placeholder="Lastname"><br>
+        <input name="email"xmp-write-ador="xmp.referredRecipient.email" type="text" placeholder="Email"><br>
+        <input type="hidden" id="referrer-id" xmp-write-ador="xmp.referredRecipient.referredBy">
+        <input type="submit" class="special" value="Invite" xmp-success-url="thanks.html">
+    </form>
+    <script>
+    function onLoad() {
+        const getRecipientInfo = () => {
+            if (window.xmpProvider.store.xmp.recipientID) {
+              document.getElementById('referrer-id').setAttribute('value', window.xmpProvider.store.xmp.recipientID)
+            }
+        }
+        window.xmpProvider.store.subscribe(getRecipientInfo)
+    }
+    window.addEventListener('load', onLoad)
+    </script>
+</body>
+</html>
+````
+
 # Next
 
 Another method of adding more recipients to your campaign is by means of social media. To learn how to add social media sharing to your webpage using XMPL, refer to [[Social Media Tags]].
