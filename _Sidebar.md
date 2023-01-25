@@ -8,7 +8,7 @@
 
 **[Release Updates (22-Jan-2023)](https://github.com/XMPieLab/XMPL-NG/wiki/Release-Updates)**
 
-**[[Home]]**
+**[[Welcome to XMPL NG]]**
 
 **[[Cheat Sheet for Web (NG)]]**
 
