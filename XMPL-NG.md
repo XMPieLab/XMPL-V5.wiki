@@ -1,8 +1,10 @@
 **Welcome to the XMPL-NG (beta)!**
 
 XMPL technology is part of the XMPie OpenXM technology stack that includes XMPL HTML, XMPL JavaScript and XMPL Rest API.
+
 The main benefit of XMPL-NG is that this library can work in any Javascript library including Angular and React.
 XMPL-NG works with all supported XMPL server versions. However, XMPL v. 3.5 is the latest and recommended version. Contact [XMPie Support](mailto:support@xmpie.com) to upgrade if you are on an earlier version.
+
 There are slight differences in the syntax of the new XMPL library. 
 Since the new library works with modern technologies, you will benefit by creating your new websites using with XMPL-NG. 
 
