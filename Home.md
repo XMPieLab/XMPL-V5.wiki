@@ -1,5 +1,9 @@
 ## **Welcome to XMPL-NG (Beta)**
 
+|XMPL V5 (Beta) | XMPL V3 |
+| ------------------- | ------------------- |
+| XMPL V5 is in Beta. Feedback is welcome! Contact [product@xmcircle.com](mailto:product@xmcircle.com) | For XMPL SDK repository, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Cheat-Sheet-for-Web).  |
+
 XMPL technology is part of the XMPie OpenXM technology stack that includes XMPL HTML, XMPL JavaScript and XMPL Rest API.
 
 The main benefit of XMPL-NG is that this library can work in any Javascript library including Angular and React.
