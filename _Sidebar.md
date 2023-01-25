@@ -68,4 +68,4 @@
 
 **[[XmpProvider]]**
 
-**[[XMPL Migration Tool]]**
+**[[XMPL Syntax Converter]]**
