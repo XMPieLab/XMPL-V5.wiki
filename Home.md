@@ -1,4 +1,4 @@
-** XMPL-NG (Beta)**
+***Welcome to XMPL-NG (Beta)***
 
 XMPL technology is part of the XMPie OpenXM technology stack that includes XMPL HTML, XMPL JavaScript and XMPL Rest API.
 
