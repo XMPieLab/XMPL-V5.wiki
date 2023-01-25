@@ -7,7 +7,7 @@ XMPL-NG works with all supported XMPL server versions. However, XMPL v. 3.5 is t
 
 There are slight differences in the syntax of the new XMPL library. Since the new library works with modern technologies, you will benefit by creating your new websites using with XMPL-NG. For existing websites, we created a Syntax Converter which is helpful for adapting to the new library. The Syntax converter simply replaces the syntax part. Full migration and website testing are required by the web developer.  
 
-Please remember, this is a Beta version. Your comments and feedback is highly appreciated. Do you want to take part in the beta? If so, contact product@xmcircle.com.
+Please remember, this is a Beta version. Your comments and feedback are welcome. Do you want to take part in the beta? If so, contact product@xmcircle.com.
 
 If you are already familiar with XMPL, you may want to see our [[XMPL Migration Tool]] or quickly consult our [Cheat Sheet](https://github.com/XMPieLab/XMPL-NG/wiki/Cheat-Sheet-for-Web-%28NG%29). Otherwise, read on.
 
