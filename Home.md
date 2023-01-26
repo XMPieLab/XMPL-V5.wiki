@@ -31,6 +31,7 @@ The library communicates with the XMPie campaign via an XMPL server. The server 
 ### Getting started
 * [[Getting Started]]. Set up a website for using XMPL.
 * [[Your First Personalized Page]]. Create a simple personalized webpage.
+* [[Second Tutorial Page]]. Create the second webpage. 
 
 ### How To guide 
 * [[Webpage Personalization]]. Personalize a webpage using ADORs.
