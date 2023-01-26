@@ -4,7 +4,7 @@
 
 ![XMPL V5 beta](https://help.xmpie.com/images/XMPL-V5.png)
 
-## XMPL-NG **BETA**
+## XMPL V5
 
 **[Release Updates (22-Jan-2023)](https://github.com/XMPieLab/XMPL-NG/wiki/Release-Updates)**
 
