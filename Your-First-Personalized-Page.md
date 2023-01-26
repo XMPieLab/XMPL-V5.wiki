@@ -1,6 +1,6 @@
-The following tutorial will take you through the basics of creating a personalized website with XMPL-NG.
+>### XMPL V5
 
-**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Your-First-Personalized-Page).
+The following tutorial will take you through the basics of creating a personalized website with XMPL V5.
 
 Before you begin:
 * Download the [tutorial materials](https://github.com//XMPieLab/XMPL-NG/raw/main/XMPL-NG-Tutorial-materials.zip)
@@ -9,15 +9,15 @@ Before you begin:
 # Objectives
 
 On this page, we will:
-* Take a basic HTML page (provided in the [tutorial materials](https://github.com//XMPieLab/XMPL-NG/raw/main/XMPL-NG-Tutorial-materials.zip)) and add the XMPL-NG library to the page. 
-* Add XMPL-NG attributes to control personalized or data-driven:
+* Take a basic HTML page (provided in the [tutorial materials](https://github.com//XMPieLab/XMPL-NG/raw/main/XMPL-NG-Tutorial-materials.zip)) and add the XMPL V5 library to the page. 
+* Add XMPL V5 attributes to control personalized or data-driven:
   * Texts
   * Images
   * Styles (CSS classes)
   * Element visibility
 * The actual images and texts displayed are determined by the rid parameter passed in the browser URL and the logic in the campaign plan file. 
-* Add XMPL-NG attributes to a web form on the page so that the recipient can update the campaign database and request additional information.
-* Add XMPL-NG tracking attributes so that Circle Analytics can report web page visits, and clicks of buttons and links on the page.
+* Add XMPL V5 attributes to a web form on the page so that the recipient can update the campaign database and request additional information.
+* Add XMPL V5 tracking attributes so that Circle Analytics can report web page visits, and clicks of buttons and links on the page.
 
 To start, use your favorite text or HTML editor to open the index.html file in the "web pages - start here" folder, and follow the steps outlined below. If you get stuck, or need help, the completed page can be found in the "web pages - completed" folder.
 
@@ -25,7 +25,7 @@ To start, use your favorite text or HTML editor to open the index.html file in t
 
 # Head
 
-Copy the XMPL-NG library scripts from below and add them to the head section of the index.html file.
+Copy the XMPL V5 library scripts from below and add them to the head section of the index.html file.
 
 ````html
     <!-- XMPie XMPL library -->
@@ -34,7 +34,7 @@ Copy the XMPL-NG library scripts from below and add them to the head section of 
 ````
 The first script loads the xmpcfg.js file that you downloaded from your Circle project.
 
-The second script loads the XMPL-NG library so that the attributes we add will work.
+The second script loads the XMPL V5 library so that the attributes we add will work.
 
 It is necessary to define the files in the head section. Your head element should now look like this:
 ````html
@@ -52,7 +52,7 @@ It is necessary to define the files in the head section. Your head element shoul
 
 # Body
 #### The Controller attribute
-To use the XMPL-NG library, the body element needs to include the controller attribute. Either `xmp-personalized-controller` or `xmp-anonymous-controller`.
+To use the XMPL V5 library, the body element needs to include the controller attribute. Either `xmp-personalized-controller` or `xmp-anonymous-controller`.
 
 - `xmp-personalized-controller` - for personalized webpages where the personalization content is set up by the URL, which contains the recipient ID.
 - `xmp-anonymous-controller` - for pages that do not contain personalization initially, but may at a later stage. An example of this is a registration page, where the web page viewer is not initially a recipient, but only becomes one once the registration form is submitted.
@@ -148,7 +148,7 @@ xmp-show="xmp.r.showThanks"
 ````
 
 # Web Form Personalization (Update form)
-On line 134 you will find a web form element. This form is for recipients to confirm their contact details and request additional information. There are three main steps to configure a form with XMPL-NG"
+On line 134 you will find a web form element. This form is for recipients to confirm their contact details and request additional information. There are three main steps to configure a form with XMPL V5"
 
 #### 1. Form type attribute
 Copy the attribute below and add to the end of the form element:
