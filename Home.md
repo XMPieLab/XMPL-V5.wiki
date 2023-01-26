@@ -14,7 +14,7 @@ XMPL V5 works with all supported XMPL server versions. However, XMPL v. 3.5 is t
 
 There are slight differences in the syntax of the new XMPL library. Since the new library works with modern technologies, you will benefit by creating your new websites using with XMPL V5. For existing websites, we created a Syntax Converter which is helpful for adapting to the new library. The Syntax Converter simply replaces the syntax part. Full migration and website testing are required by the web developer.  
 
-If you are familiar with XMPL V3, see our [[XMPL Syntax Converter]] or consult our [[Cheat Sheet for Web (V5)]]. Otherwise, read on.
+If you are familiar with XMPL V3, see the [[XMPL Syntax Converter]] or consult the [[Cheat Sheet for Web (V5)]]. Otherwise, read on.
 
 XMPL is a JavaScript library that adds personalization to your HTML page. Use the library's custom tags and attributes to add features, such as variable text and images. Show or hide various areas of the page based on the offer that you wish to make for the target recipient. Change the font, color, or any other style aspects with style variables.
 
@@ -32,7 +32,7 @@ The library communicates with the XMPie campaign via an XMPL server. The server 
 * [[Getting Started]]. Set up a website for using XMPL.
 * [[Your First Personalized Page]]. Create a simple personalized webpage.
 
-### How to use the library 
+### How To guide 
 * [[Webpage Personalization]]. Personalize a webpage using ADORs.
 * [[Updating Recipient Data]]. Update recipient data.
 * [[Adding New Recipients through Registration]]. Create registration forms.
