@@ -1,6 +1,6 @@
 >XMPL V5
 
-To convert XMPL pages to the new XMPL-NG version, use the [migration tool](https://ajax.xmcircle.com/ajax/libs/XMPL-NG/migration.zip).
+To convert XMPL pages to the new XMPL V5 version, use the [migration tool](https://ajax.xmcircle.com/ajax/libs/XMPL-NG/migration.zip).
 
 ## Prerequisite
 As a prerequisite, install NodeJS version 12 or later. 
@@ -10,14 +10,14 @@ Note: Files and folder paths mustn't contain spaces.
 
 ## Changes made by the tool
 
-The migration tool makes the following changes to the HTML page:
+The Syntax Conversion tool makes the following changes to the HTML page:
 
 1. Changes the text ADORs by adding a new `xmp-text` directive.
 
-    Before migration:
+    Before conversion:
     `<p>{{xmp.r['FirstName']}}</p>`
 
-    After migration:
+    After conversion:
     `<p><span xmp-text="{{xmp.r['FirstName']}}"></span></p>`
 
 2. Changes the XMPL library to the new version.
@@ -31,7 +31,7 @@ To convert XMPL pages to the new version:
    To do so use the `npm install` command.
 3. Choose the file or folder that you want to convert, and copy its path. **Note! The files and folders path mustn't contain spaces.**
 4. On the command line, where the migrate.js file is located, type `node migrate.js --input [[Path to file/folder that you want to update to the new version]] --output [[Path to the folder where will be located the new version]]`.
-5. When the migration is complete, in a folder, which was added in --output flag, you can find copies of files with the new syntax. 
+5. When the conversion is complete, in a folder, which was added in --output flag, you can find copies of files with the new syntax. 
 6. In this folder a **log.txt** file is created containing information about the files that were converted. Example of a log file:
 ````html
 D:\{{path to the file}}\page.html
@@ -55,7 +55,7 @@ The file stores information about attributes that are not yet supported, which a
 ````
 **Notes:**
 * Check what script to include in the head. You can find more information [here](https://github.com/XMPieLab/XMPL-NG/wiki/Cheat-Sheet-for-Web#head).
-* The migration tool does not delete unneeded code.
+* The Syntax Conversion tool does not delete unneeded code.
 
 ### Single file
 In the command line insert `node migrate.js [[Path\to\the\file]]`.
@@ -64,4 +64,4 @@ In the command line insert `node migrate.js [[Path\to\the\file]]`.
 In the command line insert `node migrate.js [[Path\to\the\folder]]`.
 
 ## Tutorial 
-[Here is a tutorial video](https://campus.xmpie.com/Tutorial/XMPL-NG-Migration-Tool) that demonstrates the use of the Migration Tool.
+[Here is a tutorial video](https://campus.xmpie.com/Tutorial/XMPL-NG-Migration-Tool) that demonstrates the use of the Syntax Conversion tool.
