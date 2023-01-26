@@ -1,3 +1,5 @@
+>XMPL V5
+
 XMPL provides simple accesses for the XMPL methods. To get access to these methods uses the global variable **xmpProvider**.  
 
 XmpProvider is an entry point to the library. xmpProvider is a class in the XMPL library that provides access to the properties and methods in XMPL. XmpProvider includes the render method which is used to update HTML elements. XmpProvider has access to the public methods for API classes, store, trackEvent, and method bind.
