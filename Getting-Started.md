@@ -66,7 +66,7 @@ To understand the basic concepts, we will ignore the sample web pages to start w
   <head>
     <title>My first personalized web page</title>
     <script src="./xmpcfg.js"></script>
-    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
+    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-V5/5.0/xmpl.min.js"></script>
   </head>
   <body>
     <div xmp-personalized-controller xmp-cloak>
