@@ -60,6 +60,6 @@ Reference material:
 * [[Markup Reference]] (All attributes, elements, and expressions that can be used in XMPL)
 * [XMPL resource layer](https://github.com/XMPieLab/XMPL-SDK/wiki/xmpResource-Reference)
 * [XmpProvider class](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider)
-* [[XMPL migration tool]]
+* [[XMPL Syntax Converter]]
 
 **Note:** If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki).
