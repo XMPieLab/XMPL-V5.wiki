@@ -29,8 +29,6 @@ output format and tracking. When using a print touchpoint, a recipients receives
 a hard copy of a document, whereas when working with a PDF on Demand touchpoint,
 a recipient views the document online and can optionally print it.
 
-**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/PDF-on-Demand).
-
 # Initial Setup
 
 To add a PDF on Demand link to your webpage or email you must first add and configure a PDF on Demand touchpoint in your Circle project. 
