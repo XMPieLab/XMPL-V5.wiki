@@ -1,7 +1,7 @@
 ### Welcome to XMPL V5 (Beta)
 <br />
 
-|XMPL V5 (Beta) <br />_You are here_ | XMPL V3 |
+|**XMPL V5 (Beta)** _You are here_ | XMPL V3 |
 | ------------------- | ------------------- |
 | XMPL V5 is in beta. Feedback is welcome! <br />Contact [product@xmcircle.com](mailto:product@xmcircle.com) | Change to the <br />[XMPL V3 repository](https://github.com/XMPieLab/XMPL-SDK/wiki).  |
 <br />
