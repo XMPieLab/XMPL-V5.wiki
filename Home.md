@@ -1,4 +1,4 @@
-## **Welcome to XMPL-NG (Beta)**
+## **Welcome to XMPL V5 (Beta)**
 
 |XMPL V5 (Beta) | XMPL V3 |
 | ------------------- | ------------------- |
@@ -6,11 +6,11 @@
 
 XMPL technology is part of the XMPie OpenXM technology stack that includes XMPL HTML, XMPL JavaScript and XMPL Rest API.
 
-The main benefit of XMPL-NG is that this library can work in any Javascript library including Angular and React.
+The main benefit of XMPL V5 is that this library can work in any Javascript library including Angular and React.
 
-XMPL-NG works with all supported XMPL server versions. However, XMPL v. 3.5 is the latest and recommended version. Contact [XMPie Support](mailto:support@xmpie.com) to upgrade if you are on an earlier version.
+XMPL V5 works with all supported XMPL server versions. However, XMPL v. 3.5 is the latest and recommended version. Contact [XMPie Support](mailto:support@xmpie.com) to upgrade if you are on an earlier version.
 
-There are slight differences in the syntax of the new XMPL library. Since the new library works with modern technologies, you will benefit by creating your new websites using with XMPL-NG. For existing websites, we created a Syntax Converter which is helpful for adapting to the new library. The Syntax converter simply replaces the syntax part. Full migration and website testing are required by the web developer.  
+There are slight differences in the syntax of the new XMPL library. Since the new library works with modern technologies, you will benefit by creating your new websites using with XMPL V5. For existing websites, we created a Syntax Converter which is helpful for adapting to the new library. The Syntax converter simply replaces the syntax part. Full migration and website testing are required by the web developer.  
 
 Please remember, this is a Beta version. Your comments and feedback are welcome. Do you want to take part in the beta? If so, contact product@xmcircle.com.
 
