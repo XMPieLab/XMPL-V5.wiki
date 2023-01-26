@@ -25,7 +25,7 @@ The Syntax Converter makes the following changes to the HTML page:
 4. Moves the link to xmpcfg.js up to the library link. 
 
 ## How to use the Syntax Converter
-To convert XMPL V3 pages to XMPL V5 syntax:
+To convert XMPL V3 syntax to XMPL V5 syntax in existing websites:
 1. Locate the folder where the migrate.js file is located.
 2. Install dependencies from the **package.json** file.
    To do so use the `npm install` command.
