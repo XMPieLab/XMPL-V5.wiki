@@ -1,6 +1,6 @@
 >XMPL V5
 
-To convert XMPL pages to the new XMPL V5 version, use the [migration tool](https://ajax.xmcircle.com/ajax/libs/XMPL-NG/migration.zip).
+To convert XMPL pages to the new XMPL V5 syntax, use the [Syntax Converter](https://ajax.xmcircle.com/ajax/libs/XMPL-NG/migration.zip).
 
 ## Prerequisite
 As a prerequisite, install NodeJS version 12 or later. 
@@ -55,7 +55,7 @@ The file stores information about attributes that are not yet supported, which a
 ````
 **Notes:**
 * Check what script to include in the head. You can find more information [here](https://github.com/XMPieLab/XMPL-NG/wiki/Cheat-Sheet-for-Web#head).
-* The Syntax Conversion tool does not delete unneeded code.
+* The Syntax Converter does not delete unneeded code.
 
 ### Single file
 In the command line insert `node migrate.js [[Path\to\the\file]]`.
@@ -64,4 +64,4 @@ In the command line insert `node migrate.js [[Path\to\the\file]]`.
 In the command line insert `node migrate.js [[Path\to\the\folder]]`.
 
 ## Tutorial 
-[Here is a tutorial video](https://campus.xmpie.com/Tutorial/XMPL-NG-Migration-Tool) that demonstrates the use of the Syntax Conversion tool.
+[Here is a tutorial video](https://campus.xmpie.com/Tutorial/XMPL-NG-Migration-Tool) that demonstrates the use of the Syntax Converter.
