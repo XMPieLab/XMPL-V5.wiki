@@ -24,7 +24,3 @@ Every time when `xmp-anonymous-controller` is used, all information inside local
 
 # Conditional Rendering
 Sometimes you need to toggle the behavior based on whether the user is still anonymous or has identified. In the former case, there is no RecipientID, while in the latter there is. An example of how you can do it you can find [here](https://github.com/XMPieLab/XMPL-NG/wiki/Adding-New-Recipients-through-Registration#transitioning-an-anonymous-page-to-a-personalized-page).
-
-
-# WordPress
-Your website is on WordPress?  You might consider the open source project that enables XMPL in wordpress. See: [XMPL-Wordpress](https://github.com/XMPieLab/XMPL-Wordpress/wiki)
