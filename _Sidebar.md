@@ -22,7 +22,7 @@
 
 **[[Second Tutorial Page]]** 
 
-## User Manual
+## User Guide
 **[[Webpage Personalization]]**  
 
 **[[Updating Recipient Data]]**  
