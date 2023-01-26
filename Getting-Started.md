@@ -1,8 +1,8 @@
-The following tutorial will take you through the basics of creating a sample Circle project and a simple XMPL-NG personalized web page.
+>### XMPL V5
+
+The following tutorial will take you through the basics of creating a sample Circle project and a simple XMPL V5 personalized web page.
 
 Before you begin, download the [tutorial materials](https://github.com/XMPieLab/XMPL-NG/blob/main/XMPL-NG-Tutorial-materials.zip) that are needed for this getting started tutorial.
-
-**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Getting-Started).
 
 # Prerequisites
 In order to complete this tutorial, you should have:
@@ -90,12 +90,12 @@ To understand the basic concepts, we will ignore the sample web pages to start w
 9. You can see your hello.html page personalized for other recipients by providing a different recipient ID. Try for example
 "hello.html?rid=Jerry.Jones", "index.html?rid=Sandra.Smith", or "index.html?rid=Sam.Smith"
 
-**Congratulations!** You've created a personalized web page with XMPL-NG!
+**Congratulations!** You've created a personalized web page with XMPL V5!
 
 ### Notes
 * There are two script tags loaded in the \<head\> section.
   * The first reads the xmpcfg.js to get the information on how to connect to your Circle project.
-  * The second loads the XMPL-NG library that is used to put the personalized values into the web page.
+  * The second loads the XMPL V5 library that is used to put the personalized values into the web page.
 * Text ADORs are placed into the document by adding the `xmp-text` attribute to an element that can hold text like the span tag.
 * The value of the xmp-text attribute is the name of a text ADOR in the campaign plan.
 * Graphic ADORs are placed into the document by adding the `xmp-image-asset` attribute to an image (img) element.
@@ -119,4 +119,4 @@ If you wish to use NodeJS http-server on your desktop, here are the steps:
 7. To stop the server when it has finished playing the sample, press Ctrl-c.
 
 # 5. Next
-In [[Your First Personalized Page]] we will take plain HTML pages and make them dynamic or personalized by adding the XMPL-NG scripts and attributes to the page.
+In [[Your First Personalized Page]] we will take plain HTML pages and make them dynamic or personalized by adding the XMPL V5 scripts and attributes to the page.
