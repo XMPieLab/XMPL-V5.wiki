@@ -1,3 +1,4 @@
 ### January 22, 2023
 
-Released: XMPL-NG is now available in beta. Contact product@xmcircle.com to join the beta.
+Released: XMPL V5 is now available in beta. 
+Feedback is welcome! Contact product@xmcircle.com for questions.
