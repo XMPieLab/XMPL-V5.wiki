@@ -1,4 +1,4 @@
-**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Refer-a-Friend).
+>### XMPL V5
 
 XMPL's `xmp-refer` attribute provides the ability to extend your recipient base by adding a recipient via a Refer-a-friend webpage form.
      
