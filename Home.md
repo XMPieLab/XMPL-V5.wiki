@@ -60,5 +60,5 @@ Reference material:
 * [XmpProvider class](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider)
 * [[XMPL Syntax Converter]]
 
---
+---
 Change to the [XMPL V3 repository](https://github.com/XMPieLab/XMPL-SDK/wiki).
