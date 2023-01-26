@@ -61,4 +61,4 @@ The library communicates with the XMPie campaign via an XMPL server. The server 
 * [[XMPL Syntax Converter]]
 
 ---
-Change to the [XMPL V3 repository](https://github.com/XMPieLab/XMPL-SDK/wiki).
+To change to the XMPL V3 documentation, click [XMPL V3](https://github.com/XMPieLab/XMPL-SDK/wiki).
