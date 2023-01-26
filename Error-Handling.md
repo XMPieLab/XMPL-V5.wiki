@@ -1,4 +1,4 @@
-**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Error-Handling).
+>### XMPL V5
 
 By default, all errors are displayed to the user on a full error page. To control the error display on the page, use `xmp-failure-js` on the form and `xmp-turn-off-default-error="true"` in the body tag.  
 
