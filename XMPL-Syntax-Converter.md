@@ -8,9 +8,9 @@ If you don't have NodeJS, visit [https://nodejs.org/](https://nodejs.org/), down
 
 Note: Files and folder paths mustn't contain spaces. 
 
-## Changes made by the tool
+## Changes made by the Syntax Converter
 
-The Syntax Conversion tool makes the following changes to the HTML page:
+The Syntax Converter makes the following changes to the HTML page:
 
 1. Changes the text ADORs by adding a new `xmp-text` directive.
 
@@ -24,8 +24,8 @@ The Syntax Conversion tool makes the following changes to the HTML page:
 3. Adds comments as to which attribute is not yet supported.
 4. Moves the link to xmpcfg.js up to the library link. 
 
-## How to use the tool
-To convert XMPL pages to the new version:
+## How to use the Syntax Converter
+To convert XMPL V3 pages to XMPL V5 syntax:
 1. Locate the folder where the migrate.js file is located.
 2. Install dependencies from the **package.json** file.
    To do so use the `npm install` command.
