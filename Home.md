@@ -28,11 +28,11 @@ Additional features that the library supports include:
 
 The library communicates with the XMPie campaign via an XMPL server. The server defines a collection of REST services for the library that you can use independently if you wish to perform custom or client-side activity without involving the XMPie client library. This SDK also includes information about these REST services.
 
-Use the following links to get started:
+Use the following links to get started
 * [[Getting Started]]. Set up a website for using XMPL.
 * [[Your First Personalized Page]]. Create a simple personalized webpage.
 
-Learn how to use the various features of the library:    
+Learn how to use the various features of the library 
 * [[Webpage Personalization]]. Personalize a webpage using ADORs.
 * [[Updating Recipient Data]]. Update recipient data.
 * [[Adding New Recipients through Registration]]. Create registration forms.
@@ -47,17 +47,17 @@ Learn how to use the various features of the library:
 * [[Error Handling]]. Control the error display on the page.
 * [[Clear Browser Storage]]. Work with multiple recipients in the same browser.
 
-Technical overviews of the library:
+Technical overviews of the library
 * [[XMPL Library Infrastructure]]. Discusses the content of the library
 * [[How Does it Work?]] Explains how an XMPL webpage works
 
-XMPL and other libraries:
+XMPL and other libraries
 * [[XMPL with React and Angular]]. Examples of how to use React.js and Angular with XMPL
 
-Reference material:
+Reference material
 * [[Markup Reference]] (All attributes, elements, and expressions that can be used in XMPL)
-* [XMPL resource layer](https://github.com/XMPieLab/XMPL-SDK/wiki/xmpResource-Reference)
-* [XmpProvider class](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider)
+* [XMPL Resource Layer](https://github.com/XMPieLab/XMPL-SDK/wiki/xmpResource-Reference)
+* [XmpProvider Class](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider)
 * [[XMPL Syntax Converter]]
 
 ---
