@@ -1,4 +1,4 @@
-Let's go a little bit into how an XMPL page receives and updates its data and how do the HTML directives work.
+Let's go a little bit into how an **XMPL V5** page receives and updates its data and how do the HTML directives work.
 
 **Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/How-Does-it-Work).
 
