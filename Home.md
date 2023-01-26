@@ -3,7 +3,7 @@
 
 |XMPL V5 (Beta) | XMPL V3 |
 | ------------------- | ------------------- |
-| XMPL V5 is in beta. <br />Feedback is welcome! Contact [product@xmcircle.com](mailto:product@xmcircle.com) | Change to the <br />[XMPL V3 repository](https://github.com/XMPieLab/XMPL-SDK/wiki).  |
+| XMPL V5 is in beta. Feedback is welcome! <br />Contact [product@xmcircle.com](mailto:product@xmcircle.com) | Change to the <br />[XMPL V3 repository](https://github.com/XMPieLab/XMPL-SDK/wiki).  |
 <br />
 
 XMPL technology is part of the XMPie OpenXM technology stack that includes XMPL HTML, XMPL JavaScript and XMPL Rest API.
