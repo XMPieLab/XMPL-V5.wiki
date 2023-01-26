@@ -1,6 +1,6 @@
 >### XMPL V5
 
-The following **XMPL V5** tutorial will take you through the setup of the second getting started tutorial page.
+The following  XMPL V5 tutorial will take you through the setup of the second getting started tutorial page.
 
 Before you begin, you should review the [[Getting Started]] page to setup the tutorial campaign on your Circle and uProduce servers, and [[Your First Personalized Page]] to setup the content.html page.
 
