@@ -14,8 +14,6 @@ XMPL V5 works with all supported XMPL server versions. However, XMPL v. 3.5 is t
 
 There are slight differences in the syntax of the new XMPL library. Since the new library works with modern technologies, you will benefit by creating your new websites using with XMPL V5. For existing websites, we created a Syntax Converter which is helpful for adapting to the new library. The Syntax converter simply replaces the syntax part. Full migration and website testing are required by the web developer.  
 
-Please remember, this is a Beta version. Your comments and feedback are welcome. Do you want to take part in the beta? If so, contact product@xmcircle.com.
-
 If you are already familiar with XMPL, you may want to see our [[[XMPL Syntax Converter]] or quickly consult our [[Cheat Sheet for Web V5]]. Otherwise, read on.
 
 XMPL is a JavaScript library that adds personalization to your HTML page. Use the library's custom tags and attributes to add features, such as variable text and images. Show or hide various areas of the page based on the offer that you wish to make for the target recipient. Change the font, color, or any other style aspects with style variables.
