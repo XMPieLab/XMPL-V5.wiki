@@ -1,26 +1,26 @@
-The following XMPL V5 tutorial will take you through the setup of the second getting started tutorial page.
+>### XMPL V5
+
+The following **XMPL V5** tutorial will take you through the setup of the second getting started tutorial page.
 
 Before you begin, you should review the [[Getting Started]] page to setup the tutorial campaign on your Circle and uProduce servers, and [[Your First Personalized Page]] to setup the content.html page.
-
-**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Your-First-Personalized-Page).
 
 # Objectives
 
 On this page, we will complete the second page of the Getting started tutorial by:
-* Adding the XMPL-NG library to the content.html page. 
-* Adding XMPL-NG attributes to control personalized or data-driven:
+* Adding the XMPL V5 library to the content.html page. 
+* Adding XMPL V5 attributes to control personalized or data-driven:
   * Texts
   * Images
   * Styles (CSS classes)
-* Adding XMPL-NG attributes to a web form on the page so that the recipient can update the campaign database and request additional information.
-* Adding XMPL-NG tracking attributes so that Circle Analytics can report web page visits, and clicks of buttons and links on the page.
+* Adding XMPL V5 attributes to a web form on the page so that the recipient can update the campaign database and request additional information.
+* Adding XMPL V5 tracking attributes so that Circle Analytics can report web page visits, and clicks of buttons and links on the page.
 * Handling a link back to the index.html page.
 
 To start, use your favorite text or HTML editor to open the content.html file in the "web pages - start here" folder, and follow the steps outlined below. If you get stuck, or need help, the completed page can be found in the "web pages - completed" folder.
 
 # Head
 
-Copy the XMPL-NG library scripts from below and add them to the head section of the content.html file.
+Copy the XMPL V5 library scripts from below and add them to the head section of the content.html file.
 
 ````html
     <!-- XMPie XMPL library -->
@@ -155,7 +155,7 @@ If something does not work as expected, compare your file against the content.ht
 
 **Congratulations!** You have completed both pages in this tutorial. If creating a real cross media project, you would now copy or upload the completed web site to your XMPL web server.
 
-For more information about using XMPL-NG:
+For more information about using XMPL V5:
 
 * Refer to [[Webpage Personalization]] to learn more options to personalize your web pages, or 
 * Refer to [[XMPL Library Infrastructure]] to learn what xmp.min.js includes and what is in the xmpcfg.js file.
