@@ -1,10 +1,10 @@
+>### XMPL V5
+
 One method of adding new recipients to your database is by providing a registration page through which new viewers can register themselves and become recipients.
 
 The XMPL library allows you to define pages that start as anonymous pages, lacking personalization, and define in them registration forms. When a user submits a registration form, the page can redirect to a personalized page per the initial data provided by the user and the calculated data that became available. You can also stay on the same page and only alter its view to become personalized.
 
 In this entry, we will look into anonymous pages and registration forms.
-
-**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Adding-New-Recipients-through-Registration).
 
 # Anonymous Pages
 
