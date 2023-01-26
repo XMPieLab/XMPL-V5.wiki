@@ -1,6 +1,6 @@
 >XMPL V5
 
-To convert XMPL pages to the new XMPL V5 syntax, use the [Syntax Converter](https://ajax.xmcircle.com/ajax/libs/XMPL-NG/migration.zip).
+To convert XMPL V3 syntax to XMPL V5 syntax in web pages, use the [Syntax Converter](https://ajax.xmcircle.com/ajax/libs/XMPL-NG/migration.zip).
 
 ## Prerequisite
 As a prerequisite, install NodeJS version 12 or later. 
