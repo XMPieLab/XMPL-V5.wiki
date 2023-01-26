@@ -1,3 +1,5 @@
+>XMPL V5
+
 To convert XMPL pages to the new XMPL-NG version, use the [migration tool](https://ajax.xmcircle.com/ajax/libs/XMPL-NG/migration.zip).
 
 ## Prerequisite
