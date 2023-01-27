@@ -23,4 +23,4 @@ The following methods and attributes add the corporate website functionality to 
 Every time when `xmp-anonymous-controller` is used, all information inside localStorage is removed.
 
 # Conditional Rendering
-Sometimes you need to toggle the behavior based on whether the user is still anonymous or has identified. In the former case, there is no RecipientID, while in the latter there is. An example of how you can do it you can find [here](https://github.com/XMPieLab/XMPL-NG/wiki/Adding-New-Recipients-through-Registration#transitioning-an-anonymous-page-to-a-personalized-page).
+Sometimes you need to toggle the behavior based on whether the user is still anonymous or has identified. In the former case, there is no RecipientID, while in the latter there is. An example of how you can do it you can find [here](https://github.com/XMPieLab/XMPL-V5/wiki/Adding-New-Recipients-through-Registration#transitioning-an-anonymous-page-to-a-personalized-page).
