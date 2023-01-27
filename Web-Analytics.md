@@ -15,10 +15,10 @@ In this entry, we will discuss how to gather website behavior data to generate i
 The options for tracking are as follows:
 
 1. Track page entry and exit.
-2. Track success and failure to submit update, registration, and referral forms (coming soon).
-3. Track interaction with various page elements (coming soon).
+2. Track success and failure to submit update, registration, and referral forms.
+3. Track interaction with various page elements.
 
-An example page that utilized most of the tracking options is [update.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
+An example page that utilized most of the tracking options is [index.html](https://github.com/XMPieLab/XMPL-V5/blob/main/Sample%20sites/xmpl-jquery/index.html#L21).
 
 # The Basics
 
