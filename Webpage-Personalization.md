@@ -4,7 +4,7 @@ Assuming you have a project set up with a plan, that plan defines a list of ADOR
     
 In this section, we will review the types of ADORs that can be placed on a webpage and will learn how to place them.
 
-As an example, you can use the [index.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Getting%20Started%20Site/index.html) webpage of the SDK Sample Site.
+As an example, you can use the [index.html](https://github.com/XMPieLab/XMPL-V5/blob/main/Sample%20sites/xmpl-jquery/index.html) webpage of the SDK Sample Site.
 
 # Setup
 
@@ -21,7 +21,7 @@ A webpage that has been set up looks like this:
     <title>Sample Recipient Page</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <script src="./xmpcfg.js"></script>
-    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
+    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-V5/5.0/xmpl.min.js"></script>
   </head>
 
   <body>
@@ -36,7 +36,7 @@ The top div element contains the `xmp-personalized-controller` attribute. This m
 
 ```html
 <div xmp-personalized-controller>
-  Welcome <span xmp-text="xmp.r['FirstName']"></span><span xmp-text="xmp.r['LastName']"></span>! 
+  Welcome <span xmp-text="xmp.r['firstname']"></span><span xmp-text="xmp.r['lastname']"></span>! 
 <div> 
 ```
 
@@ -61,8 +61,8 @@ All personalized information should be placed in tags inside the main tag contai
 
 To place the text of an ADOR use the `xmp-text` attribute, as in the following example: 
 ```html
-<span xmp-text ="xmp.r['FirstName']"></span> <span xmp-text="xmp.r['LastName']"></span> 
-<span xmp-text="{{xmp.r['FirstName']}} {{xmp.r['LastName']}}"></span>
+<span xmp-text ="xmp.r['firstname']"></span> <span xmp-text="xmp.r['lastname']"></span> 
+<span xmp-text="{{xmp.r['firstname']}} {{xmp.r['lastname']}}"></span>
 ```  
 
 ## Variable Images  
