@@ -4,7 +4,8 @@ The XMPL library can be used with React and Angular. See a full [React example](
 
 Before you start the project download xmpcfg file from Circle and save it to:
 * Angular project `/src/assets/xmpcfg.js`.
-* React project `/public/xmpcfg.js`
+* React project `/public/xmpcfg.js`.
+
 Tutorial how to [download](https://github.com/XMPieLab/XMPL-V5/wiki/Getting-Started#2-download-the-configuration-file) config file.
 
 You can use the same syntax as Vanilla JavaScript. However, to use attributes in React set up initial values for them. Otherwise, React gives an error and doesn’t render these attributes to the DOM. To avoid this problem use: 
