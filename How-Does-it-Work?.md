@@ -15,4 +15,4 @@ The REST services provide all functionality that is available to an XMPL site. I
 
 # `xmpProvider`
 `xmpProvider` is a class in the XMPL library that provides access to the properties and methods of XMPL.
-Click [here](https://github.com/XMPieLab/XMPL-NG/wiki/XmpProvider) for more information.
+Click [here](https://github.com/XMPieLab/XMPL-V5/wiki/XmpProvider) for more information.
