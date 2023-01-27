@@ -7,16 +7,15 @@ Two methods are available:
 1. Using forms to update data with user input
 2. Automatically updating data on page load (coming soon)
 
-[update.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html) is an example of a form using XMPL. To set it up and run it refer to the [[Getting Started]] page.
+See example [here](https://github.com/XMPieLab/XMPL-V5/blob/main/Sample%20sites/xmpl-jquery/index.html#L134).
 
 # Setup
 
-Setting up a webpage that carries out updates is done in the same way as any other personalization page. Use the steps described in [Webpage Personalization](https://github.com/XMPieLab/XMPL-NG/wiki/Webpage-Personalization#setup) to set up the required JavaScript and CSS references, and to write the basic attributes.
+Setting up a webpage that carries out updates is done in the same way as any other personalization page. Use the steps described in [Webpage Personalization](https://github.com/XMPieLab/XMPL-V5/wiki/Webpage-Personalization#setup) to set up the required JavaScript and CSS references, and to write the basic attributes.
 
 The project plan is an exception. You should make sure to create write ADORs that can be associated with the elements that you wish to update. As an example, you can review the SDK Sample Campaign plan.
 
 # Updating Data through Forms
-The Sample site has a full [example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html).
 
 You can define an HTML form, let the user type in the data you wish him/her to update, and use the XMPL tags to associate write ADORs with these values and ensure they get submitted to the server. Consider the following example: 
 
@@ -24,10 +23,10 @@ You can define an HTML form, let the user type in the data you wish him/her to u
 <form xmp-update xmp-success-url="index.html"> 
   <ul> 
     <li>First Name: 
-      <input type="text" xmp-write-ador="xmp.r['First Name']"> 
+      <input type="text" xmp-write-ador="xmp.r['firstname']"> 
     </li> 
     <li>Last Name: 
-      <input type="text" xmp-write-ador="xmp.r['Last Name']"> 
+      <input type="text" xmp-write-ador="xmp.r['lastname']"> 
     </li> 
   </ul> 
   <input class="btn-primary" type="submit" value="save"> 
@@ -42,7 +41,7 @@ The form tag has two attributes:
 Input tags may be used to implement user input. To create a tie between an input field and the matching ADOR, add the `xmp-write-ador` attribute to the input element, and as its value provide an ADOR reference. For example, the following is a field that sets the First Name ADOR:  
 
 ```html
-<input type="text" xmp-write-ador="xmp.r['First Name']"> 
+<input type="text" xmp-write-ador="xmp.r['firstname']"> 
 ```
 
 Note that when you place an ADOR reference using the `xmp-write-ador`, a two-way connection is created. This means that while the page is loads, if the ADOR also has a "read" expression, the field is populated with its value. In case the value of the retrieved ADOR is empty, you can use an `xmp-default-value` attribute which will be used to define an initial value to the referred write ADOR. If you want the field to always be empty, use an ADOR that has only a written expression.    
@@ -91,8 +90,6 @@ It is possible to place other attributes on an update form:
 * **xmp-success-trigger** - triggers an email or external touchpoint to be sent when an activity completes successfully. The attribute value can be an email touchpoint ID. 
 
 * **xmp-success-js** and **xmp-failure-js** - JavaScript code (normally function calls) to run in case of success or failure to submit the form.  
-
-In the Sample site, you can find [examples](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html) how to use these attributes. 
 
 ## Submit Button Overrides
 
