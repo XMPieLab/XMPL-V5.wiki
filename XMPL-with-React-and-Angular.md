@@ -1,8 +1,11 @@
-The XMPL library can be used with React and Angular. See a full [React example](https://github.com/XMPieLab/XMPL-NG/tree/main/Sample%20sites/react) and [Angular example](https://github.com/XMPieLab/XMPL-NG/tree/main/Sample%20sites/angular).
+The XMPL library can be used with React and Angular. See a full [React example](https://github.com/XMPieLab/XMPL-V5/tree/main/Sample%20sites/xmpl-react) and [Angular example](https://github.com/XMPieLab/XMPL-V5/tree/main/Sample%20sites/xmpl-angular).
 
-# React 
+# Before 
 
-The React library can be used with the XMPL library. To work with the React application inside public/index.html, add to the head **xmpcfg.js** and **xmpl.min.js**. The xmpcfg.js file should be initialized first, the second - XMPL library.
+Before you start the project download xmpcfg file from Circle and save it to:
+* Angular project `/src/assets/xmpcfg.js`.
+* React project `/public/xmpcfg.js`
+Tutorial how to [download](https://github.com/XMPieLab/XMPL-V5/wiki/Getting-Started#2-download-the-configuration-file) config file.
 
 You can use the same syntax as Vanilla JavaScript. However, to use attributes in React set up initial values for them. Otherwise, React gives an error and doesn’t render these attributes to the DOM. To avoid this problem use: 
 ```html
@@ -19,7 +22,7 @@ const useXmpl = () => {
 ```
 To update data from the XMPL library in React, you can create a custom hook. Every time HTML renders, xmpProvider will do another render and bind the new value. Add this hook to each component that uses the XMPL library. 
 
-See [code example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/utils.js).
+See [code example](https://github.com/XMPieLab/XMPL-V5/blob/main/Sample%20sites/xmpl-react/src/helpers/utils.js).
 
 
 ### Success and fail handler  
@@ -43,7 +46,6 @@ window.handleError = function () {
   window.location.pathname = "/failure"; 
 }; 
 ```
-See [code example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/ProfileInformationXMPLAndJS.js). 
 
 ### Using XMPL library with React syntax 
 
@@ -51,14 +53,14 @@ In order to get data from the API you can use the **getAdorValues** method from 
 Inside useEffect create an API call to get ADOR values. When data is ready you can get ADOR values from the `window.xmpProvider.store.xmp.r` object.
 ```javascript
 const xmpReady = () => { 
-  setFirstName(window.xmpProvider.store.xmp.r.FirstName); 
-  setLastName(window.xmpProvider.store.xmp.r.LastName); 
+  setFirstName(window.xmpProvider.store.xmp.r.firstname); 
+  setLastName(window.xmpProvider.store.xmp.r.lastname); 
 }; 
  
 useEffect(() => { 
   const accessToken = localStorage.getItem("serviceToken"); 
   const recipientID = localStorage.getItem("xmpRecipientID"); 
-  const adorList = ["FirstName", "LastName"]; 
+  const adorList = ["firstname", "lastname"]; 
   window.xmpProvider.api 
    .getAdorValues(accessToken, recipientID, true, adorList, [], false) 
    .then(xmpReady); 
@@ -74,7 +76,6 @@ When you get data from the API response, you can save this value to the state an
   </div> 
 </div> 
 ```
-See [code example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/react/src/pages/ProfileInformation.js).
 
 # Angular 
 
@@ -92,7 +93,7 @@ When some changes take place, we wait 100 milliseconds and then run the render. 
       .subscribe(() => (window as any).xmpProvider.bind(document.body).render()); 
   } 
 ```
-See [code example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/angular/src/app/app.component.ts).
+See [code example](https://github.com/XMPieLab/XMPL-V5/blob/main/Sample%20sites/xmpl-angular/src/app/app.component.ts).
 
 ### Attribute syntax 
 
@@ -112,7 +113,7 @@ ngOnInit(): void {
 
 getRecipientAdors() { 
   const accessToken = localStorage.getItem('serviceToken'); 
-  const adorList = ['FirstName', 'LastName']; 
+  const adorList = ['firstname', 'lastname']; 
   (window as any).xmpProvider.api.getAdorValues(accessToken, this.rid, true, adorList, [], false) 
       .then(this.xmpReady) 
 } 
@@ -126,8 +127,8 @@ get lastName() {
 } 
 
 xmpReady = () => { 
-  this._lastName = (window as any).xmpProvider.store.xmp.r.LastName; 
-  this._firstName = (window as any).xmpProvider.store.xmp.r.FirstName; 
+  this._lastName = (window as any).xmpProvider.store.xmp.r.lastname; 
+  this._firstName = (window as any).xmpProvider.store.xmp.r.firstname; 
 } 
 ```
  
@@ -141,4 +142,3 @@ When you get data from the API response, you can save the value to properties an
   </div> 
 </div>
 ```
-See [code example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/angular/src/app/pages/update-with-angular-syntax-personalized-page/update-with-angular-syntax-personalized-page.component.ts).
