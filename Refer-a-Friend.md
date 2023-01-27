@@ -38,7 +38,7 @@ The form tag contains the following attributes:
 1. `xmp-refer` - marks this form as a refer form. When submitted, the values in the form, together with their respective ADOR references, are collected and a new referred recipient is created.
 2. `xmp-success-url` - similarly to other forms, the `xmp-success-url` attribute can be used to define a redirection URL once the form is submitted. This attribute is optional.
 
-All other attributes that are common for XMPL forms are available in the [Updating Recipient Data](https://github.com/XMPieLab/XMPL-NG/wiki/Updating-Recipient-Data#other-attributes) page. 
+All other attributes that are common for XMPL forms are available in the [Updating Recipient Data](https://github.com/XMPieLab/XMPL-V5/wiki/Updating-Recipient-Data#other-attributes) page. 
 
 Similar to other forms, the association between ADORs and form fields is carried out using `xmp-write-ador`. However, there is a critical difference. The reference to a referred recipient uses `xmp.referredRecipient[XXXXX]` instead of `xmp.r[XXXXX]`. This is because we want to affect the *referred recipient* data and not the *viewing recipient* data. This isolation allows us to use both entities on the same page, as we will see later when defining reference thank you pages. 
 
