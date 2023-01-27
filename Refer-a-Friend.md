@@ -56,8 +56,6 @@ When navigating to another page after submitting the form, the referred recipien
 
 This allows you to create a thank you page.
 
-The following is an extract from this page. It is important to note that this page is redirected from the [rerferFriend.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/rerferFriend.html) page and does not contain any form whatsoever:
-
 ````html
 <body xmp-personalized-controller>
   <div class="section-title">
