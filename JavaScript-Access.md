@@ -8,7 +8,6 @@ Calling the services from your code is a simple matter of including the `xmpReso
 
 XMPL provides simple access to the XMPL methods. To access these methods use the `xmpProvider` global variable.
 
-You can see an example [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-js-syntax.html).
 ````javascript
 <script>
 
