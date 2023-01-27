@@ -32,8 +32,6 @@ The value of the attribute should be either one of the following:
 2. A comma-separated list of touchpoint IDs, for example, "E1,E2". This will cause all emails with the IDs to be sent.
 3. The ID or IDs can be not of touchpoints, but rather of email configurations, which are defined by xmp-email elements. We will discuss this later (coming soon).
 
-See [example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-and-js-syntax.html).
-
 # Customizing the Email Touchpoints
 Coming soon
 
