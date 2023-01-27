@@ -45,8 +45,6 @@ In the above example:
 - XMPie.PDF.P1 is the name of the automatic ADOR created for that touchpoint.
 - P1 is the friendly ID of the PDF on Demand touchpoint in your Circle project.
 
-You can check example of use [here.](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/personalized-page.html)
-
 # Executing the PDF on Demand Link
 
 On clicking the PDF on Demand link the PDF will be available for viewing. 
