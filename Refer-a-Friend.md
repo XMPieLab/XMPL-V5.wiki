@@ -7,7 +7,6 @@ You do this by creating a "refer" form on a webpage. The refer form functionalit
 XMPL isolates the recipient data from the referred recipient data, so you can use both in the same page.
 
 The following section discusses the creation of "refer" forms and what can be done with them.    
-To see an example of a refer form, click [here](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/personalized-page.html).
 
 # Set Up a Refer Form
 
@@ -19,14 +18,14 @@ The following is an example of a simple refer form:
   <div class="form__section">
     <div class="form__group-title">First Name:</div>
     <div class="form__group">
-      <input class="input__element" type="text" size="30" xmp-write-ador="xmp.referredRecipient['FirstName']" />
+      <input class="input__element" type="text" size="30" xmp-write-ador="xmp.referredRecipient['firstname']" />
     </div>
   </div>
 
   <div class="form__section">
     <div class="form__group-title">Last Name:</div>
     <div class="form__group">
-       <input class="input__element" type="text" size="30" xmp-write-ador="xmp.referredRecipient['LastName']" />
+       <input class="input__element" type="text" size="30" xmp-write-ador="xmp.referredRecipient['lastname']" />
      </div>
    </div>     		
    <button class="btn btn__primary" type="submit">
@@ -55,7 +54,7 @@ At this point, you can either choose to stay on the same page, transition to a "
 
 When navigating to another page after submitting the form, the referred recipient ID is saved in a cookie and transferred to the next page. This means that if the next page contains any references to the referred recipient's ADORs, they will be loaded with data once the page loads, similarly to how recipient data is loaded in a personalized page.
 
-This allows you to create a thank you page. You can see an example in [thanksRefer.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/thanksRefer.html).
+This allows you to create a thank you page.
 
 The following is an extract from this page. It is important to note that this page is redirected from the [rerferFriend.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/rerferFriend.html) page and does not contain any form whatsoever:
 
@@ -64,10 +63,10 @@ The following is an extract from this page. It is important to note that this pa
   <div class="section-title">
     <p>
       <span id="firstName">
-        <span xmp-text="Thanks {{xmp.r['FirstName']}}. "></span>
+        <span xmp-text="Thanks {{xmp.r['firstname']}}. "></span>
       </span>
       <span id="referredRecipient">
-        <span xmp-text="We will be with {{xmp.referredRecipient['FirstName']}} {{xmp.referredRecipient['LastName']}} soon."></span>
+        <span xmp-text="We will be with {{xmp.referredRecipient['firstname']}} {{xmp.referredRecipient['lastname']}} soon."></span>
       </span>
     </p>
   </div>
@@ -104,7 +103,7 @@ The code sample below shows a simple example:
     <title>Refer a friend</title>
     <!-- XMPie XMPL library -->
     <script src="./xmpcfg.js"></script>
-    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
+    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-V5/5.0/xmpl.min.js"></script>
 </head>
 <body xmp-personalized-controller xmp-cloak xmp-tracking-page-name="Refer">
     <h2>Thanks, <span xmp-text="xmp.r.firstName"></span>!</h2>
