@@ -54,7 +54,7 @@ The file stores information about attributes that are not yet supported, which a
 </tbody>
 ````
 **Notes:**
-* Check what script to include in the head. You can find more information [here](https://github.com/XMPieLab/XMPL-NG/wiki/Cheat-Sheet-for-Web#head).
+* Check what script to include in the head. You can find more information [here](https://github.com/XMPieLab/XMPL-V5/wiki/Cheat-Sheet-for-Web-%28V5%29).
 * The Syntax Converter does not delete unneeded code.
 
 ### Single file
