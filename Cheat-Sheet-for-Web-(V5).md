@@ -13,7 +13,7 @@ Add the following references to your HTML file, the XMPL library JavaScript and 
 <head>
     <!-- XMPie XMPL library -->
     <script src="./xmpcfg.js"></script>
-    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
+    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-V5/5.0/xmpl.min.js"></script>
 </head>
 ````
 The first link includes the `xmpcfg.js` file that was downloaded from Circle. This file includes the connection data for the project. XMPL uses it to connect to the XMPL server and fetch the particular project data. 
