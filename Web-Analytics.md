@@ -26,10 +26,10 @@ To set up tracking for an XMPL page you must start with defining an `xmp-trackin
 
 The value of `xmp-tracking-page-name` should be a meaningful name. You can use the webpage file name, or any logical name that would indicate its functionality in a report.    
 
-For example, in [update.html](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/update-profile-xmpl-syntax.html) the name "Update Profile XMPL jquery" is used:
+For example, in [index.html](https://github.com/XMPieLab/XMPL-V5/blob/main/Sample%20sites/xmpl-jquery/index.html#L21) the name "Landing Page" is used:
  
 ```html
-<div xmp-personalized-controller xmp-tracking-page-name="Update Profile XMPL jquery" xmp-cloak></div> 
+<div xmp-personalized-controller xmp-tracking-page-name="Landing Page" xmp-cloak></div> 
 ```
 
 The tracking page name will be used as the page name parameter for all tracking activity that occurs on the page.  
