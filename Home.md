@@ -7,9 +7,8 @@
 | ------------------- | ------------------- |
 |You're currently viewing XMPL V5.<br/> <br/>**Note:** XMPL V5 is in beta. Feedback is welcome! <br />Contact [product@xmcircle.com](mailto:product@xmcircle.com) | Go to [XMPL V3](https://github.com/XMPieLab/XMPL-SDK/wiki).<br/><br/><br/><br/>  |
 
-<br />
-XMPL technology is part of the XMPie OpenXM technology stack which includes XMPL HTML, XMPL JavaScript and the XMPL Rest API. 
 
+XMPL technology is part of the XMPie OpenXM technology stack which includes XMPL HTML, XMPL JavaScript and the XMPL Rest API. 
 
 The main benefit of XMPL V5 is that this library can work in any Javascript library including Angular and React.
 
