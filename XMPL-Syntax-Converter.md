@@ -58,11 +58,5 @@ The log file stores information about attributes that are not yet supported, whi
 * Check what script to include in the head. You can find more information [here](https://github.com/XMPieLab/XMPL-V5/wiki/Cheat-Sheet-for-Web-%28V5%29).
 * The Syntax Converter does not delete unneeded code.
 
-### Single file
-In the command line insert `node migrate.js [[Path\to\the\file]]`.
-
-### Folder
-In the command line insert `node migrate.js [[Path\to\the\folder]]`.
-
 ## Tutorial 
 [Here is a tutorial video](https://campus.xmpie.com/Tutorial/XMPL-NG-Migration-Tool) that demonstrates the use of the Syntax Converter.
