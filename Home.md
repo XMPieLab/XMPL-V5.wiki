@@ -10,6 +10,7 @@
 <br />
 XMPL technology is part of the XMPie OpenXM technology stack which includes XMPL HTML, XMPL JavaScript and the XMPL Rest API. 
 
+
 The main benefit of XMPL V5 is that this library can work in any Javascript library including Angular and React.
 
 XMPL V5 works with all supported XMPL server versions. However, XMPL v. 3.5 is the latest and recommended version. Please contact [XMPie Support](mailto:support@xmpie.com) to upgrade if you are on an earlier version.
