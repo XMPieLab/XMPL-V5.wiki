@@ -54,7 +54,7 @@ The library communicates with the XMPie campaign via an XMPL server. The server 
 * [[XMPL Library Infrastructure]]. Discusses the content of the library
 * [[How Does it Work?]] Explains how an XMPL webpage works
 
-### XMPL and other libraries
+### XMPL with other libraries
 * [[XMPL with React and Angular]]. Examples of how to use React.js and Angular with XMPL
 
 ### Reference material
