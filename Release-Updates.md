@@ -3,4 +3,5 @@
 ### January 22, 2023
 
 Released: XMPL V5 is now available in beta. 
-Feedback is welcome! Contact product@xmcircle.com for questions.
+
+The main benefit is that this library works in any Javascript library including Angular and React. Since it's in beta, your feedback is welcome! Contact [product@xmcircle.com](mailto:product@xmcircle.com).
