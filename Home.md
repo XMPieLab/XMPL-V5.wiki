@@ -12,7 +12,7 @@ XMPL technology is part of the XMPie OpenXM technology stack which includes XMPL
 
 The **main benefit of XMPL V5** is that this library can work in any Javascript library including Angular and React.
 
-XMPL V5 works with all XMPL server V3.3 and later. However, XMPL V3.5 is currently the latest and recommended version. Please contact [XMPie Support](mailto:support@xmpie.com) to upgrade if you are on an earlier version.
+XMPL V5 works with XMPL server V3.3 and later. However, XMPL V3.5 is currently the latest and recommended version. Please contact [XMPie Support](mailto:support@xmpie.com) to upgrade if you are on an earlier version.
 
 There are slight differences in the syntax of the new XMPL library. Since the new library works with modern technologies, you will benefit by creating your new websites using XMPL V5. For existing websites, we created a Syntax Converter which is helpful for adapting to the new library. The Syntax Converter simply replaces the syntax part. Full conversion and website testing are required by the web developer.  
 
