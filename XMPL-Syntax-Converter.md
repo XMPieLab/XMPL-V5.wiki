@@ -31,22 +31,22 @@ To convert XMPL V3 syntax to XMPL V5 syntax in existing websites:
    To do so, use the `npm install` command.
 3. Choose the file or folder that you want to convert, and copy its path. **Note! The files and folder path mustn't contain spaces.**
 4. On the command line, where the migrate.js file is located, type:
- `node migrate.js --input [[Path to file/folder that you want to update to the new version]] --output [[Path to the folder where will be located the new version]]`.
-5. When the conversion is complete, in a folder, which was added in --output flag, you can find copies of files with the new syntax. 
+ `node migrate.js --input [[Path to file/folder that you want to convert to the new version]] --output [[Path to the folder where the new files will be located]]`.
+5. When the conversion is complete, the output folder will contain files with the new syntax. 
 6. In this folder a **log.txt** file is created containing information about the files that were converted. Example of a log file:
 ````html
 D:\{{path to the file}}\page.html
 <!-- ==========================================================
 xmp-repeat
 xmp-text-asset
-not yet supported in version 4.0
+not yet supported in version 5.0
 * ==========================================================  -->
 ````
 The log file stores information about attributes that are not yet supported, which appear as comments.
 
 ````html
 <tbody>
-<!--xmp-repeat not yet supported in version 4.0-->
+<!--xmp-repeat not yet supported in version 5.0-->
   <tr xmp-repeat="item in xmp.r['Table']">
 	<td>{{item['FirstName']}}</td>
 	<td>{{item['LastName']}}</td>
