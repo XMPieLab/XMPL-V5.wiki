@@ -21,12 +21,12 @@ The Syntax Converter makes the following changes to the HTML page:
     `<p><span xmp-text="{{xmp.r['FirstName']}}"></span></p>`
 
 2. Changes the XMPL library to the new version.
-3. Adds comments as to which attribute are not yet supported.
+3. Adds comments as to which attributes are not yet supported.
 4. Moves the link to xmpcfg.js up to the library link. 
 
 ## How to use the Syntax Converter
 To convert XMPL V3 syntax to XMPL V5 syntax in existing websites:
-1. Locate the folder where the migrate.js file is located.
+1. Create a folder and place in it the migrate.js file.
 2. Install dependencies from the **package.json** file.
    To do so use the `npm install` command.
 3. Choose the file or folder that you want to convert, and copy its path. **Note! The files and folders path mustn't contain spaces.**
