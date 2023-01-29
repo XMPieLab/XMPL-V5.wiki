@@ -28,9 +28,10 @@ The Syntax Converter makes the following changes to the HTML page:
 To convert XMPL V3 syntax to XMPL V5 syntax in existing websites:
 1. Create a folder and place in it the migrate.js file.
 2. Install dependencies from the **package.json** file.
-   To do so use the `npm install` command.
-3. Choose the file or folder that you want to convert, and copy its path. **Note! The files and folders path mustn't contain spaces.**
-4. On the command line, where the migrate.js file is located, type `node migrate.js --input [[Path to file/folder that you want to update to the new version]] --output [[Path to the folder where will be located the new version]]`.
+   To do so, use the `npm install` command.
+3. Choose the file or folder that you want to convert, and copy its path. **Note! The files and folder path mustn't contain spaces.**
+4. On the command line, where the migrate.js file is located, type:
+ `node migrate.js --input [[Path to file/folder that you want to update to the new version]] --output [[Path to the folder where will be located the new version]]`.
 5. When the conversion is complete, in a folder, which was added in --output flag, you can find copies of files with the new syntax. 
 6. In this folder a **log.txt** file is created containing information about the files that were converted. Example of a log file:
 ````html
