@@ -1,10 +1,10 @@
+>### XMPL V5
+
 You can have the XMPie system send emails as a response to events that occur on your XMPL webpage. For example, when a person submits a registration form you can trigger an email that will be sent to your site administrator; or you can send a thank you email when someone submits a refer-a-friend form, to thank them for recommending the site to their friend.
 
 To trigger an email to be sent as a result of success in submitting a form, you would use an `xmp-success-trigger` attribute on your XMPL form element (be it `xmp-update` or `xmp-register` form). Use the `xmp-clicked-triggered-email` attribute on any clickable HTML element, to send an email when the element is clicked.
 
 The following sections explain the attribute values and setup.
-
-**Note:** You are currently viewing the XMPL-NG wiki. If you wish to visit the XMPL-Legacy wiki, click [here](https://github.com/XMPieLab/XMPL-SDK/wiki/Triggered-Emails).
 
 # Initial Setup
 
