@@ -21,7 +21,7 @@ The Syntax Converter makes the following changes to the HTML page:
     `<p><span xmp-text="{{xmp.r['FirstName']}}"></span></p>`
 
 2. Changes the XMPL library to the new version.
-3. Adds comments as to which attribute is not yet supported.
+3. Adds comments as to which attribute are not yet supported.
 4. Moves the link to xmpcfg.js up to the library link. 
 
 ## How to use the Syntax Converter
@@ -41,7 +41,7 @@ xmp-text-asset
 not yet supported in version 4.0
 * ==========================================================  -->
 ````
-The file stores information about attributes that are not yet supported, which appear as comments.
+The log file stores information about attributes that are not yet supported, which appear as comments.
 
 ````html
 <tbody>
