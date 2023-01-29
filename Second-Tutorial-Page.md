@@ -25,7 +25,7 @@ Copy the XMPL V5 library scripts from below and add them to the head section of 
 ````html
     <!-- XMPie XMPL library -->
     <script src="./xmpcfg.js"></script>
-    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
+    <script src="https://ajax.xmcircle.com/ajax/libs/XMPL-V5/5.0/xmpl.min.js"></script>
 ````
 
 # Body
