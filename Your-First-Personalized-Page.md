@@ -46,7 +46,7 @@ It is necessary to define the files in the head section. Your head element shoul
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<!-- XMPie XMPL library -->
 		<script src="./xmpcfg.js"></script>
-		<script src="https://ajax.xmcircle.com/ajax/libs/XMPL-NG/4.1/xmpl.min.js"></script>
+		<script src="https://ajax.xmcircle.com/ajax/libs/XMPL-V5/5.0/xmpl.min.js"></script>
 	</head>
 ````
 
