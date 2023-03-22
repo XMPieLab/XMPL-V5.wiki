@@ -94,7 +94,7 @@ xmp-show="xmp.r.showThanks"
 On line 71 you will find a web form element.
 
 #### 1. Form type attribute
-Copy the attribute below and add"; to the end of the opening form element:
+Copy the attribute below and add it to the end of the opening form element:
 ````html
 xmp-update
 ````
