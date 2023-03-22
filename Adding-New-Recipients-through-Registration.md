@@ -25,8 +25,6 @@ The body tag for an anonymous page:
 </body> 
 ````
 
-As an example, you can review the [registration sample](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/registration.html).
-
 Once you set up a page to be an anonymous page, it means that it does not initially load data. You can still use all personalization tags, wherever it makes sense. For example, you can create a registration form, as we will soon, and use the same ADOR references as you did with the update form, to indicate which fields should be used to create the initial values for a recipient.
 
 Later in this entry, we will also review how to create a transition on the same page from an anonymous state to a personalized state, once registration is complete.
@@ -44,8 +42,6 @@ To save data about user between anonymous and personalized page you must use `xm
 ````
 
 A common paradigm for using anonymous pages for which there is support in the XMPL HTML tags and attributes is a registration page. As part of your site, you can create a page that has a registration form. A page visitor can fill in this form and thus be added to your customer database. You can later complete the experience by redirecting to a personalized page or adding a transition to the page itself.  
-
-See Sample site [example](https://github.com/XMPieLab/XMPL-NG/blob/main/Sample%20sites/jquery/pages/registration.html).
 
 We will start with defining such a form. Assuming that we have the `xmp-anonymous-controller` value set up, it is quite simple. Consider the following example of such a form: 
 
