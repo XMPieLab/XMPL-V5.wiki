@@ -210,13 +210,13 @@ Contact [product@xmcircle](mailto:product@xmcircle) if you need this attribute.
 
 # Email
 
-Email sending may be triggered by placing the `xmp-clicked-triggered-email` attribute on areas where a click triggers the sending of an email, as well as defining `xmp-success-trigger` on the form/page controller. The attributes below control email sending.
+Email sending may be triggered by placing the `xmp-clicked-trigger` attribute on areas where a click triggers the sending of an email, as well as defining `xmp-success-trigger` on the form/page controller. The attributes below control email sending.
 
 ### xmp-email
 
 Contact [product@xmcircle](mailto:product@xmcircle) if you need this attribute.
 
-### xmp-clicked-triggered-email
+### xmp-clicked-trigger
 
 Depricated
 
