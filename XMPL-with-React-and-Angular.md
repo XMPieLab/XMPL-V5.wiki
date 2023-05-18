@@ -1,88 +1,17 @@
 >### XMPL V5
 
-The XMPL library can be used with React and Angular. See a full [React example](https://github.com/XMPieLab/XMPL-V5/tree/main/Sample%20sites/xmpl-react) and [Angular example](https://github.com/XMPieLab/XMPL-V5/tree/main/Sample%20sites/xmpl-angular).
+The XMPL library can be used with Angular. See a full [Angular example](https://github.com/XMPieLab/XMPL-V5/tree/main/Sample%20sites/xmpl-angular).
 
 # Before 
 
-Before you start the project download xmpcfg file from Circle and save it to:
-* Angular project `/src/assets/xmpcfg.js`.
-* React project `/public/xmpcfg.js`.
+Before you start the project download xmpcfg file from Circle and save it to:  
+
+`/src/assets/xmpcfg.js`.
 
 Tutorial how to [download](https://github.com/XMPieLab/XMPL-V5/wiki/Getting-Started#2-download-the-configuration-file) config file.
 
-You can use the same syntax as Vanilla JavaScript. However, to use attributes in React set up initial values for them. Otherwise, React gives an error and doesn’t render these attributes to the DOM. To avoid this problem use: 
-```html
-<div xmp-personalized-controller={""}></div> 
-```
 
-### Bind xmpl element to DOM  
-```javascript
-const useXmpl = () => { 
- return useEffect(() => { 
-  window.xmpProvider.bind(document.body).render() 
-  }) 
-} 
-```
-To update data from the XMPL library in React, you can create a custom hook. Every time HTML renders, xmpProvider will do another render and bind the new value. Add this hook to each component that uses the XMPL library. 
-
-See [code example](https://github.com/XMPieLab/XMPL-V5/blob/main/Sample%20sites/xmpl-react/src/helpers/utils.js).
-
-
-### Success and fail handler  
-
-To handle the success or failure function, after an action initialize the global function, which will be called on success or failure. 
-```html
-<form 
-  xmp-update={''} 
-  xmp-success-js={'handleSuccess()'} 
-  xmp-failure-js={'handleError()'} 
-></form> 
-```
-```javascript
-window.handleSuccess = function () { 
-  alert("Success"); 
-  window.location.pathname = "/success-update"; 
-}; 
-
-window.handleError = function () { 
-  alert("Error"); 
-  window.location.pathname = "/failure"; 
-}; 
-```
-
-### Using XMPL library with React syntax 
-
-In order to get data from the API you can use the **getAdorValues** method from the API in xmpProvider. 
-Inside useEffect create an API call to get ADOR values. When data is ready you can get ADOR values from the `window.xmpProvider.store.xmp.r` object.
-```javascript
-const xmpReady = () => { 
-  setFirstName(window.xmpProvider.store.xmp.r.firstname); 
-  setLastName(window.xmpProvider.store.xmp.r.lastname); 
-}; 
- 
-useEffect(() => { 
-  const accessToken = localStorage.getItem("serviceToken"); 
-  const recipientID = localStorage.getItem("xmpRecipientID"); 
-  const adorList = ["firstname", "lastname"]; 
-  window.xmpProvider.api 
-   .getAdorValues(accessToken, recipientID, true, adorList, [], false) 
-   .then(xmpReady); 
-}, []); 
-```
-
-When you get data from the API response, you can save this value to the state and use it inside React render. 
-```html
-<div className='form__section'> 
-  <div className='form__group-title'>First Name:</div> 
-  <div className='form__group'> 
-    <span>{firstName}</span> 
-  </div> 
-</div> 
-```
-
-# Angular 
-
-The Angular library can be used with the XMPL library. To work with the React application inside public/index.html, add to the head **xmpcfg.js** and **xmpl.min.js**. The xmpcfg.js file should be initialized first, the second - XMPL library.
+The Angular library can be used with the XMPL library. To work with the Angular application inside public/index.html, add to the head **xmpcfg.js** and **xmpl.min.js**. The xmpcfg.js file should be initialized first, the second - XMPL library.
 
 ### Bind XMPL element to DOM 
 
