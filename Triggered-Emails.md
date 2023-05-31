@@ -31,6 +31,3 @@ The value of the attribute should be either one of the following:
 1. A single ID of a touchpoint, for example, "E1". Touchpoint ID  with this id will be sent.
 2. A comma-separated list of touchpoint IDs, for example, "E1,E2". This will cause all emails with the IDs to be sent.
 3. The ID or IDs can be not of touchpoints, but rather of email configurations, which are defined by xmp-email elements. We will discuss this later (coming soon).
-
-# Shared Email Configurations
-Coming soon
