@@ -291,10 +291,10 @@ When using the XMPL controllers, anonymous or personalized, the initial login or
 
 ### xmp-update-on-page-load
 
-You may want to update values for a recipient as soon as the page loads. To do this, define `xmp-update-on-page-load` elements. For example:
+You may want to update values for a recipient as soon as the page loads. To do this, define `xmp-update-on-page-load` attribute. For example:
 
 ````html
-<xmp-update-on-page-load xmp-ador="xmp.r['Visited']" xmp-value="1"/>
+<div xmp-update-on-page-load xmp-ador="xmp.r['Visited']" xmp-value="1"></div>
 ````
 The example saves the value `1` to the `Visited` ADOR. 
 
