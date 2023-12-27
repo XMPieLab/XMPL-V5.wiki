@@ -19,6 +19,7 @@ There are slight differences in the syntax of the new XMPL library. Since the ne
 If you are familiar with XMPL V3, see the [[XMPL Syntax Converter]] or consult the [[Cheat Sheet for Web (V5)]]. Otherwise, read on.
 
 XMPL is a JavaScript library that adds personalization to your HTML page. Use the library's custom tags and attributes to add features, such as variable text and images. Show or hide various areas of the page based on the offer that you wish to make for the target recipient. Change the font, color, or any other style aspects with style variables.
+>Important: XMPL websites are hosted on the XMPL web server, a publicly accessible server via the internet. Therefore, any static files (HTML, PDF, images, etc.) which you upload as part of your website are also publicly accessible. It is highly recommended that you do not store confidential or sensitive files on the XMPL server.
 
 Additional features that the library supports include:
 
