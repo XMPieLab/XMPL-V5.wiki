@@ -102,10 +102,10 @@ Note that "1" indicates no tracking and it is not a customizable value.
 ````
 
 
-#### XMPie RURL
+#### Web ADORs
 
 ````html
-<a xmp-href="{{xmp.r.XMPieRURL}}">Visit the website</a>
+<a xmp-href="{{xmp.r['XMPie.Web.W1']}}">Visit the website</a>
 ````
 
 #### Email Footer (for anti-spam legislation e.g. CAN SPAM act)
