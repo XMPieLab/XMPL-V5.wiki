@@ -32,10 +32,10 @@ Open the ***src/index.js*** file in the root directory of the example project an
 const root = ReactDOM.createRoot(document.getElementById('root'));
 var xmpcfg = {
     access: {
-        accessToken: 'bdbd5a21-d496-4e2c-bb22-11448af05f87_bbe47f06-1c85-4f2c-a49f-11f37fd69b71_603ec87f7e2d41d59837769974b25b5a',
-        url: 'http://xmpl02.xmpie.net/XMPieXMPL_REST_API',
-        circleProjectID: 'bbe47f06-1c85-4f2c-a49f-11f37fd69b71',
-        circleProjectName: 'sample'
+        accessToken: '{{ACCESS_TOKEN}}',
+        url: '{{URL}}',
+        circleProjectID: '{{CIRCLE_PROJECT_ID}}',
+        circleProjectName: '{{CIRCLE_PROJECT_NAME}}'
     }
 };
 root.render(
@@ -55,10 +55,10 @@ Wrap the ***App*** component with the ***XmplProvider*** and pass in the ***xmpc
 ````javascript
 var xmpcfg = {
     access: {
-        accessToken: 'bdbd5a21-d496-4e2c-bb22-11448af05f87_bbe47f06-1c85-4f2c-a49f-11f37fd69b71_603ec87f7e2d41d59837769974b25b5a',
-        url: 'http://xmpl02.xmpie.net/XMPieXMPL_REST_API',
-        circleProjectID: 'bbe47f06-1c85-4f2c-a49f-11f37fd69b71',
-        circleProjectName: 'sample'
+        accessToken: '{{ACCESS_TOKEN}}',
+        url: '{{URL}}',
+        circleProjectID: '{{CIRCLE_PROJECT_ID}}',
+        circleProjectName: '{{CIRCLE_PROJECT_NAME}}'
     }
 };
 root.render(
