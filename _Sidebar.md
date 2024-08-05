@@ -2,8 +2,6 @@
 ![](https://cdn1.iconfinder.com/data/icons/hawcons/32/698627-icon-111-search-24.png)**
 
 
-![XMPL V5 beta](https://help.xmpie.com/images/XMPL-V5.png)
-
 ## XMPL V5
 
 **[Release Updates (22-Jan-2023)](https://github.com/XMPieLab/XMPL-NG/wiki/Release-Updates)**
