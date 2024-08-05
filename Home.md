@@ -3,7 +3,7 @@
 ### Welcome to XMPL V5
 <br />
  
-|XMPL V5 (Beta) | XMPL V3 |
+|XMPL V5 | XMPL V3 |
 | ------------------- | ------------------- |
 |You're currently viewing XMPL V5.<br/> Feedback is welcome! <br />Contact [product@xmcircle.com](mailto:product@xmcircle.com) | Go to [XMPL V3](https://github.com/XMPieLab/XMPL-SDK/wiki).<br/><br/><br/><br/>  |
 
