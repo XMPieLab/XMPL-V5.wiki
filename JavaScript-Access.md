@@ -59,6 +59,14 @@ XMPL provides simple access to the XMPL methods. To access these methods use the
           .then(setAdorsValue)
       })
 
+      $(' #form2 ').submit(function (event) {
+        event.preventDefault();
+        const confirm = $("#ConfirmInput").val(),
+        if (confirm) {
+          window.location.href = "page2.html"; 
+        }
+      })
+
     });
   </script>
 ....
