@@ -194,11 +194,15 @@ For more information about Web Analytics and the referral source and media param
 </form> 
 ````
 
-Radio buttons get a slightly different form:
+Radio buttons and checkboxes get a slightly different form:
 ````html
 <input type="radio" value="Sports" name="game" xmp-write-ador="xmp.r.MyAdor">Sports <br/>
 <input type="radio" value="Pickup" name="game" xmp-write-ador="xmp.r.MyAdor">Pickup <br/>
 <input type="radio" value="Antique" name="game" xmp-write-ador="xmp.r.MyAdor">Antique <br/>
+
+<input type="checkbox” name="enabled” xmp-write-ador=“xmp.r.MyAdor” xmp-true-value=“1” xmp-false-value=“0”>
+<input type="checkbox” name="enabled” xmp-write-ador=“xmp.r.MyAdor” xmp-true-value=“true” xmp-false-value=“false”>
+<input type="checkbox” name="enabled” xmp-write-ador=“xmp.r.MyAdor” xmp-true-value=“True” xmp-false-value=“False”>
 ````
 # Self Registration (GURL)
 The self registration requires an `xmp-anonymous-controller`:
