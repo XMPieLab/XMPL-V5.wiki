@@ -44,6 +44,50 @@ Similar to other forms, the association between ADORs and form fields is carried
 
 Other than this, ADOR usage is the same. The name of the ADOR should be provided, and it should refer to a written ADOR in the plan.
 
+# Adding a Password for the Referred Recipient (When Authentication Is Required) 
+
+If your campaign/site requires recipient authentication (login), the referred recipient must be created with a password so they can sign in later. 
+
+To do that, add a password input to the refer form that writes into the special ADOR: 
+
+`xmp.referredRecipient['XMPie.Web.NewPassword']`
+
+````html
+<form xmp-refer xmp-success-url="success.html">
+  <div class="form__section">
+    <div class="form__group-title">First Name:</div>
+    <div class="form__group">
+      <input class="input__element" type="text" size="30"
+             xmp-write-ador="xmp.referredRecipient['firstname']" />
+    </div>
+  </div>
+
+  <div class="form__section">
+    <div class="form__group-title">Last Name:</div>
+    <div class="form__group">
+      <input class="input__element" type="text" size="30"
+             xmp-write-ador="xmp.referredRecipient['lastname']" />
+    </div>
+  </div>
+
+  <!-- Required only when authentication is required -->
+  <div class="form__section">
+    <div class="form__group-title">Password:</div>
+    <div class="form__group">
+      <input class="input__element" type="password" size="30"
+             xmp-write-ador="xmp.referredRecipient['XMPie.Web.NewPassword']" />
+    </div>
+  </div>
+
+  <button class="btn btn__primary" type="submit">
+    <span class="btn__content">Save</span>
+  </button>
+</form>
+````
+
+* Use this password field when your experience requires the recipient to log in / authenticate.
+* If authentication is not required, you can omit this field entirely. 
+
 # Post Submit Behavior
 
 Once the form is submitted using a plain submit button, the XMPL infrastructure sends a recipient addition request to the XMPL server. This is very similar to how registration works. An addition request about the referred recipient is saved in `xmp.referredRecipient`. In addition, the referred recipient ID is saved in `xmp.referredID`.
